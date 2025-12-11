@@ -19,7 +19,7 @@ _LSE – DS105A Data for Data Science_
 
 ---
 
-## 1. 🎯 Clear Statement of Curiosity-Driven Exploratory Question(s)
+## 1. 🎯 Statement of Curiosity-Driven Exploratory Question(s)
 
 ### Why Education?
 
@@ -81,7 +81,8 @@ _LSE – DS105A Data for Data Science_
 
 - It runs every **three years** and has grown from **32 countries in 2000** to **81 in 2022** (OECD and non-OECD).
 
-- Scores are put on a **common scale** (OECD average = **500**), so they are **comparable across countries**.
+- We collect these scores from the OECD’s official **PISA results tables** (Excel format), which provide **country-level mean performance** in mathematics, reading, and science.
+
 
 ---
 
@@ -102,13 +103,13 @@ _LSE – DS105A Data for Data Science_
 ---
 
 
-## 5. 🧯 Backup Plans and Risk Mitigation
+## 4. 🧯 Backup Plans and Risk Mitigation
 
 
 ---
 
 
-## 4. 👥 Work Distribution Strategy
+## 5. 👥 Work Distribution Strategy
 
 We organise the project into **three phases**.
 
