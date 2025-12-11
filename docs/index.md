@@ -1,10 +1,7 @@
-<!-- index.md for GitHub Pages -->
-
 <div align="center">
 
-
-# DS105A Group Project – <br>**The Outliers**
-
+# DS105A Group Project –  
+**The Outliers**
 
 ---
 
@@ -12,14 +9,12 @@
 
 ## 🧠 Do countries that spend more on education achieve higher student performance?
 
-<br>
-
 _Group members: Nina, Aleksandra, Basia, Zelda_  
+
 _LSE – DS105A Data for Data Science_
 
 </div>
 
----
 
 ## 1. 🎯 Statement of Curiosity-Driven Exploratory Question(s)
 
