@@ -61,36 +61,26 @@ _LSE – DS105A Data for Data Science_
   2. Education spending as a **% of total government expenditure**  
   3. Government expenditure per secondary student **(% of GDP per capita)**  
 
-- Underlying data are collected by **UNESCO’s Institute for Statistics** through national government surveys.
-
 - We access them via the **World Bank API**, which republishes the same data in a **clean and well-documented** way.
 
 - This gives us **yearly, comparable data** for many countries and makes our workflow **transparent and reproducible**.
-
 ---
-
-### OECD – PISA Student Performance
+### OECD – PISA Student Performance: Programme for International Student Assessment
 
 - We use **PISA 2022** country-level mean scores in:
   - **Mathematics**
   - **Reading**
   - **Science**
 
-- PISA is the OECD’s Programme for International Student Assessment.  
-  It tests **15-year-olds’ ability to use** their skills to solve real-world problems.
-
 - It runs every **three years** and has grown from **32 countries in 2000** to **81 in 2022** (OECD and non-OECD).
 
-- We collect these scores from the OECD’s official **PISA results tables** (Excel format), which provide **country-level mean performance** in mathematics, reading, and science.
-
-
+- We collect these scores from the OECD’s official **PISA results tables** (Excel format), which provide **country-level mean performance** 
 ---
-
 ### Why These Two Sources?
 
 - **World Bank** → how much countries **invest in education**.  
 - **PISA** → how well students **perform**.
-
+- 
 > Together, they allow us to explore whether **higher public spending on education** is associated with **better student performance**, using **official and internationally comparable data**.
 
 
