@@ -1,5 +1,3 @@
-<div align="center">
-
 # DS105A Group Project –  
 **The Outliers**
 
@@ -13,8 +11,7 @@ _Group members: Nina, Aleksandra, Basia, Zelda_
 
 _LSE – DS105A Data for Data Science_
 
-</div>
-
+---
 
 ## 1. 🎯 Statement of Curiosity-Driven Exploratory Question(s)
 
