@@ -87,7 +87,7 @@ _LSE – DS105A Data for Data Science_
 ---
 
 
-## 4. 🧯 Backup Plans and Risk Mitigation
+## 4. 🧯 Our Plan and Risk Mitigation strategies
 
 
 ---
