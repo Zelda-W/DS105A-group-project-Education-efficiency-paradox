@@ -19,3 +19,5 @@
 
 
 ![Screenshot 7](Screenshot%202025-12-12%20alle%2008.13.58.png)
+
+![Screenshot](Screenshot%202025-12-12%20alle%2010.21.31.png)
