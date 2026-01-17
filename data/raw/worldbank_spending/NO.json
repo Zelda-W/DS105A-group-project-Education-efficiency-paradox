@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2022",
+    "value": 5.45586013793945,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2021",
+    "value": 6.9602198600769,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2020",
+    "value": 8.3728199005127,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2019",
+    "value": 7.8645601272583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2018",
+    "value": 7.59563016891479,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2017",
+    "value": 7.84598016738892,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2016",
+    "value": 7.98444986343384,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2015",
+    "value": 7.52334976196289,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2014",
+    "value": 7.64403009414673,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2013",
+    "value": 7.43906021118164,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2012",
+    "value": 7.32766008377075,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2011",
+    "value": 6.41490983963013,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2010",
+    "value": 6.71042013168335,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2009",
+    "value": 7.07067012786865,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2008",
+    "value": 6.24915981292725,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2007",
+    "value": 6.50671005249023,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2006",
+    "value": 6.35822010040283,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2005",
+    "value": 6.84082984924316,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2004",
+    "value": 7.27744007110596,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2003",
+    "value": 7.39933013916016,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2002",
+    "value": 7.42246007919312,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2001",
+    "value": 6.82015991210938,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NO",
+      "value": "Norway"
+    },
+    "countryiso3code": "NOR",
+    "date": "2000",
+    "value": 6.45934009552002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

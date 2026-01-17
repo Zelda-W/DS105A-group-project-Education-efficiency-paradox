@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2022",
+    "value": 4.0658597946167,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2021",
+    "value": 4.23823022842407,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2020",
+    "value": 4.49967002868652,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2019",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2018",
+    "value": 4.13945007324219,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2017",
+    "value": 4.39752006530762,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2016",
+    "value": 4.75795984268188,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2015",
+    "value": 5.05087995529175,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2014",
+    "value": 5.06808996200562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2013",
+    "value": 4.50858020782471,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2012",
+    "value": 4.88348007202148,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2011",
+    "value": 4.90405988693237,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2010",
+    "value": 4.93695020675659,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2009",
+    "value": 4.94933986663818,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2008",
+    "value": 4.60609006881714,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2007",
+    "value": 4.47921991348267,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2006",
+    "value": 4.4931697845459,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2005",
+    "value": 4.63395023345947,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2004",
+    "value": 4.51204013824463,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2003",
+    "value": 4.83262014389038,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2002",
+    "value": 4.24307012557983,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2001",
+    "value": 4.0313401222229,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "MX",
+      "value": "Mexico"
+    },
+    "countryiso3code": "MEX",
+    "date": "2000",
+    "value": 3.80870008468628,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

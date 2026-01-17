@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2022",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2021",
+    "value": 5.90682983398438,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2020",
+    "value": 5.43935012817383,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2019",
+    "value": 5.26115989685059,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2018",
+    "value": 5.20437002182007,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2017",
+    "value": 5.45256996154785,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2016",
+    "value": 5.42795991897583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2015",
+    "value": 5.55452013015747,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2014",
+    "value": 5.60134983062744,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2013",
+    "value": 5.52530002593994,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2011",
+    "value": 5.57218980789185,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2010",
+    "value": 5.69867992401123,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2009",
+    "value": 5.06263017654419,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2008",
+    "value": 4.90973997116089,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2007",
+    "value": 4.9244499206543,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2006",
+    "value": 4.97649002075195,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2005",
+    "value": 4.92976999282837,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2004",
+    "value": 4.73554992675781,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2003",
+    "value": 4.8012900352478,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2002",
+    "value": 4.61192989349365,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2001",
+    "value": 4.10014009475708,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "GB",
+      "value": "United Kingdom"
+    },
+    "countryiso3code": "GBR",
+    "date": "2000",
+    "value": 4.01821994781494,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

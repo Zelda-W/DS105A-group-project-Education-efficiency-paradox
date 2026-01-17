@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2022",
+    "value": 5.81446981430054,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2021",
+    "value": 4.86627006530762,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2020",
+    "value": 4.8017201423645,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2019",
+    "value": 4.68465995788574,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2018",
+    "value": 4.45807981491089,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2017",
+    "value": 4.32823991775513,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2016",
+    "value": 4.33309984207153,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2015",
+    "value": 4.45423984527588,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2014",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2013",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2010",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2009",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2008",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2005",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2004",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2003",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2002",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2001",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "KR",
+      "value": "Korea, Rep."
+    },
+    "countryiso3code": "KOR",
+    "date": "2000",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

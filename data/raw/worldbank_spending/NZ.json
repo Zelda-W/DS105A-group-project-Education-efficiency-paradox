@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2022",
+    "value": 5.22557020187378,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2021",
+    "value": 5.54822015762329,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2020",
+    "value": 5.65149021148682,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2019",
+    "value": 5.17797994613647,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2018",
+    "value": 5.19308996200562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2017",
+    "value": 5.28000020980835,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2016",
+    "value": 5.50559997558594,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2015",
+    "value": 5.70734977722168,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2014",
+    "value": 5.80853986740112,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2013",
+    "value": 5.88855981826782,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2012",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2011",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2010",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2009",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2008",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2007",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2006",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2005",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2004",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2003",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2002",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2001",
+    "value": null,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "NZ",
+      "value": "New Zealand"
+    },
+    "countryiso3code": "NZL",
+    "date": "2000",
+    "value": 5.60442018508911,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

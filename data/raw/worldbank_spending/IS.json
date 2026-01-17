@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2022",
+    "value": 7.28923988342285,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2021",
+    "value": 8.20907974243164,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2020",
+    "value": 8.58382987976074,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2019",
+    "value": 7.60129976272583,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2018",
+    "value": 7.56349992752075,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2017",
+    "value": 7.58385992050171,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2016",
+    "value": 7.43219995498657,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2015",
+    "value": 7.4579701423645,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2014",
+    "value": 7.6414098739624,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2013",
+    "value": 7.44868993759155,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2012",
+    "value": 7.58223009109497,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2011",
+    "value": 6.78997993469238,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2010",
+    "value": 6.9442400932312,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2009",
+    "value": 7.18984985351562,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2008",
+    "value": 7.03601980209351,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2007",
+    "value": 6.9443302154541,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2006",
+    "value": 7.19521999359131,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2005",
+    "value": 7.33843994140625,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2004",
+    "value": 7.16118001937866,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2003",
+    "value": 7.24507999420166,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2002",
+    "value": 7.29892015457153,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2001",
+    "value": 6.70592021942139,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "IS",
+      "value": "Iceland"
+    },
+    "countryiso3code": "ISL",
+    "date": "2000",
+    "value": 6.4314398765564,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]

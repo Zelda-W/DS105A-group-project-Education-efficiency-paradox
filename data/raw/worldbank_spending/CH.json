@@ -1,0 +1,370 @@
+[
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2022",
+    "value": 4.92419004440308,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2021",
+    "value": 5.03708982467651,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2020",
+    "value": 5.27676010131836,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2019",
+    "value": 5.01438999176025,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2018",
+    "value": 4.93008995056152,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2017",
+    "value": 5.01765012741089,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2016",
+    "value": 4.98163986206055,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2015",
+    "value": 4.99559020996094,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2014",
+    "value": 4.93057012557983,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2013",
+    "value": 4.91392993927002,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2012",
+    "value": 4.89862012863159,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2011",
+    "value": 4.85663986206055,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2010",
+    "value": 4.80210018157959,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2009",
+    "value": 4.92561006546021,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2008",
+    "value": 4.75725984573364,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2007",
+    "value": 4.58395004272461,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2006",
+    "value": 4.84120988845825,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2005",
+    "value": 5.08472013473511,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2004",
+    "value": 5.3142900466919,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2003",
+    "value": 5.38400983810425,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2002",
+    "value": 5.17881011962891,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2001",
+    "value": 4.82218980789185,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  },
+  {
+    "indicator": {
+      "id": "SE.XPD.TOTL.GD.ZS",
+      "value": "Government expenditure on education, total (% of GDP)"
+    },
+    "country": {
+      "id": "CH",
+      "value": "Switzerland"
+    },
+    "countryiso3code": "CHE",
+    "date": "2000",
+    "value": 4.65878009796143,
+    "unit": "",
+    "obs_status": "",
+    "decimal": 1
+  }
+]
