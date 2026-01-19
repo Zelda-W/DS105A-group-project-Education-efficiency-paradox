@@ -1,0 +1,58 @@
+[
+  {
+    "country":"United Kingdom",
+    "year":2000,
+    "math":null,
+    "reading":null,
+    "science":null
+  },
+  {
+    "country":"United Kingdom",
+    "year":2003,
+    "math":null,
+    "reading":null,
+    "science":null
+  },
+  {
+    "country":"United Kingdom",
+    "year":2006,
+    "math":495.44415,
+    "reading":495.0835,
+    "science":514.77356
+  },
+  {
+    "country":"United Kingdom",
+    "year":2009,
+    "math":492.41409,
+    "reading":494.18201,
+    "science":513.71027
+  },
+  {
+    "country":"United Kingdom",
+    "year":2012,
+    "math":493.93423,
+    "reading":499.32312,
+    "science":514.12933
+  },
+  {
+    "country":"United Kingdom",
+    "year":2015,
+    "math":492.47852,
+    "reading":497.97192,
+    "science":509.2215
+  },
+  {
+    "country":"United Kingdom",
+    "year":2018,
+    "math":501.7699,
+    "reading":503.9281,
+    "science":504.66748
+  },
+  {
+    "country":"United Kingdom",
+    "year":2022,
+    "math":488.9751,
+    "reading":494.40463,
+    "science":499.67023
+  }
+]

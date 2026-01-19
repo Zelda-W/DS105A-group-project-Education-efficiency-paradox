@@ -1,0 +1,58 @@
+[
+  {
+    "country":"United States",
+    "year":2000,
+    "math":null,
+    "reading":504.41968,
+    "science":null
+  },
+  {
+    "country":"United States",
+    "year":2003,
+    "math":482.88278,
+    "reading":495.18585,
+    "science":null
+  },
+  {
+    "country":"United States",
+    "year":2006,
+    "math":474.35214,
+    "reading":null,
+    "science":488.90683
+  },
+  {
+    "country":"United States",
+    "year":2009,
+    "math":487.39651,
+    "reading":499.82681,
+    "science":502.00226
+  },
+  {
+    "country":"United States",
+    "year":2012,
+    "math":481.36679,
+    "reading":497.58173,
+    "science":497.40982
+  },
+  {
+    "country":"United States",
+    "year":2015,
+    "math":469.62848,
+    "reading":496.93509,
+    "science":496.24243
+  },
+  {
+    "country":"United States",
+    "year":2018,
+    "math":478.24472,
+    "reading":505.35278,
+    "science":502.38004
+  },
+  {
+    "country":"United States",
+    "year":2022,
+    "math":464.88803,
+    "reading":503.93756,
+    "science":499.41406
+  }
+]

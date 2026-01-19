@@ -1,0 +1,58 @@
+[
+  {
+    "country":"Czech Republic",
+    "year":2000,
+    "math":null,
+    "reading":491.57703,
+    "science":null
+  },
+  {
+    "country":"Czech Republic",
+    "year":2003,
+    "math":516.45502,
+    "reading":488.5423,
+    "science":null
+  },
+  {
+    "country":"Czech Republic",
+    "year":2006,
+    "math":509.85934,
+    "reading":482.71515,
+    "science":512.86072
+  },
+  {
+    "country":"Czech Republic",
+    "year":2009,
+    "math":492.81409,
+    "reading":478.18671,
+    "science":500.49707
+  },
+  {
+    "country":"Czech Republic",
+    "year":2012,
+    "math":498.95789,
+    "reading":492.88974,
+    "science":508.29907
+  },
+  {
+    "country":"Czech Republic",
+    "year":2015,
+    "math":492.32544,
+    "reading":487.25015,
+    "science":492.83005
+  },
+  {
+    "country":"Czech Republic",
+    "year":2018,
+    "math":499.46765,
+    "reading":490.21881,
+    "science":496.79132
+  },
+  {
+    "country":"Czech Republic",
+    "year":2022,
+    "math":486.99921,
+    "reading":488.60367,
+    "science":497.74203
+  }
+]

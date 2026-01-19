@@ -1,0 +1,58 @@
+[
+  {
+    "country":"New Zealand",
+    "year":2000,
+    "math":null,
+    "reading":528.79974,
+    "science":null
+  },
+  {
+    "country":"New Zealand",
+    "year":2003,
+    "math":523.48657,
+    "reading":521.55151,
+    "science":null
+  },
+  {
+    "country":"New Zealand",
+    "year":2006,
+    "math":521.98883,
+    "reading":521.03265,
+    "science":530.38434
+  },
+  {
+    "country":"New Zealand",
+    "year":2009,
+    "math":519.30084,
+    "reading":520.88,
+    "science":532.0069
+  },
+  {
+    "country":"New Zealand",
+    "year":2012,
+    "math":499.74991,
+    "reading":512.18677,
+    "science":515.63629
+  },
+  {
+    "country":"New Zealand",
+    "year":2015,
+    "math":495.22327,
+    "reading":509.27072,
+    "science":513.30353
+  },
+  {
+    "country":"New Zealand",
+    "year":2018,
+    "math":494.48969,
+    "reading":505.72729,
+    "science":508.49072
+  },
+  {
+    "country":"New Zealand",
+    "year":2022,
+    "math":479.07419,
+    "reading":500.853,
+    "science":504.1293
+  }
+]
