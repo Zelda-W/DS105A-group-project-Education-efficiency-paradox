@@ -1,0 +1,51 @@
+{
+  "dataset": "Education Spending and Student Performance Analysis",
+  "project": "DS105 Group Project - The Outliers",
+  "generated": "2026-01-23 19:19:03",
+  "sources": {
+    "education_spending": {
+      "source": "World Bank",
+      "indicator": "SE.XPD.TOTL.GD.ZS",
+      "description": "Government expenditure on education, total (% of GDP)"
+    },
+    "student_performance": {
+      "source": "OECD PISA",
+      "description": "Programme for International Student Assessment",
+      "subjects": [
+        "Mathematics",
+        "Reading",
+        "Science"
+      ]
+    }
+  },
+  "coverage": {
+    "countries": 33,
+    "years": [
+      2000,
+      2003,
+      2006,
+      2009,
+      2012,
+      2015,
+      2018,
+      2022
+    ],
+    "pisa_cycles": 8,
+    "total_records": 264
+  },
+  "variables": {
+    "spending_gdp": "Education spending as % of GDP",
+    "math_score": "PISA mathematics score",
+    "reading_score": "PISA reading score",
+    "science_score": "PISA science score",
+    "average_pisa_score": "Average of three PISA scores",
+    "spending_category": "Spending level (Low/Medium/High terciles)",
+    "spending_change": "Year-over-year spending change (percentage points)",
+    "score_change": "Year-over-year score change (points)"
+  },
+  "files": {
+    "nested": "education_data_nested.json - Nested by country for hierarchical visualization",
+    "flat": "education_data_flat.json - Flat structure for table/chart visualization",
+    "summary": "country_summary.json - Aggregated country statistics"
+  }
+}

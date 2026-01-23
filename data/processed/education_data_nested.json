@@ -1,0 +1,3500 @@
+[
+  {
+    "country": "Australia",
+    "country_code": "AU",
+    "summary": {
+      "avg_spending": 5.06,
+      "avg_pisa_score": 512.88,
+      "avg_math": 505.0,
+      "avg_reading": 512.11,
+      "avg_science": 515.93,
+      "min_spending": 5.06,
+      "max_spending": 5.06,
+      "min_pisa_score": 497.4,
+      "max_pisa_score": 528.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 528.2785,
+        "science_score": NaN,
+        "average_pisa_score": 528.3,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 524.26599,
+        "reading_score": 525.427,
+        "science_score": NaN,
+        "average_pisa_score": 524.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -3.5
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 519.90778,
+        "reading_score": 512.89331,
+        "science_score": 526.87958,
+        "average_pisa_score": 519.9,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -4.9
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 514.34045,
+        "reading_score": 514.90063,
+        "science_score": 527.27051,
+        "average_pisa_score": 518.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -1.1
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 504.15076,
+        "reading_score": 511.80399,
+        "science_score": 521.49475,
+        "average_pisa_score": 512.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -6.3
+      },
+      {
+        "year": 2015,
+        "spending_gdp": NaN,
+        "math_score": 493.89624,
+        "reading_score": 502.90057,
+        "science_score": 509.99387,
+        "average_pisa_score": 502.3,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -10.2
+      },
+      {
+        "year": 2018,
+        "spending_gdp": NaN,
+        "math_score": 491.36002,
+        "reading_score": 502.63171,
+        "science_score": 502.96457,
+        "average_pisa_score": 499.0,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -3.3
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.05916023254395,
+        "math_score": 487.08426,
+        "reading_score": 498.05093,
+        "science_score": 507.00085,
+        "average_pisa_score": 497.4,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": -1.6
+      }
+    ]
+  },
+  {
+    "country": "Austria",
+    "country_code": "AT",
+    "summary": {
+      "avg_spending": 5.45,
+      "avg_pisa_score": 494.61,
+      "avg_math": 499.93,
+      "avg_reading": 487.46,
+      "avg_science": 498.54,
+      "min_spending": 5.25,
+      "max_spending": 5.77,
+      "min_pisa_score": 486.3,
+      "max_pisa_score": 502.2,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.62036991119385,
+        "math_score": NaN,
+        "reading_score": 492.056,
+        "science_score": NaN,
+        "average_pisa_score": 492.1,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.39253997802734,
+        "math_score": 505.61099,
+        "reading_score": 490.69324,
+        "science_score": NaN,
+        "average_pisa_score": 498.2,
+        "spending_category": "High",
+        "spending_change": -0.23,
+        "score_change": 6.1
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 5.26367998123169,
+        "math_score": 505.48361,
+        "reading_score": 490.19397,
+        "science_score": 510.83716,
+        "average_pisa_score": 502.2,
+        "spending_category": "Medium",
+        "spending_change": -0.13,
+        "score_change": 4.0
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.76567983627319,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "High",
+        "spending_change": 0.5,
+        "score_change": NaN
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 5.51611995697021,
+        "math_score": 505.54074,
+        "reading_score": 489.60934,
+        "science_score": 505.78125,
+        "average_pisa_score": 500.3,
+        "spending_category": "High",
+        "spending_change": -0.25,
+        "score_change": NaN
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.49144983291626,
+        "math_score": 496.74228,
+        "reading_score": 484.8656,
+        "science_score": 495.03748,
+        "average_pisa_score": 492.2,
+        "spending_category": "High",
+        "spending_change": -0.02,
+        "score_change": -8.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.25437021255493,
+        "math_score": 498.94232,
+        "reading_score": 484.39258,
+        "science_score": 489.78043,
+        "average_pisa_score": 491.0,
+        "spending_category": "Medium",
+        "spending_change": -0.24,
+        "score_change": -1.2
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.27748012542725,
+        "math_score": 487.26749,
+        "reading_score": 480.40585,
+        "science_score": 491.27097,
+        "average_pisa_score": 486.3,
+        "spending_category": "Medium",
+        "spending_change": 0.02,
+        "score_change": -4.7
+      }
+    ]
+  },
+  {
+    "country": "Belgium",
+    "country_code": "BE",
+    "summary": {
+      "avg_spending": 6.43,
+      "avg_pisa_score": 505.38,
+      "avg_math": 512.0,
+      "avg_reading": 499.98,
+      "avg_science": 502.19,
+      "min_spending": 6.28,
+      "max_spending": 6.57,
+      "min_pisa_score": 486.3,
+      "max_pisa_score": 518.1,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 507.12589,
+        "science_score": NaN,
+        "average_pisa_score": 507.1,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 529.28644,
+        "reading_score": 506.98734,
+        "science_score": NaN,
+        "average_pisa_score": 518.1,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 11.0
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 520.349,
+        "reading_score": 500.9006,
+        "science_score": 510.36349,
+        "average_pisa_score": 510.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -7.6
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 6.43465995788574,
+        "math_score": 515.27228,
+        "reading_score": 505.9458,
+        "science_score": 506.57553,
+        "average_pisa_score": 509.3,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": -1.2
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 6.56626987457275,
+        "math_score": 514.52924,
+        "reading_score": 508.61789,
+        "science_score": 504.86765,
+        "average_pisa_score": 509.3,
+        "spending_category": "High",
+        "spending_change": 0.13,
+        "score_change": 0.0
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 6.46963977813721,
+        "math_score": 506.98438,
+        "reading_score": 498.5242,
+        "science_score": 501.99973,
+        "average_pisa_score": 502.5,
+        "spending_category": "High",
+        "spending_change": -0.1,
+        "score_change": -6.8
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 6.38883018493652,
+        "math_score": 508.07031,
+        "reading_score": 492.86444,
+        "science_score": 498.77313,
+        "average_pisa_score": 499.9,
+        "spending_category": "High",
+        "spending_change": -0.08,
+        "score_change": -2.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 6.27796983718872,
+        "math_score": 489.48682,
+        "reading_score": 478.85266,
+        "science_score": 490.57834,
+        "average_pisa_score": 486.3,
+        "spending_category": "High",
+        "spending_change": -0.11,
+        "score_change": -13.6
+      }
+    ]
+  },
+  {
+    "country": "Brazil",
+    "country_code": "BR",
+    "summary": {
+      "avg_spending": 5.44,
+      "avg_pisa_score": 393.98,
+      "avg_math": 377.03,
+      "avg_reading": 405.07,
+      "avg_science": 400.78,
+      "min_spending": 3.95,
+      "max_spending": 6.24,
+      "min_pisa_score": 379.4,
+      "max_pisa_score": 401.0,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.94893002510071,
+        "math_score": NaN,
+        "reading_score": 396.02908,
+        "science_score": NaN,
+        "average_pisa_score": 396.0,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 356.01578,
+        "reading_score": 402.7963,
+        "science_score": NaN,
+        "average_pisa_score": 379.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -16.6
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.87060022354126,
+        "math_score": 369.51505,
+        "reading_score": 392.8851,
+        "science_score": 390.33157,
+        "average_pisa_score": 384.2,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": 4.8
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.46355009078979,
+        "math_score": 385.81412,
+        "reading_score": 411.75491,
+        "science_score": 405.40399,
+        "average_pisa_score": 401.0,
+        "spending_category": "High",
+        "spending_change": 0.59,
+        "score_change": 16.8
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 5.85510015487671,
+        "math_score": 388.50897,
+        "reading_score": 406.53317,
+        "science_score": 401.61969,
+        "average_pisa_score": 398.9,
+        "spending_category": "High",
+        "spending_change": 0.39,
+        "score_change": -2.1
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 6.24105978012085,
+        "math_score": 377.06952,
+        "reading_score": 407.3486,
+        "science_score": 400.6821,
+        "average_pisa_score": 395.0,
+        "spending_category": "High",
+        "spending_change": 0.39,
+        "score_change": -3.9
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 6.08851003646851,
+        "math_score": 383.56912,
+        "reading_score": 412.87332,
+        "science_score": 403.62094,
+        "average_pisa_score": 400.0,
+        "spending_category": "High",
+        "spending_change": -0.15,
+        "score_change": 5.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.61922979354858,
+        "math_score": 378.69138,
+        "reading_score": 410.35699,
+        "science_score": 403.00122,
+        "average_pisa_score": 397.3,
+        "spending_category": "High",
+        "spending_change": -0.47,
+        "score_change": -2.7
+      }
+    ]
+  },
+  {
+    "country": "Canada",
+    "country_code": "CA",
+    "summary": {
+      "avg_spending": 4.95,
+      "avg_pisa_score": 523.65,
+      "avg_math": 518.43,
+      "avg_reading": 523.81,
+      "avg_science": 524.89,
+      "min_spending": 4.74,
+      "max_spending": 5.42,
+      "min_pisa_score": 506.4,
+      "max_pisa_score": 534.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.42331981658935,
+        "math_score": NaN,
+        "reading_score": 534.31274,
+        "science_score": NaN,
+        "average_pisa_score": 534.3,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 532.48676,
+        "reading_score": 527.91364,
+        "science_score": NaN,
+        "average_pisa_score": 530.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -4.1
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 527.0072,
+        "reading_score": 527.01129,
+        "science_score": 534.46979,
+        "average_pisa_score": 529.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -0.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.84057998657227,
+        "math_score": 526.80518,
+        "reading_score": 524.24182,
+        "science_score": 528.70496,
+        "average_pisa_score": 526.6,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": -2.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 518.07037,
+        "reading_score": 523.12402,
+        "science_score": 525.44128,
+        "average_pisa_score": 522.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -4.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.7393798828125,
+        "math_score": 515.6474,
+        "reading_score": 526.66779,
+        "science_score": 527.70471,
+        "average_pisa_score": 523.3,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": 1.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.8889799118042,
+        "math_score": 512.01697,
+        "reading_score": 520.08551,
+        "science_score": 517.99768,
+        "average_pisa_score": 516.7,
+        "spending_category": "Medium",
+        "spending_change": 0.15,
+        "score_change": -6.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.88021993637085,
+        "math_score": 496.94791,
+        "reading_score": 507.1329,
+        "science_score": 515.01666,
+        "average_pisa_score": 506.4,
+        "spending_category": "Medium",
+        "spending_change": -0.01,
+        "score_change": -10.3
+      }
+    ]
+  },
+  {
+    "country": "Chile",
+    "country_code": "CL",
+    "summary": {
+      "avg_spending": 4.32,
+      "avg_pisa_score": 436.83,
+      "avg_math": 417.8,
+      "avg_reading": 448.61,
+      "avg_science": 444.11,
+      "min_spending": 3.04,
+      "max_spending": 5.47,
+      "min_pisa_score": 430.5,
+      "max_pisa_score": 442.7,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.75707006454468,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.91868996620178,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": 0.16,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 3.04014992713928,
+        "math_score": 411.35034,
+        "reading_score": 442.09134,
+        "science_score": 438.17746,
+        "average_pisa_score": 430.5,
+        "spending_category": "Low",
+        "spending_change": -0.88,
+        "score_change": NaN
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.25475978851318,
+        "math_score": 421.06049,
+        "reading_score": 449.3696,
+        "science_score": 447.46735,
+        "average_pisa_score": 439.3,
+        "spending_category": "Low",
+        "spending_change": 1.21,
+        "score_change": 8.8
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 422.63235,
+        "reading_score": 441.39816,
+        "science_score": 444.93393,
+        "average_pisa_score": 436.3,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -3.0
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.90390014648438,
+        "math_score": 422.67136,
+        "reading_score": 458.57086,
+        "science_score": 446.95605,
+        "average_pisa_score": 442.7,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": 6.4
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.473060131073,
+        "math_score": 417.40656,
+        "reading_score": 452.27255,
+        "science_score": 443.58255,
+        "average_pisa_score": 437.8,
+        "spending_category": "High",
+        "spending_change": 0.57,
+        "score_change": -4.9
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.89753007888794,
+        "math_score": 411.69656,
+        "reading_score": 447.97894,
+        "science_score": 443.5434,
+        "average_pisa_score": 434.4,
+        "spending_category": "Medium",
+        "spending_change": -0.58,
+        "score_change": -3.4
+      }
+    ]
+  },
+  {
+    "country": "Czech Republic",
+    "country_code": "CZ",
+    "summary": {
+      "avg_spending": 4.31,
+      "avg_pisa_score": 495.48,
+      "avg_math": 499.55,
+      "avg_reading": 487.5,
+      "avg_science": 501.5,
+      "min_spending": 3.62,
+      "max_spending": 5.72,
+      "min_pisa_score": 490.5,
+      "max_pisa_score": 502.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.61999011039734,
+        "math_score": NaN,
+        "reading_score": 491.57703,
+        "science_score": NaN,
+        "average_pisa_score": 491.6,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.10311985015869,
+        "math_score": 516.45502,
+        "reading_score": 488.5423,
+        "science_score": NaN,
+        "average_pisa_score": 502.5,
+        "spending_category": "Low",
+        "spending_change": 0.48,
+        "score_change": 10.9
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.19624996185303,
+        "math_score": 509.85934,
+        "reading_score": 482.71515,
+        "science_score": 512.86072,
+        "average_pisa_score": 501.8,
+        "spending_category": "Low",
+        "spending_change": 0.09,
+        "score_change": -0.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.1553201675415,
+        "math_score": 492.81409,
+        "reading_score": 478.18671,
+        "science_score": 500.49707,
+        "average_pisa_score": 490.5,
+        "spending_category": "Low",
+        "spending_change": -0.04,
+        "score_change": -11.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.19049978256226,
+        "math_score": 498.95789,
+        "reading_score": 492.88974,
+        "science_score": 508.29907,
+        "average_pisa_score": 500.0,
+        "spending_category": "Low",
+        "spending_change": 0.04,
+        "score_change": 9.5
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.71913003921509,
+        "math_score": 492.32544,
+        "reading_score": 487.25015,
+        "science_score": 492.83005,
+        "average_pisa_score": 490.8,
+        "spending_category": "High",
+        "spending_change": 1.53,
+        "score_change": -9.2
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.21541023254395,
+        "math_score": 499.46765,
+        "reading_score": 490.21881,
+        "science_score": 496.79132,
+        "average_pisa_score": 495.5,
+        "spending_category": "Low",
+        "spending_change": -1.5,
+        "score_change": 4.7
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.30291986465454,
+        "math_score": 486.99921,
+        "reading_score": 488.60367,
+        "science_score": 497.74203,
+        "average_pisa_score": 491.1,
+        "spending_category": "Low",
+        "spending_change": 0.09,
+        "score_change": -4.4
+      }
+    ]
+  },
+  {
+    "country": "Denmark",
+    "country_code": "DK",
+    "summary": {
+      "avg_spending": 7.61,
+      "avg_pisa_score": 499.34,
+      "avg_math": 505.77,
+      "avg_reading": 495.56,
+      "avg_science": 497.02,
+      "min_spending": 6.36,
+      "max_spending": 8.41,
+      "min_pisa_score": 490.6,
+      "max_pisa_score": 504.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 8.09000015258789,
+        "math_score": NaN,
+        "reading_score": 496.87097,
+        "science_score": NaN,
+        "average_pisa_score": 496.9,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 8.10984039306641,
+        "math_score": 514.28766,
+        "reading_score": 492.32336,
+        "science_score": NaN,
+        "average_pisa_score": 503.3,
+        "spending_category": "High",
+        "spending_change": 0.02,
+        "score_change": 6.4
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 7.71623992919922,
+        "math_score": 513.02594,
+        "reading_score": 494.48297,
+        "science_score": 495.89432,
+        "average_pisa_score": 501.1,
+        "spending_category": "High",
+        "spending_change": -0.39,
+        "score_change": -2.2
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 8.41279983520508,
+        "math_score": 503.27814,
+        "reading_score": 494.91617,
+        "science_score": 499.33698,
+        "average_pisa_score": 499.2,
+        "spending_category": "High",
+        "spending_change": 0.7,
+        "score_change": -1.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 7.24570989608765,
+        "math_score": 500.02676,
+        "reading_score": 496.13089,
+        "science_score": 498.47421,
+        "average_pisa_score": 498.2,
+        "spending_category": "High",
+        "spending_change": -1.17,
+        "score_change": -1.0
+      },
+      {
+        "year": 2015,
+        "spending_gdp": NaN,
+        "math_score": 511.08765,
+        "reading_score": 499.81458,
+        "science_score": 501.93689,
+        "average_pisa_score": 504.3,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 6.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 7.32746982574463,
+        "math_score": 509.39838,
+        "reading_score": 501.12994,
+        "science_score": 492.63702,
+        "average_pisa_score": 501.1,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": -3.2
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 6.35586977005005,
+        "math_score": 489.27386,
+        "reading_score": 488.80099,
+        "science_score": 493.8157,
+        "average_pisa_score": 490.6,
+        "spending_category": "High",
+        "spending_change": -0.97,
+        "score_change": -10.5
+      }
+    ]
+  },
+  {
+    "country": "Finland",
+    "country_code": "FI",
+    "summary": {
+      "avg_spending": 6.4,
+      "avg_pisa_score": 531.29,
+      "avg_math": 522.06,
+      "avg_reading": 529.18,
+      "avg_science": 537.72,
+      "min_spending": 5.71,
+      "max_spending": 7.17,
+      "min_pisa_score": 495.1,
+      "max_pisa_score": 552.8,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.71163988113403,
+        "math_score": NaN,
+        "reading_score": 546.46912,
+        "science_score": NaN,
+        "average_pisa_score": 546.5,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 6.168869972229,
+        "math_score": 544.28918,
+        "reading_score": 543.46252,
+        "science_score": NaN,
+        "average_pisa_score": 543.9,
+        "spending_category": "High",
+        "spending_change": 0.46,
+        "score_change": -2.6
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 5.92960977554321,
+        "math_score": 548.3584,
+        "reading_score": 546.86829,
+        "science_score": 563.32281,
+        "average_pisa_score": 552.8,
+        "spending_category": "High",
+        "spending_change": -0.24,
+        "score_change": 8.9
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 6.45998001098633,
+        "math_score": 540.50433,
+        "reading_score": 535.87799,
+        "science_score": 554.07953,
+        "average_pisa_score": 543.5,
+        "spending_category": "High",
+        "spending_change": 0.53,
+        "score_change": -9.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 7.1715497970581,
+        "math_score": 518.75031,
+        "reading_score": 524.02167,
+        "science_score": 545.44196,
+        "average_pisa_score": 529.4,
+        "spending_category": "High",
+        "spending_change": 0.71,
+        "score_change": -14.1
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 7.07199001312256,
+        "math_score": 511.07684,
+        "reading_score": 526.42474,
+        "science_score": 530.66113,
+        "average_pisa_score": 522.7,
+        "spending_category": "High",
+        "spending_change": -0.1,
+        "score_change": -6.7
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 6.31771993637085,
+        "math_score": 507.30136,
+        "reading_score": 520.07874,
+        "science_score": 521.88458,
+        "average_pisa_score": 516.4,
+        "spending_category": "High",
+        "spending_change": -0.75,
+        "score_change": -6.3
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 6.37603998184204,
+        "math_score": 484.13922,
+        "reading_score": 490.21768,
+        "science_score": 510.95886,
+        "average_pisa_score": 495.1,
+        "spending_category": "High",
+        "spending_change": 0.06,
+        "score_change": -21.3
+      }
+    ]
+  },
+  {
+    "country": "France",
+    "country_code": "FR",
+    "summary": {
+      "avg_spending": 5.37,
+      "avg_pisa_score": 495.68,
+      "avg_math": 494.34,
+      "avg_reading": 494.44,
+      "avg_science": 494.6,
+      "min_spending": 5.32,
+      "max_spending": 5.43,
+      "min_pisa_score": 478.3,
+      "max_pisa_score": 504.7,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 504.7424,
+        "science_score": NaN,
+        "average_pisa_score": 504.7,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 510.79947,
+        "reading_score": 496.18878,
+        "science_score": NaN,
+        "average_pisa_score": 503.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -1.2
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 495.53833,
+        "reading_score": 487.70624,
+        "science_score": 495.21985,
+        "average_pisa_score": 492.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -10.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 496.78232,
+        "reading_score": 495.61655,
+        "science_score": 498.2269,
+        "average_pisa_score": 496.9,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 4.1
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 494.98468,
+        "reading_score": 505.48148,
+        "science_score": 498.97089,
+        "average_pisa_score": 499.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 2.9
+      },
+      {
+        "year": 2015,
+        "spending_gdp": NaN,
+        "math_score": 492.92041,
+        "reading_score": 499.30615,
+        "science_score": 494.9776,
+        "average_pisa_score": 495.7,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -4.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.42540979385376,
+        "math_score": 495.40759,
+        "reading_score": 492.60648,
+        "science_score": 492.97708,
+        "average_pisa_score": 493.7,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": -2.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.32435989379883,
+        "math_score": 473.94443,
+        "reading_score": 473.85217,
+        "science_score": 487.22528,
+        "average_pisa_score": 478.3,
+        "spending_category": "Medium",
+        "spending_change": -0.1,
+        "score_change": -15.4
+      }
+    ]
+  },
+  {
+    "country": "Germany",
+    "country_code": "DE",
+    "summary": {
+      "avg_spending": 4.93,
+      "avg_pisa_score": 500.26,
+      "avg_math": 501.99,
+      "avg_reading": 495.31,
+      "avg_science": 510.79,
+      "min_spending": 4.76,
+      "max_spending": 5.24,
+      "min_pisa_score": 482.3,
+      "max_pisa_score": 515.1,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 483.99081,
+        "science_score": NaN,
+        "average_pisa_score": 484.0,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 502.98553,
+        "reading_score": 491.358,
+        "science_score": NaN,
+        "average_pisa_score": 497.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 13.2
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 503.79086,
+        "reading_score": 494.94443,
+        "science_score": 515.64911,
+        "average_pisa_score": 504.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 7.6
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 512.77765,
+        "reading_score": 497.30505,
+        "science_score": 520.40533,
+        "average_pisa_score": 510.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 5.4
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.83153009414673,
+        "math_score": 513.52509,
+        "reading_score": 507.67654,
+        "science_score": 524.12079,
+        "average_pisa_score": 515.1,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": 4.9
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.76157999038696,
+        "math_score": 505.97128,
+        "reading_score": 509.10413,
+        "science_score": 509.14066,
+        "average_pisa_score": 508.1,
+        "spending_category": "Medium",
+        "spending_change": -0.07,
+        "score_change": -7.0
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.88400983810425,
+        "math_score": 500.04379,
+        "reading_score": 498.27927,
+        "science_score": 502.98889,
+        "average_pisa_score": 500.4,
+        "spending_category": "Medium",
+        "spending_change": 0.12,
+        "score_change": -7.7
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.23916006088257,
+        "math_score": 474.82645,
+        "reading_score": 479.79404,
+        "science_score": 492.42673,
+        "average_pisa_score": 482.3,
+        "spending_category": "Medium",
+        "spending_change": 0.36,
+        "score_change": -18.1
+      }
+    ]
+  },
+  {
+    "country": "Greece",
+    "country_code": "GR",
+    "summary": {
+      "avg_spending": 3.5,
+      "avg_pisa_score": 460.45,
+      "avg_math": 451.19,
+      "avg_reading": 466.08,
+      "avg_science": 459.58,
+      "min_spending": 3.35,
+      "max_spending": 3.68,
+      "min_pisa_score": 436.5,
+      "max_pisa_score": 473.8,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.35085010528564,
+        "math_score": NaN,
+        "reading_score": 473.79886,
+        "science_score": NaN,
+        "average_pisa_score": 473.8,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.52407002449036,
+        "math_score": 444.91187,
+        "reading_score": 472.26688,
+        "science_score": NaN,
+        "average_pisa_score": 458.6,
+        "spending_category": "Low",
+        "spending_change": 0.17,
+        "score_change": -15.2
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 459.202,
+        "reading_score": 459.71118,
+        "science_score": 473.37796,
+        "average_pisa_score": 464.1,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 5.5
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 466.09637,
+        "reading_score": 482.77625,
+        "science_score": 470.11575,
+        "average_pisa_score": 473.0,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 8.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 452.97342,
+        "reading_score": 477.19717,
+        "science_score": 466.72202,
+        "average_pisa_score": 465.6,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -7.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.68239998817444,
+        "math_score": 453.62985,
+        "reading_score": 467.03955,
+        "science_score": 454.82883,
+        "average_pisa_score": 458.5,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": -7.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 3.57627010345459,
+        "math_score": 451.37033,
+        "reading_score": 457.4144,
+        "science_score": 451.63275,
+        "average_pisa_score": 453.5,
+        "spending_category": "Low",
+        "spending_change": -0.11,
+        "score_change": -5.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 3.37547993659973,
+        "math_score": 430.14633,
+        "reading_score": 438.44061,
+        "science_score": 440.78607,
+        "average_pisa_score": 436.5,
+        "spending_category": "Low",
+        "spending_change": -0.2,
+        "score_change": -17.0
+      }
+    ]
+  },
+  {
+    "country": "Hungary",
+    "country_code": "HU",
+    "summary": {
+      "avg_spending": 4.75,
+      "avg_pisa_score": 483.94,
+      "avg_math": 482.69,
+      "avg_reading": 480.67,
+      "avg_science": 490.74,
+      "min_spending": 3.81,
+      "max_spending": 5.79,
+      "min_pisa_score": 474.4,
+      "max_pisa_score": 495.7,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.86840009689331,
+        "math_score": NaN,
+        "reading_score": 479.96677,
+        "science_score": NaN,
+        "average_pisa_score": 480.0,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.7923002243042,
+        "math_score": 490.01239,
+        "reading_score": 481.86969,
+        "science_score": NaN,
+        "average_pisa_score": 485.9,
+        "spending_category": "High",
+        "spending_change": 0.92,
+        "score_change": 5.9
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 5.28974008560181,
+        "math_score": 490.93738,
+        "reading_score": 482.37451,
+        "science_score": 503.93173,
+        "average_pisa_score": 492.4,
+        "spending_category": "Medium",
+        "spending_change": -0.5,
+        "score_change": 6.5
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.94636011123657,
+        "math_score": 490.17001,
+        "reading_score": 494.17874,
+        "science_score": 502.64276,
+        "average_pisa_score": 495.7,
+        "spending_category": "Medium",
+        "spending_change": -0.34,
+        "score_change": 3.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.14249992370605,
+        "math_score": 477.04446,
+        "reading_score": 488.46133,
+        "science_score": 494.30234,
+        "average_pisa_score": 486.6,
+        "spending_category": "Low",
+        "spending_change": -0.8,
+        "score_change": -9.1
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.49539995193481,
+        "math_score": 476.83087,
+        "reading_score": 469.52325,
+        "science_score": 476.7475,
+        "average_pisa_score": 474.4,
+        "spending_category": "Low",
+        "spending_change": 0.35,
+        "score_change": -12.2
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.62343978881836,
+        "math_score": 481.08264,
+        "reading_score": 475.98666,
+        "science_score": 480.91168,
+        "average_pisa_score": 479.3,
+        "spending_category": "Medium",
+        "spending_change": 0.13,
+        "score_change": 4.9
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 3.81258988380432,
+        "math_score": 472.77612,
+        "reading_score": 472.97473,
+        "science_score": 485.89017,
+        "average_pisa_score": 477.2,
+        "spending_category": "Low",
+        "spending_change": -0.81,
+        "score_change": -2.1
+      }
+    ]
+  },
+  {
+    "country": "Iceland",
+    "country_code": "IS",
+    "summary": {
+      "avg_spending": 7.24,
+      "avg_pisa_score": 487.35,
+      "avg_math": 494.61,
+      "avg_reading": 482.17,
+      "avg_science": 476.62,
+      "min_spending": 6.43,
+      "max_spending": 7.58,
+      "min_pisa_score": 447.2,
+      "max_pisa_score": 506.9,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 6.4314398765564,
+        "math_score": NaN,
+        "reading_score": 506.93045,
+        "science_score": NaN,
+        "average_pisa_score": 506.9,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 7.24507999420166,
+        "math_score": 515.10864,
+        "reading_score": 491.74695,
+        "science_score": NaN,
+        "average_pisa_score": 503.4,
+        "spending_category": "High",
+        "spending_change": 0.81,
+        "score_change": -3.5
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 7.19521999359131,
+        "math_score": 505.54483,
+        "reading_score": 484.44528,
+        "science_score": 490.79376,
+        "average_pisa_score": 493.6,
+        "spending_category": "High",
+        "spending_change": -0.05,
+        "score_change": -9.8
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 7.18984985351562,
+        "math_score": 506.66916,
+        "reading_score": 500.28333,
+        "science_score": 495.59851,
+        "average_pisa_score": 500.9,
+        "spending_category": "High",
+        "spending_change": -0.01,
+        "score_change": 7.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 7.58223009109497,
+        "math_score": 492.79568,
+        "reading_score": 482.52243,
+        "science_score": 478.1546,
+        "average_pisa_score": 484.5,
+        "spending_category": "High",
+        "spending_change": 0.39,
+        "score_change": -16.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 7.4579701423645,
+        "math_score": 488.03317,
+        "reading_score": 481.52554,
+        "science_score": 473.23007,
+        "average_pisa_score": 480.9,
+        "spending_category": "High",
+        "spending_change": -0.12,
+        "score_change": -3.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 7.56349992752075,
+        "math_score": 495.18738,
+        "reading_score": 473.9743,
+        "science_score": 475.02411,
+        "average_pisa_score": 481.4,
+        "spending_category": "High",
+        "spending_change": 0.11,
+        "score_change": 0.5
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 7.28923988342285,
+        "math_score": 458.89645,
+        "reading_score": 435.89804,
+        "science_score": 446.92679,
+        "average_pisa_score": 447.2,
+        "spending_category": "High",
+        "spending_change": -0.27,
+        "score_change": -34.2
+      }
+    ]
+  },
+  {
+    "country": "Indonesia",
+    "country_code": "ID",
+    "summary": {
+      "avg_spending": 2.6,
+      "avg_pisa_score": 382.77,
+      "avg_math": 375.41,
+      "avg_reading": 385.59,
+      "avg_science": 390.0,
+      "min_spending": 0.86,
+      "max_spending": 3.58,
+      "min_pisa_score": 369.0,
+      "max_pisa_score": 395.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.21799993515015,
+        "math_score": 360.15884,
+        "reading_score": 381.59036,
+        "science_score": NaN,
+        "average_pisa_score": 370.9,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 391.00681,
+        "reading_score": 392.93283,
+        "science_score": 393.48102,
+        "average_pisa_score": 392.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 21.6
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 3.52513003349304,
+        "math_score": 371.30093,
+        "reading_score": 401.7052,
+        "science_score": 382.56946,
+        "average_pisa_score": 385.2,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": -7.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 3.40748000144958,
+        "math_score": 375.11444,
+        "reading_score": 396.12009,
+        "science_score": 381.9115,
+        "average_pisa_score": 384.4,
+        "spending_category": "Low",
+        "spending_change": -0.12,
+        "score_change": -0.8
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.58360004425049,
+        "math_score": 386.10959,
+        "reading_score": 397.25949,
+        "science_score": 403.09973,
+        "average_pisa_score": 395.5,
+        "spending_category": "Low",
+        "spending_change": 0.18,
+        "score_change": 11.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 0.994436460846179,
+        "math_score": 378.66812,
+        "reading_score": 370.96539,
+        "science_score": 396.07007,
+        "average_pisa_score": 381.9,
+        "spending_category": "Low",
+        "spending_change": -2.59,
+        "score_change": -13.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 0.863943349575907,
+        "math_score": 365.52527,
+        "reading_score": 358.56985,
+        "science_score": 382.8634,
+        "average_pisa_score": 369.0,
+        "spending_category": "Low",
+        "spending_change": -0.13,
+        "score_change": -12.9
+      }
+    ]
+  },
+  {
+    "country": "Ireland",
+    "country_code": "IE",
+    "summary": {
+      "avg_spending": 4.53,
+      "avg_pisa_score": 509.35,
+      "avg_math": 498.28,
+      "avg_reading": 516.65,
+      "avg_science": 506.81,
+      "min_spending": 3.3,
+      "max_spending": 6.16,
+      "min_pisa_score": 496.9,
+      "max_pisa_score": 526.7,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.13225984573364,
+        "math_score": NaN,
+        "reading_score": 526.66864,
+        "science_score": NaN,
+        "average_pisa_score": 526.7,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.20493984222412,
+        "math_score": 502.83731,
+        "reading_score": 515.4801,
+        "science_score": NaN,
+        "average_pisa_score": 509.2,
+        "spending_category": "Low",
+        "spending_change": 0.07,
+        "score_change": -17.5
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.54742002487183,
+        "math_score": 501.47177,
+        "reading_score": 517.31323,
+        "science_score": 508.32892,
+        "average_pisa_score": 509.0,
+        "spending_category": "Medium",
+        "spending_change": 0.34,
+        "score_change": -0.2
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 6.15610980987549,
+        "math_score": 487.13638,
+        "reading_score": 495.6391,
+        "science_score": 507.98416,
+        "average_pisa_score": 496.9,
+        "spending_category": "High",
+        "spending_change": 1.61,
+        "score_change": -12.1
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 5.70777988433838,
+        "math_score": 501.49747,
+        "reading_score": 523.17322,
+        "science_score": 522.00397,
+        "average_pisa_score": 515.6,
+        "spending_category": "High",
+        "spending_change": -0.45,
+        "score_change": 18.7
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.62438011169434,
+        "math_score": 503.72198,
+        "reading_score": 520.81482,
+        "science_score": 502.5751,
+        "average_pisa_score": 509.0,
+        "spending_category": "Low",
+        "spending_change": -2.08,
+        "score_change": -6.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 3.30347990989685,
+        "math_score": 499.6329,
+        "reading_score": 518.07843,
+        "science_score": 496.11356,
+        "average_pisa_score": 504.6,
+        "spending_category": "Low",
+        "spending_change": -0.32,
+        "score_change": -4.4
+      },
+      {
+        "year": 2022,
+        "spending_gdp": NaN,
+        "math_score": 491.64828,
+        "reading_score": 516.00995,
+        "science_score": 503.84555,
+        "average_pisa_score": 503.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -0.8
+      }
+    ]
+  },
+  {
+    "country": "Italy",
+    "country_code": "IT",
+    "summary": {
+      "avg_spending": 4.28,
+      "avg_pisa_score": 480.11,
+      "avg_math": 477.59,
+      "avg_reading": 481.26,
+      "avg_science": 480.63,
+      "min_spending": 4.03,
+      "max_spending": 4.53,
+      "min_pisa_score": 468.5,
+      "max_pisa_score": 489.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.27994012832642,
+        "math_score": NaN,
+        "reading_score": 487.46964,
+        "science_score": NaN,
+        "average_pisa_score": 487.5,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.52655982971191,
+        "math_score": 465.66422,
+        "reading_score": 475.66159,
+        "science_score": NaN,
+        "average_pisa_score": 470.7,
+        "spending_category": "Medium",
+        "spending_change": 0.25,
+        "score_change": -16.8
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.50463008880615,
+        "math_score": 461.68872,
+        "reading_score": 468.5231,
+        "science_score": 475.39722,
+        "average_pisa_score": 468.5,
+        "spending_category": "Medium",
+        "spending_change": -0.02,
+        "score_change": -2.2
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.50415992736816,
+        "math_score": 482.90848,
+        "reading_score": 486.05109,
+        "science_score": 488.83136,
+        "average_pisa_score": 485.9,
+        "spending_category": "Medium",
+        "spending_change": 0.0,
+        "score_change": 17.4
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.03481006622315,
+        "math_score": 485.32117,
+        "reading_score": 489.75439,
+        "science_score": 493.54147,
+        "average_pisa_score": 489.5,
+        "spending_category": "Low",
+        "spending_change": -0.47,
+        "score_change": 3.6
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.05422019958496,
+        "math_score": 489.72873,
+        "reading_score": 484.758,
+        "science_score": 480.54675,
+        "average_pisa_score": 485.0,
+        "spending_category": "Low",
+        "spending_change": 0.02,
+        "score_change": -4.5
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.24093008041382,
+        "math_score": 486.58984,
+        "reading_score": 476.28467,
+        "science_score": 468.01172,
+        "average_pisa_score": 477.0,
+        "spending_category": "Low",
+        "spending_change": 0.19,
+        "score_change": -8.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.0698299407959,
+        "math_score": 471.25946,
+        "reading_score": 481.59827,
+        "science_score": 477.46338,
+        "average_pisa_score": 476.8,
+        "spending_category": "Low",
+        "spending_change": -0.17,
+        "score_change": -0.2
+      }
+    ]
+  },
+  {
+    "country": "Japan",
+    "country_code": "JP",
+    "summary": {
+      "avg_spending": 3.34,
+      "avg_pisa_score": 525.9,
+      "avg_math": 531.09,
+      "avg_reading": 513.98,
+      "avg_science": 538.62,
+      "min_spending": 3.08,
+      "max_spending": 3.47,
+      "min_pisa_score": 516.1,
+      "max_pisa_score": 540.4,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.46011996269226,
+        "math_score": NaN,
+        "reading_score": 522.23492,
+        "science_score": NaN,
+        "average_pisa_score": 522.2,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.46662998199463,
+        "math_score": 534.13647,
+        "reading_score": 498.10519,
+        "science_score": NaN,
+        "average_pisa_score": 516.1,
+        "spending_category": "Low",
+        "spending_change": 0.01,
+        "score_change": -6.1
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 3.27667999267578,
+        "math_score": 523.10254,
+        "reading_score": 497.95706,
+        "science_score": 531.38849,
+        "average_pisa_score": 517.5,
+        "spending_category": "Low",
+        "spending_change": -0.19,
+        "score_change": 1.4
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 528.9931,
+        "reading_score": 519.85773,
+        "science_score": 539.43097,
+        "average_pisa_score": 529.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 11.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 3.41945004463196,
+        "math_score": 536.40692,
+        "reading_score": 538.05151,
+        "science_score": 546.7356,
+        "average_pisa_score": 540.4,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": 11.0
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.31221008300781,
+        "math_score": 532.43988,
+        "reading_score": 515.9585,
+        "science_score": 538.39478,
+        "average_pisa_score": 528.9,
+        "spending_category": "Low",
+        "spending_change": -0.11,
+        "score_change": -11.5
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 3.07782006263733,
+        "math_score": 526.97327,
+        "reading_score": 503.85605,
+        "science_score": 529.13544,
+        "average_pisa_score": 520.0,
+        "spending_category": "Low",
+        "spending_change": -0.23,
+        "score_change": -8.9
+      },
+      {
+        "year": 2022,
+        "spending_gdp": NaN,
+        "math_score": 535.57928,
+        "reading_score": 515.85461,
+        "science_score": 546.63446,
+        "average_pisa_score": 532.7,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 12.7
+      }
+    ]
+  },
+  {
+    "country": "Latvia",
+    "country_code": "LV",
+    "summary": {
+      "avg_spending": 5.29,
+      "avg_pisa_score": 483.59,
+      "avg_math": 486.24,
+      "avg_reading": 480.23,
+      "avg_science": 492.82,
+      "min_spending": 4.32,
+      "max_spending": 6.84,
+      "min_pisa_score": 458.1,
+      "max_pisa_score": 493.8,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.40854978561401,
+        "math_score": NaN,
+        "reading_score": 458.07108,
+        "science_score": NaN,
+        "average_pisa_score": 458.1,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.2944598197937,
+        "math_score": 483.37494,
+        "reading_score": 490.56253,
+        "science_score": NaN,
+        "average_pisa_score": 487.0,
+        "spending_category": "Medium",
+        "spending_change": -0.11,
+        "score_change": 28.9
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.94490003585815,
+        "math_score": 486.16608,
+        "reading_score": 479.49182,
+        "science_score": 489.54379,
+        "average_pisa_score": 485.1,
+        "spending_category": "Medium",
+        "spending_change": -0.35,
+        "score_change": -1.9
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.67728996276855,
+        "math_score": 481.95383,
+        "reading_score": 483.96014,
+        "science_score": 493.87894,
+        "average_pisa_score": 486.6,
+        "spending_category": "High",
+        "spending_change": 0.73,
+        "score_change": 1.5
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 6.83852005004883,
+        "math_score": 490.57101,
+        "reading_score": 488.69443,
+        "science_score": 502.18619,
+        "average_pisa_score": 493.8,
+        "spending_category": "High",
+        "spending_change": 1.16,
+        "score_change": 7.2
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.46670007705688,
+        "math_score": 482.30508,
+        "reading_score": 487.75809,
+        "science_score": 490.22501,
+        "average_pisa_score": 486.8,
+        "spending_category": "High",
+        "spending_change": -1.37,
+        "score_change": -7.0
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.39430999755859,
+        "math_score": 496.12634,
+        "reading_score": 478.69867,
+        "science_score": 487.25058,
+        "average_pisa_score": 487.4,
+        "spending_category": "Low",
+        "spending_change": -1.07,
+        "score_change": 0.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.31920003890991,
+        "math_score": 483.15945,
+        "reading_score": 474.56866,
+        "science_score": 493.84277,
+        "average_pisa_score": 483.9,
+        "spending_category": "Low",
+        "spending_change": -0.08,
+        "score_change": -3.5
+      }
+    ]
+  },
+  {
+    "country": "Mexico",
+    "country_code": "MX",
+    "summary": {
+      "avg_spending": 4.53,
+      "avg_pisa_score": 412.38,
+      "avg_math": 404.93,
+      "avg_reading": 417.51,
+      "avg_science": 414.21,
+      "min_spending": 3.81,
+      "max_spending": 5.05,
+      "min_pisa_score": 392.5,
+      "max_pisa_score": 422.0,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 3.80870008468628,
+        "math_score": NaN,
+        "reading_score": 421.96063,
+        "science_score": NaN,
+        "average_pisa_score": 422.0,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.83262014389038,
+        "math_score": 385.21835,
+        "reading_score": 399.72192,
+        "science_score": NaN,
+        "average_pisa_score": 392.5,
+        "spending_category": "Medium",
+        "spending_change": 1.02,
+        "score_change": -29.5
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.4931697845459,
+        "math_score": 405.65463,
+        "reading_score": 410.49646,
+        "science_score": 409.65195,
+        "average_pisa_score": 408.6,
+        "spending_category": "Low",
+        "spending_change": -0.34,
+        "score_change": 16.1
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.94933986663818,
+        "math_score": 418.50909,
+        "reading_score": 425.26529,
+        "science_score": 415.90866,
+        "average_pisa_score": 419.9,
+        "spending_category": "Medium",
+        "spending_change": 0.46,
+        "score_change": 11.3
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.88348007202148,
+        "math_score": 413.28146,
+        "reading_score": 423.55377,
+        "science_score": 414.92014,
+        "average_pisa_score": 417.3,
+        "spending_category": "Medium",
+        "spending_change": -0.07,
+        "score_change": -2.6
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.05087995529175,
+        "math_score": 408.02347,
+        "reading_score": 423.27649,
+        "science_score": 415.70987,
+        "average_pisa_score": 415.7,
+        "spending_category": "Medium",
+        "spending_change": 0.17,
+        "score_change": -1.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.13945007324219,
+        "math_score": 408.80148,
+        "reading_score": 420.4689,
+        "science_score": 419.20471,
+        "average_pisa_score": 416.2,
+        "spending_category": "Low",
+        "spending_change": -0.91,
+        "score_change": 0.5
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.0658597946167,
+        "math_score": 395.02991,
+        "reading_score": 415.35895,
+        "science_score": 409.8866,
+        "average_pisa_score": 406.8,
+        "spending_category": "Low",
+        "spending_change": -0.07,
+        "score_change": -9.4
+      }
+    ]
+  },
+  {
+    "country": "Netherlands",
+    "country_code": "NL",
+    "summary": {
+      "avg_spending": 5.14,
+      "avg_pisa_score": 510.63,
+      "avg_math": 520.21,
+      "avg_reading": 498.07,
+      "avg_science": 511.57,
+      "min_spending": 4.58,
+      "max_spending": 5.39,
+      "min_pisa_score": 480.1,
+      "max_pisa_score": 525.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.58325004577637,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.0199499130249,
+        "math_score": 537.8233,
+        "reading_score": 513.11896,
+        "science_score": NaN,
+        "average_pisa_score": 525.5,
+        "spending_category": "Medium",
+        "spending_change": 0.44,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 5.01913976669312,
+        "math_score": 530.65405,
+        "reading_score": 506.74698,
+        "science_score": 524.86151,
+        "average_pisa_score": 520.8,
+        "spending_category": "Medium",
+        "spending_change": 0.0,
+        "score_change": -4.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.38561010360718,
+        "math_score": 525.83569,
+        "reading_score": 508.40372,
+        "science_score": 522.21814,
+        "average_pisa_score": 518.8,
+        "spending_category": "High",
+        "spending_change": 0.37,
+        "score_change": -2.0
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 5.36694002151489,
+        "math_score": 522.97174,
+        "reading_score": 511.22998,
+        "science_score": 522.05585,
+        "average_pisa_score": 518.8,
+        "spending_category": "Medium",
+        "spending_change": -0.02,
+        "score_change": 0.0
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.27802991867065,
+        "math_score": 512.25281,
+        "reading_score": 502.95905,
+        "science_score": 508.5748,
+        "average_pisa_score": 507.9,
+        "spending_category": "Medium",
+        "spending_change": -0.09,
+        "score_change": -10.9
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.26723003387451,
+        "math_score": 519.23096,
+        "reading_score": 484.78372,
+        "science_score": 503.38382,
+        "average_pisa_score": 502.5,
+        "spending_category": "Medium",
+        "spending_change": -0.01,
+        "score_change": -5.4
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.17918014526367,
+        "math_score": 492.67563,
+        "reading_score": 459.24292,
+        "science_score": 488.31683,
+        "average_pisa_score": 480.1,
+        "spending_category": "Medium",
+        "spending_change": -0.09,
+        "score_change": -22.4
+      }
+    ]
+  },
+  {
+    "country": "New Zealand",
+    "country_code": "NZ",
+    "summary": {
+      "avg_spending": 5.43,
+      "avg_pisa_score": 514.07,
+      "avg_math": 504.76,
+      "avg_reading": 515.04,
+      "avg_science": 517.33,
+      "min_spending": 5.19,
+      "max_spending": 5.71,
+      "min_pisa_score": 494.7,
+      "max_pisa_score": 528.8,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.60442018508911,
+        "math_score": NaN,
+        "reading_score": 528.79974,
+        "science_score": NaN,
+        "average_pisa_score": 528.8,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 523.48657,
+        "reading_score": 521.55151,
+        "science_score": NaN,
+        "average_pisa_score": 522.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -6.3
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 521.98883,
+        "reading_score": 521.03265,
+        "science_score": 530.38434,
+        "average_pisa_score": 524.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 2.0
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 519.30084,
+        "reading_score": 520.88,
+        "science_score": 532.0069,
+        "average_pisa_score": 524.1,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -0.4
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 499.74991,
+        "reading_score": 512.18677,
+        "science_score": 515.63629,
+        "average_pisa_score": 509.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -14.9
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.70734977722168,
+        "math_score": 495.22327,
+        "reading_score": 509.27072,
+        "science_score": 513.30353,
+        "average_pisa_score": 505.9,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": -3.3
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.19308996200562,
+        "math_score": 494.48969,
+        "reading_score": 505.72729,
+        "science_score": 508.49072,
+        "average_pisa_score": 502.9,
+        "spending_category": "Medium",
+        "spending_change": -0.51,
+        "score_change": -3.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.22557020187378,
+        "math_score": 479.07419,
+        "reading_score": 500.853,
+        "science_score": 504.1293,
+        "average_pisa_score": 494.7,
+        "spending_category": "Medium",
+        "spending_change": 0.03,
+        "score_change": -8.2
+      }
+    ]
+  },
+  {
+    "country": "Norway",
+    "country_code": "NO",
+    "summary": {
+      "avg_spending": 6.9,
+      "avg_pisa_score": 495.22,
+      "avg_math": 491.93,
+      "avg_reading": 498.21,
+      "avg_science": 491.34,
+      "min_spending": 5.46,
+      "max_spending": 7.6,
+      "min_pisa_score": 474.4,
+      "max_pisa_score": 505.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 6.45934009552002,
+        "math_score": NaN,
+        "reading_score": 505.28098,
+        "science_score": NaN,
+        "average_pisa_score": 505.3,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 7.39933013916016,
+        "math_score": 495.18539,
+        "reading_score": 499.74023,
+        "science_score": NaN,
+        "average_pisa_score": 497.5,
+        "spending_category": "High",
+        "spending_change": 0.94,
+        "score_change": -7.8
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 6.35822010040283,
+        "math_score": 489.84634,
+        "reading_score": 484.29257,
+        "science_score": 486.52795,
+        "average_pisa_score": 486.9,
+        "spending_category": "High",
+        "spending_change": -1.04,
+        "score_change": -10.6
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 7.07067012786865,
+        "math_score": 497.95569,
+        "reading_score": 503.23001,
+        "science_score": 499.8757,
+        "average_pisa_score": 500.4,
+        "spending_category": "High",
+        "spending_change": 0.71,
+        "score_change": 13.5
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 7.32766008377075,
+        "math_score": 489.37308,
+        "reading_score": 503.93668,
+        "science_score": 494.52393,
+        "average_pisa_score": 495.9,
+        "spending_category": "High",
+        "spending_change": 0.26,
+        "score_change": -4.5
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 7.52334976196289,
+        "math_score": 501.72983,
+        "reading_score": 513.19116,
+        "science_score": 498.48111,
+        "average_pisa_score": 504.5,
+        "spending_category": "High",
+        "spending_change": 0.2,
+        "score_change": 8.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 7.59563016891479,
+        "math_score": 500.96378,
+        "reading_score": 499.45096,
+        "science_score": 490.41315,
+        "average_pisa_score": 496.9,
+        "spending_category": "High",
+        "spending_change": 0.07,
+        "score_change": -7.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.45586013793945,
+        "math_score": 468.44995,
+        "reading_score": 476.52386,
+        "science_score": 478.22647,
+        "average_pisa_score": 474.4,
+        "spending_category": "High",
+        "spending_change": -2.14,
+        "score_change": -22.5
+      }
+    ]
+  },
+  {
+    "country": "Poland",
+    "country_code": "PL",
+    "summary": {
+      "avg_spending": 4.87,
+      "avg_pisa_score": 500.42,
+      "avg_math": 501.01,
+      "avg_reading": 501.04,
+      "avg_science": 507.22,
+      "min_spending": 4.31,
+      "max_spending": 5.31,
+      "min_pisa_score": 479.1,
+      "max_pisa_score": 520.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.96281003952026,
+        "math_score": NaN,
+        "reading_score": 479.12167,
+        "science_score": NaN,
+        "average_pisa_score": 479.1,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.30664014816284,
+        "math_score": 490.23877,
+        "reading_score": 496.60526,
+        "science_score": NaN,
+        "average_pisa_score": 493.4,
+        "spending_category": "Medium",
+        "spending_change": 0.34,
+        "score_change": 14.3
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 5.18850994110107,
+        "math_score": 495.4285,
+        "reading_score": 507.63953,
+        "science_score": 497.80649,
+        "average_pisa_score": 500.3,
+        "spending_category": "Medium",
+        "spending_change": -0.12,
+        "score_change": 6.9
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.97664022445679,
+        "math_score": 494.80292,
+        "reading_score": 500.47849,
+        "science_score": 508.0683,
+        "average_pisa_score": 501.1,
+        "spending_category": "Medium",
+        "spending_change": -0.21,
+        "score_change": 0.8
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.83311986923218,
+        "math_score": 517.5011,
+        "reading_score": 518.18689,
+        "science_score": 525.81647,
+        "average_pisa_score": 520.5,
+        "spending_category": "Medium",
+        "spending_change": -0.14,
+        "score_change": 19.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.78747987747192,
+        "math_score": 504.46924,
+        "reading_score": 505.69708,
+        "science_score": 501.43533,
+        "average_pisa_score": 503.9,
+        "spending_category": "Medium",
+        "spending_change": -0.05,
+        "score_change": -16.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.55985021591187,
+        "math_score": 515.64789,
+        "reading_score": 511.85568,
+        "science_score": 511.03555,
+        "average_pisa_score": 512.8,
+        "spending_category": "Medium",
+        "spending_change": -0.23,
+        "score_change": 8.9
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.31372976303101,
+        "math_score": 488.96005,
+        "reading_score": 488.71362,
+        "science_score": 499.16437,
+        "average_pisa_score": 492.3,
+        "spending_category": "Low",
+        "spending_change": -0.25,
+        "score_change": -20.5
+      }
+    ]
+  },
+  {
+    "country": "Portugal",
+    "country_code": "PT",
+    "summary": {
+      "avg_spending": 5.0,
+      "avg_pisa_score": 482.15,
+      "avg_math": 480.31,
+      "avg_reading": 482.95,
+      "avg_science": 488.95,
+      "min_spending": 4.55,
+      "max_spending": 5.56,
+      "min_pisa_score": 470.2,
+      "max_pisa_score": 497.0,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.16384983062744,
+        "math_score": NaN,
+        "reading_score": 470.15463,
+        "science_score": NaN,
+        "average_pisa_score": 470.2,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.28152990341187,
+        "math_score": 466.01669,
+        "reading_score": 477.56863,
+        "science_score": NaN,
+        "average_pisa_score": 471.8,
+        "spending_category": "Medium",
+        "spending_change": 0.12,
+        "score_change": 1.6
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.90767002105713,
+        "math_score": 466.16098,
+        "reading_score": 472.30429,
+        "science_score": 474.30588,
+        "average_pisa_score": 470.9,
+        "spending_category": "Medium",
+        "spending_change": -0.37,
+        "score_change": -0.9
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.56314992904663,
+        "math_score": 486.88831,
+        "reading_score": 489.33493,
+        "science_score": 492.94998,
+        "average_pisa_score": 489.7,
+        "spending_category": "High",
+        "spending_change": 0.66,
+        "score_change": 18.8
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.94226980209351,
+        "math_score": 487.06317,
+        "reading_score": 487.75769,
+        "science_score": 489.27472,
+        "average_pisa_score": 488.0,
+        "spending_category": "Medium",
+        "spending_change": -0.62,
+        "score_change": -1.7
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.8942699432373,
+        "math_score": 491.62695,
+        "reading_score": 498.12891,
+        "science_score": 501.10007,
+        "average_pisa_score": 497.0,
+        "spending_category": "Medium",
+        "spending_change": -0.05,
+        "score_change": 9.0
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.67940998077393,
+        "math_score": 492.4874,
+        "reading_score": 491.80078,
+        "science_score": 491.67734,
+        "average_pisa_score": 492.0,
+        "spending_category": "Medium",
+        "spending_change": -0.21,
+        "score_change": -5.0
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.55159997940063,
+        "math_score": 471.91052,
+        "reading_score": 476.58862,
+        "science_score": 484.37347,
+        "average_pisa_score": 477.6,
+        "spending_category": "Medium",
+        "spending_change": -0.13,
+        "score_change": -14.4
+      }
+    ]
+  },
+  {
+    "country": "Romania",
+    "country_code": "RO",
+    "summary": {
+      "avg_spending": 3.41,
+      "avg_pisa_score": 428.3,
+      "avg_math": 431.34,
+      "avg_reading": 424.63,
+      "avg_science": 428.92,
+      "min_spending": 2.82,
+      "max_spending": 4.31,
+      "min_pisa_score": 409.7,
+      "max_pisa_score": 440.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 2.86862993240356,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.54397010803223,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": 0.68,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.30650997161865,
+        "math_score": 414.79596,
+        "reading_score": 395.93173,
+        "science_score": 418.38638,
+        "average_pisa_score": 409.7,
+        "spending_category": "Low",
+        "spending_change": 0.76,
+        "score_change": NaN
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.00193977355957,
+        "math_score": 427.07916,
+        "reading_score": 424.45834,
+        "science_score": 428.17889,
+        "average_pisa_score": 426.6,
+        "spending_category": "Low",
+        "spending_change": -0.3,
+        "score_change": 16.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 2.8234601020813,
+        "math_score": 444.55423,
+        "reading_score": 437.59949,
+        "science_score": 438.76807,
+        "average_pisa_score": 440.3,
+        "spending_category": "Low",
+        "spending_change": -1.18,
+        "score_change": 13.7
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.10693001747131,
+        "math_score": 443.95432,
+        "reading_score": 433.61661,
+        "science_score": 434.88486,
+        "average_pisa_score": 437.5,
+        "spending_category": "Low",
+        "spending_change": 0.28,
+        "score_change": -2.8
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 3.31710004806519,
+        "math_score": 429.91684,
+        "reading_score": 427.70316,
+        "science_score": 425.76123,
+        "average_pisa_score": 427.8,
+        "spending_category": "Low",
+        "spending_change": 0.21,
+        "score_change": -9.7
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 3.2788200378418,
+        "math_score": 427.76001,
+        "reading_score": 428.496,
+        "science_score": 427.51111,
+        "average_pisa_score": 427.9,
+        "spending_category": "Low",
+        "spending_change": -0.04,
+        "score_change": 0.1
+      }
+    ]
+  },
+  {
+    "country": "South Korea",
+    "country_code": "KR",
+    "summary": {
+      "avg_spending": 4.91,
+      "avg_pisa_score": 531.35,
+      "avg_math": 538.15,
+      "avg_reading": 529.6,
+      "avg_science": 526.76,
+      "min_spending": 4.45,
+      "max_spending": 5.81,
+      "min_pisa_score": 519.1,
+      "max_pisa_score": 542.4,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 524.75427,
+        "science_score": NaN,
+        "average_pisa_score": 524.8,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 542.22736,
+        "reading_score": 534.09125,
+        "science_score": NaN,
+        "average_pisa_score": 538.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 13.4
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 547.4585,
+        "reading_score": 556.02191,
+        "science_score": 522.14813,
+        "average_pisa_score": 541.9,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 3.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 546.22852,
+        "reading_score": 539.26746,
+        "science_score": 537.98621,
+        "average_pisa_score": 541.2,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -0.7
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 553.76666,
+        "reading_score": 535.79047,
+        "science_score": 537.7876,
+        "average_pisa_score": 542.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 1.2
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.45423984527588,
+        "math_score": 524.1062,
+        "reading_score": 517.43671,
+        "science_score": 515.80994,
+        "average_pisa_score": 519.1,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": -23.3
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.45807981491089,
+        "math_score": 525.93298,
+        "reading_score": 514.05231,
+        "science_score": 519.00726,
+        "average_pisa_score": 519.7,
+        "spending_category": "Low",
+        "spending_change": 0.0,
+        "score_change": 0.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 5.81446981430054,
+        "math_score": 527.30249,
+        "reading_score": 515.41541,
+        "science_score": 527.82245,
+        "average_pisa_score": 523.5,
+        "spending_category": "High",
+        "spending_change": 1.36,
+        "score_change": 3.8
+      }
+    ]
+  },
+  {
+    "country": "Spain",
+    "country_code": "ES",
+    "summary": {
+      "avg_spending": 4.36,
+      "avg_pisa_score": 484.91,
+      "avg_math": 481.98,
+      "avg_reading": 481.83,
+      "avg_science": 490.09,
+      "min_spending": 4.15,
+      "max_spending": 4.9,
+      "min_pisa_score": 476.4,
+      "max_pisa_score": 492.6,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.16786003112793,
+        "math_score": NaN,
+        "reading_score": 492.55298,
+        "science_score": NaN,
+        "average_pisa_score": 492.6,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.17126989364624,
+        "math_score": 485.10806,
+        "reading_score": 480.53799,
+        "science_score": NaN,
+        "average_pisa_score": 482.8,
+        "spending_category": "Low",
+        "spending_change": 0.0,
+        "score_change": -9.8
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.18001985549927,
+        "math_score": 479.95752,
+        "reading_score": 460.83011,
+        "science_score": 488.42453,
+        "average_pisa_score": 476.4,
+        "spending_category": "Low",
+        "spending_change": 0.01,
+        "score_change": -6.4
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.89520978927612,
+        "math_score": 483.49313,
+        "reading_score": 481.04233,
+        "science_score": 488.25464,
+        "average_pisa_score": 484.3,
+        "spending_category": "Medium",
+        "spending_change": 0.72,
+        "score_change": 7.9
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.46011018753052,
+        "math_score": 484.31931,
+        "reading_score": 487.93918,
+        "science_score": 496.44583,
+        "average_pisa_score": 489.6,
+        "spending_category": "Low",
+        "spending_change": -0.44,
+        "score_change": 5.3
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.24902009963989,
+        "math_score": 485.84323,
+        "reading_score": 495.57645,
+        "science_score": 492.78613,
+        "average_pisa_score": 491.4,
+        "spending_category": "Low",
+        "spending_change": -0.21,
+        "score_change": 1.8
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.15046977996826,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": -0.1,
+        "score_change": NaN
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.58553981781006,
+        "math_score": 473.1402,
+        "reading_score": 474.3071,
+        "science_score": 484.53366,
+        "average_pisa_score": 477.3,
+        "spending_category": "Medium",
+        "spending_change": 0.44,
+        "score_change": NaN
+      }
+    ]
+  },
+  {
+    "country": "Sweden",
+    "country_code": "SE",
+    "summary": {
+      "avg_spending": 7.1,
+      "avg_pisa_score": 499.46,
+      "avg_math": 494.57,
+      "avg_reading": 501.45,
+      "avg_science": 494.94,
+      "min_spending": 6.37,
+      "max_spending": 7.7,
+      "min_pisa_score": 482.1,
+      "max_pisa_score": 516.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 6.7383599281311,
+        "math_score": NaN,
+        "reading_score": 516.33118,
+        "science_score": NaN,
+        "average_pisa_score": 516.3,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 6.79678010940552,
+        "math_score": 509.04645,
+        "reading_score": 514.2674,
+        "science_score": NaN,
+        "average_pisa_score": 511.7,
+        "spending_category": "High",
+        "spending_change": 0.06,
+        "score_change": -4.6
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 6.37276983261108,
+        "math_score": 502.35638,
+        "reading_score": 507.31287,
+        "science_score": 503.33401,
+        "average_pisa_score": 504.3,
+        "spending_category": "High",
+        "spending_change": -0.42,
+        "score_change": -7.4
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 6.78425979614258,
+        "math_score": 494.23819,
+        "reading_score": 497.44943,
+        "science_score": 495.1059,
+        "average_pisa_score": 495.6,
+        "spending_category": "High",
+        "spending_change": 0.41,
+        "score_change": -8.7
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 7.57456016540527,
+        "math_score": 478.26065,
+        "reading_score": 483.33499,
+        "science_score": 484.79898,
+        "average_pisa_score": 482.1,
+        "spending_category": "High",
+        "spending_change": 0.79,
+        "score_change": -13.5
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 7.49443006515503,
+        "math_score": 493.91812,
+        "reading_score": 500.15561,
+        "science_score": 493.42236,
+        "average_pisa_score": 495.8,
+        "spending_category": "High",
+        "spending_change": -0.08,
+        "score_change": 13.7
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 7.69824981689453,
+        "math_score": 502.3877,
+        "reading_score": 505.78522,
+        "science_score": 499.4447,
+        "average_pisa_score": 502.5,
+        "spending_category": "High",
+        "spending_change": 0.2,
+        "score_change": 6.7
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 7.31909990310669,
+        "math_score": 481.76605,
+        "reading_score": 486.97516,
+        "science_score": 493.54932,
+        "average_pisa_score": 487.4,
+        "spending_category": "High",
+        "spending_change": -0.38,
+        "score_change": -15.1
+      }
+    ]
+  },
+  {
+    "country": "Switzerland",
+    "country_code": "CH",
+    "summary": {
+      "avg_spending": 4.94,
+      "avg_pisa_score": 507.31,
+      "avg_math": 523.67,
+      "avg_reading": 495.22,
+      "avg_science": 507.78,
+      "min_spending": 4.66,
+      "max_spending": 5.38,
+      "min_pisa_score": 494.4,
+      "max_pisa_score": 518.4,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.65878009796143,
+        "math_score": NaN,
+        "reading_score": 494.37161,
+        "science_score": NaN,
+        "average_pisa_score": 494.4,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 5.38400983810425,
+        "math_score": 526.55316,
+        "reading_score": 499.1214,
+        "science_score": NaN,
+        "average_pisa_score": 512.8,
+        "spending_category": "Medium",
+        "spending_change": 0.73,
+        "score_change": 18.4
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.84120988845825,
+        "math_score": 529.65613,
+        "reading_score": 499.27777,
+        "science_score": 511.5239,
+        "average_pisa_score": 513.5,
+        "spending_category": "Medium",
+        "spending_change": -0.54,
+        "score_change": 0.7
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 4.92561006546021,
+        "math_score": 533.96063,
+        "reading_score": 500.50021,
+        "science_score": 516.5675,
+        "average_pisa_score": 517.0,
+        "spending_category": "Medium",
+        "spending_change": 0.08,
+        "score_change": 3.5
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.89862012863159,
+        "math_score": 530.93103,
+        "reading_score": 509.04025,
+        "science_score": 515.29755,
+        "average_pisa_score": 518.4,
+        "spending_category": "Medium",
+        "spending_change": -0.03,
+        "score_change": 1.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.99559020996094,
+        "math_score": 521.25055,
+        "reading_score": 492.19824,
+        "science_score": 505.50583,
+        "average_pisa_score": 506.3,
+        "spending_category": "Medium",
+        "spending_change": 0.1,
+        "score_change": -12.1
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.93008995056152,
+        "math_score": 515.3147,
+        "reading_score": 483.92941,
+        "science_score": 495.27628,
+        "average_pisa_score": 498.2,
+        "spending_category": "Medium",
+        "spending_change": -0.07,
+        "score_change": -8.1
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 4.92419004440308,
+        "math_score": 507.9906,
+        "reading_score": 483.33173,
+        "science_score": 502.52325,
+        "average_pisa_score": 497.9,
+        "spending_category": "Medium",
+        "spending_change": -0.01,
+        "score_change": -0.3
+      }
+    ]
+  },
+  {
+    "country": "Thailand",
+    "country_code": "TH",
+    "summary": {
+      "avg_spending": 3.89,
+      "avg_pisa_score": 416.79,
+      "avg_math": 415.33,
+      "avg_reading": 411.42,
+      "avg_science": 424.45,
+      "min_spending": 2.61,
+      "max_spending": 5.25,
+      "min_pisa_score": 394.0,
+      "max_pisa_score": 437.3,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 5.25345993041992,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 3.72561001777649,
+        "math_score": 416.97797,
+        "reading_score": 419.91483,
+        "science_score": NaN,
+        "average_pisa_score": 418.4,
+        "spending_category": "Low",
+        "spending_change": -1.53,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.05038022994995,
+        "math_score": 417.0726,
+        "reading_score": 416.75177,
+        "science_score": 421.01147,
+        "average_pisa_score": 418.3,
+        "spending_category": "Low",
+        "spending_change": 0.32,
+        "score_change": -0.1
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 3.86193990707398,
+        "math_score": 418.58392,
+        "reading_score": 421.37442,
+        "science_score": 425.2963,
+        "average_pisa_score": 421.8,
+        "spending_category": "Low",
+        "spending_change": -0.19,
+        "score_change": 3.5
+      },
+      {
+        "year": 2012,
+        "spending_gdp": 4.53670978546143,
+        "math_score": 426.73749,
+        "reading_score": 441.21994,
+        "science_score": 443.99994,
+        "average_pisa_score": 437.3,
+        "spending_category": "Medium",
+        "spending_change": 0.67,
+        "score_change": 15.5
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 3.86397622727286,
+        "math_score": 415.46381,
+        "reading_score": 409.13013,
+        "science_score": 421.33731,
+        "average_pisa_score": 415.3,
+        "spending_category": "Low",
+        "spending_change": -0.67,
+        "score_change": -22.0
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 3.19769395901619,
+        "math_score": 418.55551,
+        "reading_score": 392.88864,
+        "science_score": 425.81345,
+        "average_pisa_score": 412.4,
+        "spending_category": "Low",
+        "spending_change": -0.67,
+        "score_change": -2.9
+      },
+      {
+        "year": 2022,
+        "spending_gdp": 2.61187022798634,
+        "math_score": 393.94534,
+        "reading_score": 378.66299,
+        "science_score": 409.26431,
+        "average_pisa_score": 394.0,
+        "spending_category": "Low",
+        "spending_change": -0.59,
+        "score_change": -18.4
+      }
+    ]
+  },
+  {
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "summary": {
+      "avg_spending": 4.94,
+      "avg_pisa_score": 500.35,
+      "avg_math": 494.17,
+      "avg_reading": 497.48,
+      "avg_science": 509.36,
+      "min_spending": 4.02,
+      "max_spending": 5.55,
+      "min_pisa_score": 494.3,
+      "max_pisa_score": 503.5,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": 4.01821994781494,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Low",
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": 4.8012900352478,
+        "math_score": NaN,
+        "reading_score": NaN,
+        "science_score": NaN,
+        "average_pisa_score": NaN,
+        "spending_category": "Medium",
+        "spending_change": 0.78,
+        "score_change": NaN
+      },
+      {
+        "year": 2006,
+        "spending_gdp": 4.97649002075195,
+        "math_score": 495.44415,
+        "reading_score": 495.0835,
+        "science_score": 514.77356,
+        "average_pisa_score": 501.8,
+        "spending_category": "Medium",
+        "spending_change": 0.18,
+        "score_change": NaN
+      },
+      {
+        "year": 2009,
+        "spending_gdp": 5.06263017654419,
+        "math_score": 492.41409,
+        "reading_score": 494.18201,
+        "science_score": 513.71027,
+        "average_pisa_score": 500.1,
+        "spending_category": "Medium",
+        "spending_change": 0.09,
+        "score_change": -1.7
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 493.93423,
+        "reading_score": 499.32312,
+        "science_score": 514.12933,
+        "average_pisa_score": 502.5,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 2.4
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 5.55452013015747,
+        "math_score": 492.47852,
+        "reading_score": 497.97192,
+        "science_score": 509.2215,
+        "average_pisa_score": 499.9,
+        "spending_category": "High",
+        "spending_change": NaN,
+        "score_change": -2.6
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 5.20437002182007,
+        "math_score": 501.7699,
+        "reading_score": 503.9281,
+        "science_score": 504.66748,
+        "average_pisa_score": 503.5,
+        "spending_category": "Medium",
+        "spending_change": -0.35,
+        "score_change": 3.6
+      },
+      {
+        "year": 2022,
+        "spending_gdp": NaN,
+        "math_score": 488.9751,
+        "reading_score": 494.40463,
+        "science_score": 499.67023,
+        "average_pisa_score": 494.3,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -9.2
+      }
+    ]
+  },
+  {
+    "country": "United States",
+    "country_code": "US",
+    "summary": {
+      "avg_spending": 4.91,
+      "avg_pisa_score": 491.98,
+      "avg_math": 476.97,
+      "avg_reading": 500.46,
+      "avg_science": 497.73,
+      "min_spending": 4.9,
+      "max_spending": 4.93,
+      "min_pisa_score": 481.6,
+      "max_pisa_score": 504.4,
+      "n_years": 8
+    },
+    "time_series": [
+      {
+        "year": 2000,
+        "spending_gdp": NaN,
+        "math_score": NaN,
+        "reading_score": 504.41968,
+        "science_score": NaN,
+        "average_pisa_score": 504.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": NaN
+      },
+      {
+        "year": 2003,
+        "spending_gdp": NaN,
+        "math_score": 482.88278,
+        "reading_score": 495.18585,
+        "science_score": NaN,
+        "average_pisa_score": 489.0,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -15.4
+      },
+      {
+        "year": 2006,
+        "spending_gdp": NaN,
+        "math_score": 474.35214,
+        "reading_score": NaN,
+        "science_score": 488.90683,
+        "average_pisa_score": 481.6,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -7.4
+      },
+      {
+        "year": 2009,
+        "spending_gdp": NaN,
+        "math_score": 487.39651,
+        "reading_score": 499.82681,
+        "science_score": 502.00226,
+        "average_pisa_score": 496.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": 14.8
+      },
+      {
+        "year": 2012,
+        "spending_gdp": NaN,
+        "math_score": 481.36679,
+        "reading_score": 497.58173,
+        "science_score": 497.40982,
+        "average_pisa_score": 492.1,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -4.3
+      },
+      {
+        "year": 2015,
+        "spending_gdp": 4.93063020706177,
+        "math_score": 469.62848,
+        "reading_score": 496.93509,
+        "science_score": 496.24243,
+        "average_pisa_score": 487.6,
+        "spending_category": "Medium",
+        "spending_change": NaN,
+        "score_change": -4.5
+      },
+      {
+        "year": 2018,
+        "spending_gdp": 4.89502000808716,
+        "math_score": 478.24472,
+        "reading_score": 505.35278,
+        "science_score": 502.38004,
+        "average_pisa_score": 495.3,
+        "spending_category": "Medium",
+        "spending_change": -0.04,
+        "score_change": 7.7
+      },
+      {
+        "year": 2022,
+        "spending_gdp": NaN,
+        "math_score": 464.88803,
+        "reading_score": 503.93756,
+        "science_score": 499.41406,
+        "average_pisa_score": 489.4,
+        "spending_category": null,
+        "spending_change": NaN,
+        "score_change": -5.9
+      }
+    ]
+  }
+]

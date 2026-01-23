@@ -1,0 +1,14 @@
+Variable,Description,Type,Source
+country,Country name (standardized),Text,Standardized
+country_code,ISO2 country code,Text,World Bank
+year,PISA assessment year,Integer,PISA
+spending_gdp,Government expenditure on education as % of GDP,Numeric,World Bank
+math_score,PISA mathematics score,Numeric,PISA
+reading_score,PISA reading score,Numeric,PISA
+science_score,PISA science score,Numeric,PISA
+average_pisa_score,"Average PISA score (mean of math, reading, science)",Numeric,Calculated
+spending_category,Spending category (Low/Medium/High terciles),Categorical,Calculated
+spending_change,Year-over-year change in spending_gdp (percentage points),Numeric,Calculated
+score_change,Year-over-year change in average_pisa_score (points),Numeric,Calculated
+spending_direction,Direction of spending change (Increase/Decrease/No change),Categorical,Calculated
+score_direction,Direction of score change (Increase/Decrease/No change),Categorical,Calculated
