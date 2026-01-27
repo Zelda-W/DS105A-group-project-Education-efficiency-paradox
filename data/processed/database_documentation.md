@@ -4,7 +4,7 @@
 - **File:** education_analysis.db
 - **Location:** data/processed/
 - **Size:** 220.00 KB
-- **Created:** 2026-01-26 12:32:08
+- **Created:** 2026-01-27 09:47:14
 - **Format:** SQLite 3
 
 ## Tables Overview
