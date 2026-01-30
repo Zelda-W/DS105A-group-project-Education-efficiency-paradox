@@ -1,0 +1,17 @@
+Country,Code,Missing Years,Missing Count,Critical
+Australia,AUS,"[2000, 2003, 2006, 2009, 2012, 2015, 2018]",7,True
+France,FRA,"[2000, 2003, 2006, 2009, 2012, 2015]",6,True
+United States,USA,"[2000, 2003, 2006, 2009, 2012, 2022]",6,True
+Korea,KOR,"[2000, 2003, 2006, 2009, 2012]",5,True
+Germany,DEU,"[2000, 2003, 2006, 2009]",4,False
+New Zealand,NZL,"[2003, 2006, 2009, 2012]",4,False
+Canada,CAN,"[2003, 2006, 2012]",3,False
+Belgium,BEL,"[2000, 2003, 2006]",3,False
+Greece,GRC,"[2006, 2009, 2012]",3,False
+Indonesia,IDN,"[2000, 2006]",2,False
+United Kingdom,GBR,"[2012, 2022]",2,False
+Japan,JPN,"[2009, 2022]",2,False
+Chile,CHL,[2012],1,False
+Denmark,DNK,[2015],1,False
+Brazil,BRA,[2003],1,False
+Ireland,IRL,[2022],1,False
