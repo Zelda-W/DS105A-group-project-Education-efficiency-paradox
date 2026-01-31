@@ -3,8 +3,8 @@
 ## Database Information
 - **File:** education_analysis.db
 - **Location:** data/processed/
-- **Size:** 220.00 KB
-- **Created:** 2026-01-27 14:37:51
+- **Size:** 224.00 KB
+- **Created:** 2026-01-31 13:36:24
 - **Format:** SQLite 3
 
 ## Tables Overview
@@ -43,6 +43,20 @@ pisa_name                      TEXT
 wb_code                        TEXT            
 wb_name                        TEXT            
 standard_name                  TEXT            
+```
+
+### data_lineage
+**Records:** 7
+**Columns:** 6
+
+**Schema:**
+```sql
+Stage                          TEXT            
+Notebook                       TEXT            
+Input                          TEXT            
+Output                         TEXT            
+Records                        TEXT            
+Key Actions                    TEXT            
 ```
 
 ### integrated_data

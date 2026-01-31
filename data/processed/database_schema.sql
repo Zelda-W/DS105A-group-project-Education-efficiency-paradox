@@ -26,6 +26,16 @@ CREATE TABLE "country_mapping" (
   "standard_name" TEXT
 );
 
+-- data_lineage
+CREATE TABLE "data_lineage" (
+"Stage" TEXT,
+  "Notebook" TEXT,
+  "Input" TEXT,
+  "Output" TEXT,
+  "Records" TEXT,
+  "Key Actions" TEXT
+);
+
 -- integrated_data
 CREATE TABLE integrated_data (
         country TEXT,
