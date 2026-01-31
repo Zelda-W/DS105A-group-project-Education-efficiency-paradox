@@ -1,0 +1,156 @@
+[
+  {
+    "country":"France",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.6159013367
+  },
+  {
+    "country":"France",
+    "year":2013,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.6632817707
+  },
+  {
+    "country":"France",
+    "year":2014,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.6027933618
+  },
+  {
+    "country":"France",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.2305966622
+  },
+  {
+    "country":"France",
+    "year":2016,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.9339643309
+  },
+  {
+    "country":"France",
+    "year":2017,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.9993565369
+  },
+  {
+    "country":"France",
+    "year":2018,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.8375094594
+  },
+  {
+    "country":"France",
+    "year":2019,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.7079490651
+  },
+  {
+    "country":"France",
+    "year":2020,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.0681169704
+  },
+  {
+    "country":"France",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.4737659094
+  },
+  {
+    "country":"France",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.464863893
+  },
+  {
+    "country":"France",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":10450.2506876136
+  },
+  {
+    "country":"France",
+    "year":2013,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":11002.3892134244
+  },
+  {
+    "country":"France",
+    "year":2014,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":11150.2686298204
+  },
+  {
+    "country":"France",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":11181.0606634058
+  },
+  {
+    "country":"France",
+    "year":2016,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":11577.3003948798
+  },
+  {
+    "country":"France",
+    "year":2017,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":12022.1965302488
+  },
+  {
+    "country":"France",
+    "year":2018,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":12451.8500728635
+  },
+  {
+    "country":"France",
+    "year":2019,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13653.0761562942
+  },
+  {
+    "country":"France",
+    "year":2020,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13883.2936978704
+  },
+  {
+    "country":"France",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14422.4972001787
+  },
+  {
+    "country":"France",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15427.0937000399
+  }
+]

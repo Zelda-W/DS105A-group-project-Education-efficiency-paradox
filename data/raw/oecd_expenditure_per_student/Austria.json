@@ -1,0 +1,156 @@
+[
+  {
+    "country":"Austria",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6033537306
+  },
+  {
+    "country":"Austria",
+    "year":2013,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.3683031562
+  },
+  {
+    "country":"Austria",
+    "year":2014,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.9613670154
+  },
+  {
+    "country":"Austria",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.3224472463
+  },
+  {
+    "country":"Austria",
+    "year":2016,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.6581907771
+  },
+  {
+    "country":"Austria",
+    "year":2017,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.1030467245
+  },
+  {
+    "country":"Austria",
+    "year":2018,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6663007268
+  },
+  {
+    "country":"Austria",
+    "year":2019,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6872756974
+  },
+  {
+    "country":"Austria",
+    "year":2020,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.0478096522
+  },
+  {
+    "country":"Austria",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.7235467096
+  },
+  {
+    "country":"Austria",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6419414896
+  },
+  {
+    "country":"Austria",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13669.8343774433
+  },
+  {
+    "country":"Austria",
+    "year":2013,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14435.3869212183
+  },
+  {
+    "country":"Austria",
+    "year":2014,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14492.0785408548
+  },
+  {
+    "country":"Austria",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15051.5448008896
+  },
+  {
+    "country":"Austria",
+    "year":2016,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16058.4691450951
+  },
+  {
+    "country":"Austria",
+    "year":2017,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16221.0573564868
+  },
+  {
+    "country":"Austria",
+    "year":2018,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16807.3029019028
+  },
+  {
+    "country":"Austria",
+    "year":2019,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":17922.3416339292
+  },
+  {
+    "country":"Austria",
+    "year":2020,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":18170.1588485572
+  },
+  {
+    "country":"Austria",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":19355.4905502055
+  },
+  {
+    "country":"Austria",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":20941.6847281036
+  }
+]

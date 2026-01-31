@@ -1,0 +1,16 @@
+[
+  {
+    "country":"Switzerland",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.7694617668
+  },
+  {
+    "country":"Switzerland",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":18291.870927724
+  }
+]

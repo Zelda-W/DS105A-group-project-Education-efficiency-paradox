@@ -1,0 +1,156 @@
+[
+  {
+    "country":"Norway",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.1377991113
+  },
+  {
+    "country":"Norway",
+    "year":2013,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.7364450186
+  },
+  {
+    "country":"Norway",
+    "year":2014,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.277935803
+  },
+  {
+    "country":"Norway",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.3483340278
+  },
+  {
+    "country":"Norway",
+    "year":2016,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.818014103
+  },
+  {
+    "country":"Norway",
+    "year":2017,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.1495092838
+  },
+  {
+    "country":"Norway",
+    "year":2018,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.2246538149
+  },
+  {
+    "country":"Norway",
+    "year":2019,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.8855036051
+  },
+  {
+    "country":"Norway",
+    "year":2020,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.54567699
+  },
+  {
+    "country":"Norway",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":30.4234283314
+  },
+  {
+    "country":"Norway",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.4076597211
+  },
+  {
+    "country":"Norway",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14735.4087138079
+  },
+  {
+    "country":"Norway",
+    "year":2013,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15676.1813540803
+  },
+  {
+    "country":"Norway",
+    "year":2014,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15559.9711973008
+  },
+  {
+    "country":"Norway",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15394.6509081828
+  },
+  {
+    "country":"Norway",
+    "year":2016,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15779.0243439021
+  },
+  {
+    "country":"Norway",
+    "year":2017,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16937.7772393737
+  },
+  {
+    "country":"Norway",
+    "year":2018,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":17974.1357550244
+  },
+  {
+    "country":"Norway",
+    "year":2019,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":18682.0344352876
+  },
+  {
+    "country":"Norway",
+    "year":2020,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":18761.0604779902
+  },
+  {
+    "country":"Norway",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":20590.0351996813
+  },
+  {
+    "country":"Norway",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":22558.1538499611
+  }
+]

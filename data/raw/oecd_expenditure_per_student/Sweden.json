@@ -1,0 +1,156 @@
+[
+  {
+    "country":"Sweden",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.0736321009
+  },
+  {
+    "country":"Sweden",
+    "year":2013,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6378776743
+  },
+  {
+    "country":"Sweden",
+    "year":2014,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.2106440691
+  },
+  {
+    "country":"Sweden",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.37797001
+  },
+  {
+    "country":"Sweden",
+    "year":2016,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.6220794717
+  },
+  {
+    "country":"Sweden",
+    "year":2017,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.6536199376
+  },
+  {
+    "country":"Sweden",
+    "year":2018,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.7652441326
+  },
+  {
+    "country":"Sweden",
+    "year":2019,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.1942699325
+  },
+  {
+    "country":"Sweden",
+    "year":2020,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":28.5879812714
+  },
+  {
+    "country":"Sweden",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.0997486581
+  },
+  {
+    "country":"Sweden",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.9264660497
+  },
+  {
+    "country":"Sweden",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13146.2461645153
+  },
+  {
+    "country":"Sweden",
+    "year":2013,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13664.5715996664
+  },
+  {
+    "country":"Sweden",
+    "year":2014,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13681.3841262042
+  },
+  {
+    "country":"Sweden",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":13844.2367081447
+  },
+  {
+    "country":"Sweden",
+    "year":2016,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14405.0796045799
+  },
+  {
+    "country":"Sweden",
+    "year":2017,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":14749.1994183629
+  },
+  {
+    "country":"Sweden",
+    "year":2018,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":15280.7999260361
+  },
+  {
+    "country":"Sweden",
+    "year":2019,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16075.7176071835
+  },
+  {
+    "country":"Sweden",
+    "year":2020,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":16435.0205158953
+  },
+  {
+    "country":"Sweden",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":17000.1340128022
+  },
+  {
+    "country":"Sweden",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":17804.2955369626
+  }
+]

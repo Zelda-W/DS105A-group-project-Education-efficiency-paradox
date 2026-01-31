@@ -1,0 +1,156 @@
+[
+  {
+    "country":"Latvia",
+    "year":2012,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.6735738428
+  },
+  {
+    "country":"Latvia",
+    "year":2013,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":29.6568469529
+  },
+  {
+    "country":"Latvia",
+    "year":2014,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.3035281216
+  },
+  {
+    "country":"Latvia",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":31.7361295169
+  },
+  {
+    "country":"Latvia",
+    "year":2016,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.9465055698
+  },
+  {
+    "country":"Latvia",
+    "year":2017,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":25.7330385473
+  },
+  {
+    "country":"Latvia",
+    "year":2018,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":26.1841453962
+  },
+  {
+    "country":"Latvia",
+    "year":2019,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.4972418791
+  },
+  {
+    "country":"Latvia",
+    "year":2020,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":27.9698332234
+  },
+  {
+    "country":"Latvia",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":25.7055932645
+  },
+  {
+    "country":"Latvia",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":23.117379422
+  },
+  {
+    "country":"Latvia",
+    "year":2012,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":5673.311996236
+  },
+  {
+    "country":"Latvia",
+    "year":2013,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":6479.5403900501
+  },
+  {
+    "country":"Latvia",
+    "year":2014,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":7189.8599543047
+  },
+  {
+    "country":"Latvia",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":7661.2606732234
+  },
+  {
+    "country":"Latvia",
+    "year":2016,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":6953.4998006314
+  },
+  {
+    "country":"Latvia",
+    "year":2017,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":7118.0755525227
+  },
+  {
+    "country":"Latvia",
+    "year":2018,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":7811.2825310304
+  },
+  {
+    "country":"Latvia",
+    "year":2019,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":8856.7973480366
+  },
+  {
+    "country":"Latvia",
+    "year":2020,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":9155.7310866155
+  },
+  {
+    "country":"Latvia",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":9487.1430157812
+  },
+  {
+    "country":"Latvia",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":9204.3909009304
+  }
+]

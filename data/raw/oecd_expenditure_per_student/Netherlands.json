@@ -1,0 +1,44 @@
+[
+  {
+    "country":"Netherlands",
+    "year":2015,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":25.1248897194
+  },
+  {
+    "country":"Netherlands",
+    "year":2021,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":25.6009838372
+  },
+  {
+    "country":"Netherlands",
+    "year":2022,
+    "measure":"pct_gdp_per_capita",
+    "unit_info":"Combined unit of measure: Percentage of GDP per capita",
+    "value":24.8673710088
+  },
+  {
+    "country":"Netherlands",
+    "year":2015,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":12806.1856361005
+  },
+  {
+    "country":"Netherlands",
+    "year":2021,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":17555.5513168339
+  },
+  {
+    "country":"Netherlands",
+    "year":2022,
+    "measure":"usd_ppp_per_student",
+    "unit_info":"Combined unit of measure: US dollars per student, PPP converted, Current prices",
+    "value":19185.7102144554
+  }
+]
