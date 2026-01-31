@@ -3,8 +3,8 @@
 ## Database Information
 - **File:** education_analysis.db
 - **Location:** data/processed/
-- **Size:** 224.00 KB
-- **Created:** 2026-01-31 13:36:24
+- **Size:** 300.00 KB
+- **Created:** 2026-01-31 18:44:05
 - **Format:** SQLite 3
 
 ## Tables Overview
@@ -76,7 +76,7 @@ science_score                  REAL
 
 ### integrated_data_enhanced
 **Records:** 264
-**Columns:** 13
+**Columns:** 16
 
 **Schema:**
 ```sql
@@ -93,6 +93,35 @@ spending_change                REAL
 score_change                   REAL            
 spending_direction             TEXT            
 score_direction                TEXT            
+expenditure_usd_ppp_per_student REAL            
+expenditure_pct_gdp_per_capita REAL            
+spending_efficiency            REAL            
+```
+
+### oecd_expenditure_clean
+**Records:** 102
+**Columns:** 5
+
+**Schema:**
+```sql
+country                        TEXT            
+country_code                   TEXT            
+year                           INTEGER         
+expenditure_pct_gdp_per_capita REAL            
+expenditure_usd_ppp_per_student REAL            
+```
+
+### oecd_expenditure_raw
+**Records:** 578
+**Columns:** 5
+
+**Schema:**
+```sql
+country                        TEXT            
+year                           INTEGER         
+measure                        TEXT            
+unit_info                      TEXT            
+value                          REAL            
 ```
 
 ### pisa_clean

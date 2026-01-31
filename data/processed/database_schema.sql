@@ -49,21 +49,41 @@ CREATE TABLE integrated_data (
     );
 
 -- integrated_data_enhanced
-CREATE TABLE integrated_data_enhanced (
+CREATE TABLE "integrated_data_enhanced" (
+"country" TEXT,
+  "country_code" TEXT,
+  "year" INTEGER,
+  "spending_gdp" REAL,
+  "math_score" REAL,
+  "reading_score" REAL,
+  "science_score" REAL,
+  "average_pisa_score" REAL,
+  "spending_category" TEXT,
+  "spending_change" REAL,
+  "score_change" REAL,
+  "spending_direction" TEXT,
+  "score_direction" TEXT,
+  "expenditure_usd_ppp_per_student" REAL,
+  "expenditure_pct_gdp_per_capita" REAL,
+  "spending_efficiency" REAL
+);
+
+-- oecd_expenditure_clean
+CREATE TABLE "oecd_expenditure_clean" (
+"country" TEXT,
+  "country_code" TEXT,
+  "year" INTEGER,
+  "expenditure_pct_gdp_per_capita" REAL,
+  "expenditure_usd_ppp_per_student" REAL
+);
+
+-- oecd_expenditure_raw
+CREATE TABLE oecd_expenditure_raw (
         country TEXT,
-        country_code TEXT,
         year INTEGER,
-        spending_gdp REAL,
-        math_score REAL,
-        reading_score REAL,
-        science_score REAL,
-        average_pisa_score REAL,
-        spending_category TEXT,
-        spending_change REAL,
-        score_change REAL,
-        spending_direction TEXT,
-        score_direction TEXT,
-        PRIMARY KEY (country_code, year)
+        measure TEXT,
+        unit_info TEXT,
+        value REAL
     );
 
 -- pisa_clean

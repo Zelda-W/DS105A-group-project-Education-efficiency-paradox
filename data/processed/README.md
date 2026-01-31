@@ -3,7 +3,7 @@
 ## Overview
 This directory contains cleaned and transformed data for the DS105 Group Project analyzing the relationship between education spending and student performance.
 
-**Generated on:** 2026-01-31 13:36:23
+**Generated on:** 2026-01-31 18:44:05
 
 ## Files
 
@@ -91,7 +91,7 @@ This directory contains cleaned and transformed data for the DS105 Group Project
 ### integrated_data.csv
 - Contains all available data (including records with some missing values)
 - Missing values preserved as empty cells for transparency
-- Total null values: 511
+- Total null values: 998
 
 ### complete_cases.csv
 - Contains ONLY records with all variables present
