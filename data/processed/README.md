@@ -3,7 +3,7 @@
 ## Overview
 This directory contains cleaned and transformed data for the DS105 Group Project analyzing the relationship between education spending and student performance.
 
-**Generated on:** 2026-02-01 23:57:07
+**Generated on:** 2026-02-02 20:25:14
 
 ## Files
 
