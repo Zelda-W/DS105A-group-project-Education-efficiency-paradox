@@ -6,18 +6,18 @@
     <title>Does More Education Spending Lead to Better Performance?</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://unpkg.com/topojson@3"></script>
     <style>
         .serif { font-family: Georgia, 'Times New Roman', serif; }
         html { scroll-behavior: smooth; }
     </style>
 </head>
 <body class="bg-white text-gray-900">
-    <!-- Progress Bar -->
     <div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-50">
         <div id="progress-bar" class="h-full bg-red-600 transition-all duration-300" style="width: 0%"></div>
     </div>
 
-    <!-- Navigation -->
     <nav class="fixed top-1 left-0 right-0 bg-white shadow-sm z-40 border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
             <h1 class="text-lg serif font-bold">Education Efficiency Paradox</h1>
@@ -33,26 +33,48 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="hero" class="pt-24 pb-16 min-h-screen flex items-center bg-white">
         <div class="max-w-4xl mx-auto px-8">
-            <div class="border-l-4 border-red-600 pl-6 mb-12">
+            <div class="border-l-4 border-red-600 pl-6 mb-8">
                 <h1 class="text-6xl serif font-bold mb-4 leading-tight text-gray-900">
                     Does more education spending lead to better student performance?
                 </h1>
                 <p class="text-2xl text-gray-600 italic">A comparative analysis of spending, performance, and efficiency across education systems</p>
             </div>
+
+            <div class="mb-12 bg-white p-6 rounded-lg shadow-lg border border-gray-300">
+                <h3 class="text-xl serif font-semibold mb-4 text-center text-gray-900">Education Efficiency: Performance vs Spending (% GDP, 2022)</h3>
+                <p class="text-center text-sm text-gray-600 mb-4">Geographic Patterns of Over/Underperformers</p>
+                <div id="world-map-container" class="w-full"></div>
+                <div class="flex justify-center items-center mt-4 gap-2">
+                    <span class="text-xs">-80</span>
+                    <div class="flex h-3">
+                        <div style="background-color: #a50026; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #d73027; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #f46d43; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #fdae61; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #fee08b; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #ffffbf; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #d9ef8b; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #a6d96a; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #66bd63; width: 24px; height: 12px;"></div>
+                        <div style="background-color: #1a9850; width: 24px; height: 12px;"></div>
+                    </div>
+                    <span class="text-xs">+40</span>
+                </div>
+                <p class="text-center text-xs text-gray-600 mt-2">Residual (Overperformer + / Underperformer -)</p>
+                <p class="text-sm text-gray-600 mt-4 italic text-center">Green countries achieve higher scores than their spending predicts. Red countries achieve lower scores. Gray countries not in dataset.</p>
+            </div>
             
             <div class="space-y-6 text-lg leading-relaxed text-gray-800">
                 <div>
                     <h2 class="text-2xl serif font-semibold mb-3 text-gray-900">The puzzle: why spending alone may not be enough</h2>
-                    <p>Governments devote substantial public resources to education, often on the premise that higher levels of spending translate into better student outcomes. Across OECD and partner countries, education expenditure accounts for a significant share of public budgets and is frequently used as a benchmark for policy commitment.</p>
-                    <p class="mt-4">Yet <strong>over the past decade, student performance has deteriorated across almost all advanced economies</strong>, raising doubts about the effectiveness of aggregate spending increases.</p>
+                    <p>Governments devote substantial public resources to education, often on the premise that higher levels of spending translate into better student outcomes. Yet <strong>over the past decade, student performance has deteriorated across almost all advanced economies</strong>, raising doubts about the effectiveness of aggregate spending increases.</p>
                 </div>
                 
                 <p class="text-xl font-semibold text-red-700">This raises a fundamental policy question: does spending more on education actually lead to better results?</p>
                 
-                <p>Drawing on international PISA data from 2012 to 2022, we combine two complementary measures: <strong>education spending as a share of GDP</strong> (capturing national effort) and <strong>expenditure per student (USD, PPP)</strong> (reflecting resources available to individual learners). Using these measures, we analyse both cross-country differences and within-country changes over time.</p>
+                <p>Drawing on international PISA data from 2012 to 2022, we combine two complementary measures: <strong>education spending as a share of GDP</strong> and <strong>expenditure per student (USD, PPP)</strong>. We analyse both cross-country differences and within-country changes over time.</p>
                 
                 <div class="bg-gray-50 border-l-4 border-gray-400 pl-6 py-4 my-8">
                     <p class="text-xl serif italic text-gray-700 leading-relaxed">Our results show that <strong>the relationship between education spending and student outcomes is far weaker, more heterogeneous, and more context-dependent than commonly assumed</strong>, suggesting that how resources are allocated and used may matter more than spending levels alone.</p>
@@ -63,28 +85,17 @@
                     <p class="text-base text-gray-800 leading-relaxed">This project does not aim to provide an econometric or causal estimate. Instead, it adopts a <strong>descriptive and exploratory approach</strong>. PISA outcomes are observed at only four discrete points in time (2012, 2015, 2018, 2022), resulting in very short within-country time series that limit statistical power and make formal causal inference inappropriate.</p>
                 </div>
             </div>
-
-            <div class="mt-12 text-center">
-                <a href="#decline" class="inline-block bg-red-600 text-white px-8 py-4 rounded-lg text-xl font-semibold hover:bg-red-700 transition-all transform hover:scale-105 shadow-lg">
-                    Explore the Analysis →
-                </a>
-            </div>
         </div>
     </section>
 
-    <!-- Decline Section -->
     <section id="decline" class="py-16 bg-red-50 border-t border-red-200">
         <div class="max-w-6xl mx-auto px-8">
             <div class="border-l-4 border-red-600 pl-6 mb-8">
                 <h2 class="text-4xl serif font-bold mb-3 text-gray-900">Performance in PISA is declining</h2>
-                <p class="text-xl text-gray-700 italic">Starting hook: is spending more the solution?</p>
+                <p class="text-xl text-gray-700 italic">Is spending more the solution?</p>
             </div>
 
-            <p class="text-lg mb-8 leading-relaxed text-gray-800">The analysis reveals a troubling pattern: <strong>32 of 33 countries (97%) experienced declining PISA scores between 2012 and 2022</strong>, with an average decline of 16.6 points. Only Sweden managed a modest improvement (+5.3 points).</p>
-
-            <div class="bg-white p-6 rounded-lg border-l-4 border-red-500 shadow-sm mb-8">
-                <p class="text-base text-gray-800 leading-relaxed"><strong>Research context (Roser & Ortiz-Ospina, 2016):</strong> "Expenditure on education does not explain well cross-country differences in learning outcomes." The Economist (2024) provides longer context: "For most of those five decades, scores kept improving. But they reached a plateau in the early 2010s." This explains why our 2012 baseline was already showing stagnation—the golden age of education improvement (1980s-1990s) had already ended.</p>
-            </div>
+            <p class="text-lg mb-8 leading-relaxed text-gray-800"><strong>32 of 33 countries (97%) experienced declining PISA scores between 2012 and 2022</strong>, with an average decline of 16.6 points.</p>
 
             <div class="grid grid-cols-3 gap-6 mb-12">
                 <div class="bg-white p-6 rounded border-l-4 border-red-700 shadow-sm">
@@ -101,583 +112,203 @@
                 </div>
             </div>
 
-            <div class="bg-white p-8 rounded-lg shadow-sm border border-red-200 mb-8">
-                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">Global performance decline (2012-2022)</h3>
-                <p class="text-sm text-gray-700 mb-4"><strong>What this shows:</strong> The declines span the entire performance spectrum, from high-performing systems like Finland (−34.3) and Netherlands (−38.7) to lower-performing countries like Thailand (−43.3). Even countries cited as education success stories suffered significant drops.</p>
-                <canvas id="declineChart" height="500"></canvas>
-                <p class="text-xs text-gray-600 mt-4 italic text-center">32 of 33 countries declined. Average: -16.6 points. Median: -14.0 points.</p>
-            </div>
-
-            <div class="border-l-4 border-red-700 pl-6 mb-8">
-                <h3 class="text-2xl serif font-semibold mb-3 text-gray-900">A natural question emerges: do spending changes protect performance?</h3>
-                <p class="text-lg text-gray-800">If performance is declining everywhere, perhaps countries that increased spending fared better?</p>
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-red-200 mb-12">
+                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">Performance changes 2012-2022</h3>
+                <canvas id="declineChart" height="400"></canvas>
             </div>
 
             <div class="bg-white p-8 rounded-lg shadow-sm border border-red-200 mb-8">
-                <h4 class="text-xl serif font-semibold mb-4 text-gray-900">No clear relationship found</h4>
-                <p class="text-lg mb-6 leading-relaxed text-gray-800"><strong>Key finding:</strong> Spending changes had zero correlation with performance changes (r = 0.094, p = 0.678). Among 22 countries with available data, <strong>countries that increased spending declined just as much as those that decreased it</strong>.</p>
-                
-                <canvas id="spendingChart" height="300"></canvas>
-                <p class="text-center text-gray-600 mt-4 text-sm">Near-flat regression line (r = 0.094) shows virtually no relationship</p>
-                
-                <div class="mt-6 bg-red-50 p-6 rounded border-l-4 border-red-400">
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>What this means:</strong> Changes in aggregate education spending from 2012-2022 neither protected countries from decline nor accelerated their losses. Countries that increased spending (right side) declined just as much as those that decreased it (left side).</p>
-                    <p class="text-base text-gray-800 leading-relaxed"><strong>Implication for our research question:</strong> If spending changes don't predict performance changes, then the crisis isn't about funding levels. This suggests deeper structural and institutional factors shape how resources are translated into learning. <strong>The question shifts from "how much to spend?" to "how to spend effectively?"</strong></p>
-                </div>
-            </div>
-
-            <div class="bg-white border-l-4 border-red-600 pl-6 py-6 rounded shadow-sm mb-12">
-                <p class="text-lg leading-relaxed text-gray-800 italic">"Between 2012 and 2022, educational performance declined worldwide. But here's what's puzzling: whether countries increased or decreased education spending made virtually no difference to their outcomes."</p>
-            </div>
-
-            <div class="border-l-4 border-red-700 pl-6 mb-8">
-                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">The pandemic as an accelerator, not the origin</h3>
-                <p class="text-base text-gray-800">Given this widespread decline, a critical question emerges: is this a long-term trend, or did COVID-19 drive these drops?</p>
+                <h4 class="text-xl serif font-semibold mb-4 text-gray-900">Spending changes did not prevent declines</h4>
+                <canvas id="spendingChart" height="280"></canvas>
             </div>
 
             <div class="bg-white p-8 rounded-lg shadow-sm border border-red-200 mb-8">
-                <div class="grid grid-cols-2 gap-8 mb-6">
-                    <div class="bg-red-50 p-6 rounded border-l-4 border-red-600">
-                        <div class="text-3xl font-bold text-red-700">-6.9</div>
-                        <div class="text-gray-800 mt-2">Pre-pandemic (2012-2018)</div>
-                        <div class="text-sm text-gray-600 mt-1">24/33 countries (73%) declined</div>
-                    </div>
-                    <div class="bg-red-100 p-6 rounded border-l-4 border-red-700">
-                        <div class="text-3xl font-bold text-red-800">-9.7</div>
-                        <div class="text-gray-800 mt-2">Pandemic period (2018-2022)</div>
-                        <div class="text-sm text-gray-600 mt-1">30/33 countries (91%) declined</div>
-                    </div>
-                </div>
-                
-                <canvas id="pandemicChart" height="300"></canvas>
-                
-                <div class="bg-red-100 p-4 rounded text-center border border-red-300 mt-6 mb-6">
-                    <div class="text-2xl font-bold text-red-800">-2.8 points worse (40% acceleration)</div>
-                </div>
-
-                <div class="bg-red-50 p-6 rounded border-l-4 border-red-400">
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>What this shows:</strong> OECD (2023) confirmed: "The decline in performance can only partially be attributed to the COVID-19 pandemic, with falling scores already apparent prior to 2018." Our data shows 21 of 33 countries declined more steeply during the pandemic than before.</p>
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>The school closure puzzle:</strong> OECD (2023) found no clear difference between countries with limited closures (Iceland, Sweden) and extended closures (Brazil, Ireland). All declined similarly. If school closures didn't explain variation, and spending changes didn't predict performance changes (r=0.09), then what does matter?</p>
-                    <p class="text-base text-gray-800 leading-relaxed"><strong>Transition to next section:</strong> OECD (2023) identified the answer: "The availability of teachers to help students in need had the strongest relationship to maths performance." This reframed our entire question: Instead of asking "how much are countries spending?", we needed to ask <strong>"how efficiently are they using what they have?"</strong> This leads us to examine education efficiency.</p>
-                </div>
-
-                <p class="text-xs text-gray-500 mt-4 italic">Reference: OECD (2023). "Decline in educational performance only partly attributable to the COVID-19 pandemic."</p>
+                <h4 class="text-xl serif font-semibold mb-4">The pandemic accelerated declines</h4>
+                <canvas id="pandemicChart" height="280"></canvas>
             </div>
         </div>
     </section>
 
-    <!-- Efficiency Section -->
     <section id="efficiency" class="py-16 bg-green-50 border-t border-green-200">
         <div class="max-w-6xl mx-auto px-8">
             <div class="border-l-4 border-green-600 pl-6 mb-8">
                 <h2 class="text-4xl serif font-bold mb-3 text-gray-900">The efficiency paradox revealed</h2>
-                <p class="text-xl text-gray-700 italic">If spending doesn't explain outcomes, what does?</p>
-            </div>
-
-            <p class="text-lg mb-8 leading-relaxed text-gray-800">We address this by examining <strong>education efficiency: how countries perform relative to what their spending levels would predict</strong>. The findings are striking.</p>
-
-            <div class="bg-white p-6 rounded-lg border-l-4 border-green-500 shadow-sm mb-8">
-                <p class="text-base text-gray-800 leading-relaxed"><strong>Research foundation (OECD, 2012):</strong> Ten years earlier, they documented a spending threshold: "After a threshold of about USD 35,000 per student [cumulative age 6-15], expenditure is unrelated to performance. Countries that spend more than USD 100,000... show similar levels of performance as countries that spend less than half that amount." We test whether this still holds in 2022 with annual spending.</p>
             </div>
 
             <div class="bg-white p-8 rounded-lg shadow-sm border border-green-200 mb-12">
-                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">First: Distribution of PISA scores by spending category</h3>
-                <p class="text-base text-gray-800 mb-4">Before examining efficiency, we compare performance across spending levels (Low, Medium, High).</p>
-                <canvas id="distributionChart" height="250"></canvas>
-                
-                <div class="bg-green-50 p-6 rounded border-l-4 border-green-600 mt-6">
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>What this shows:</strong> Medium and high-spending countries show similar, tightly clustered distributions around 475–525, while low-spending countries display much greater variability (400-500 range).</p>
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>Key insight:</strong> Higher spending may <strong>reduce performance variability</strong> rather than simply raising scores. Notably, medium spenders (avg 487.8) achieve comparable scores to high spenders (avg 493.2), hinting at <strong>potential diminishing returns</strong> at the highest spending levels.</p>
-                    <p class="text-base text-gray-800 leading-relaxed"><strong>This hints at the paradox we investigate next:</strong> If high spending doesn't guarantee high performance, some countries must be using resources more efficiently than others.</p>
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-green-600 shadow-sm mb-12">
-                <h3 class="font-semibold mb-3 text-gray-900 text-lg">Methodology: How we measured efficiency</h3>
-                <div class="space-y-3 text-base text-gray-800">
-                    <div><strong>Step 1:</strong> Regress PISA scores on spending (% GDP and USD/student) across all countries in 2022</div>
-                    <div><strong>Step 2:</strong> Calculate residuals (Actual Score - Predicted Score)</div>
-                    <div><strong>Step 3:</strong> Interpret: Positive residual = overperformer (more efficient); Negative residual = underperformer (less efficient)</div>
-                </div>
-                <p class="text-xs text-gray-500 mt-4 italic">Reference: OECD (2012). "Does Money Buy Strong Performance in PISA?"</p>
-            </div>
-
-            <div class="grid grid-cols-2 gap-8 mb-12">
-                <div class="bg-white p-6 rounded border-l-4 border-green-700 shadow-sm">
-                    <div class="text-lg font-semibold mb-2">Key Finding 1</div>
-                    <div class="text-base"><strong>Spending explains only 32-39% of performance (R² = 0.32-0.39)</strong>. More than 60% reflects system efficiency rather than spending levels.</div>
-                </div>
-                <div class="bg-white p-6 rounded border-l-4 border-green-700 shadow-sm">
-                    <div class="text-lg font-semibold mb-2">Key Finding 2</div>
-                    <div class="text-base"><strong>South Korea, Poland, Japan achieve far more than their spending predicts</strong>, revealing the efficiency paradox: how resources are used matters as much as how much is spent.</div>
-                </div>
+                <h3 class="text-2xl serif font-semibold mb-4">Distribution by spending category</h3>
+                <canvas id="distributionChart" height="220"></canvas>
             </div>
 
             <div class="bg-white p-8 rounded-lg shadow-sm border border-green-200 mb-12">
-                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">Evidence of diminishing returns above $12,000 per student</h3>
+                <h3 class="text-2xl serif font-semibold mb-4">Efficiency scatter: % GDP</h3>
+                <canvas id="efficiencyChart" height="350"></canvas>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-green-200 mb-12">
+                <h3 class="text-2xl serif font-semibold mb-4">Threshold at $12,000</h3>
                 <canvas id="thresholdChart" height="350"></canvas>
-                
-                <div class="mt-6 bg-green-50 p-6 rounded border-l-4 border-green-600">
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>What this shows:</strong> A clear threshold exists at ~$12,000 per student:</p>
-                    <ul class="list-disc list-inside text-base text-gray-800 space-y-2 mb-4">
-                        <li><strong>Below $12,000:</strong> Strong positive relationship (r = 0.94, p = 0.005) - spending strongly predicts performance</li>
-                        <li><strong>Above $12,000:</strong> No relationship (r = -0.09) - additional spending shows no association with outcomes</li>
-                    </ul>
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>Statistical validation:</strong> A Chow test confirms a significant structural break (F(2,22) = 8.15, p = 0.002). RSS minimisation identifies an optimal breakpoint at ~$8,500, with a two-segment model substantially improving fit (R² = 0.625 vs 0.308).</p>
-                    <p class="text-base text-gray-800 leading-relaxed"><strong>Implication:</strong> This is evidence of <strong>diminishing returns</strong>. Educational investment yields substantial gains up to ~$12,000/student, beyond which additional spending provides no systematic advantage. This explains why Norway ($22,558) scores lower than Poland ($11,488)—Norway is spending well beyond where returns diminish.</p>
-                </div>
             </div>
 
-            <div class="grid grid-cols-2 gap-8 mb-12">
-                <div class="bg-green-100 p-6 rounded border-l-4 border-green-700 shadow-sm">
-                    <h3 class="text-xl font-semibold text-green-900 mb-4">Strong overperformers</h3>
-                    <div class="space-y-2 text-base">
-                        <div class="flex justify-between"><span>South Korea</span><span class="text-green-800">+40.2</span></div>
-                        <div class="flex justify-between"><span>Canada</span><span class="text-green-800">+38.0</span></div>
-                        <div class="flex justify-between"><span>Poland</span><span class="text-green-800">+33.0</span></div>
-                        <div class="flex justify-between"><span>Czech Republic</span><span class="text-green-800">+31.9</span></div>
-                    </div>
-                </div>
-
-                <div class="bg-red-100 p-6 rounded border-l-4 border-red-700 shadow-sm">
-                    <h3 class="text-xl font-semibold text-red-900 mb-4">Strong underperformers</h3>
-                    <div class="space-y-2 text-base">
-                        <div class="flex justify-between"><span>Brazil</span><span class="text-red-800">-82.9</span></div>
-                        <div class="flex justify-between"><span>Iceland</span><span class="text-red-800">-59.7</span></div>
-                        <div class="flex justify-between"><span>Mexico</span><span class="text-red-800">-48.6</span></div>
-                        <div class="flex justify-between"><span>Thailand</span><span class="text-red-800">-38.2</span></div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded-lg border-l-4 border-green-500 shadow-sm mb-8">
-                <h3 class="text-xl serif font-semibold mb-4">Absolute resources vs economic effort: Strong consistency</h3>
-                <p class="text-base text-gray-800 mb-4">We tested whether efficiency patterns depend on how spending is measured (% GDP vs USD/student). <strong>Results are strikingly consistent:</strong></p>
-                <div class="grid grid-cols-2 gap-6">
-                    <div>
-                        <div class="font-semibold text-green-800 mb-2">Consistent overperformers:</div>
-                        <p class="text-sm">Latvia, New Zealand, Poland, South Korea - efficient regardless of measurement</p>
-                    </div>
-                    <div>
-                        <div class="font-semibold text-red-800 mb-2">Consistent underperformers:</div>
-                        <p class="text-sm">Chile, Iceland, Mexico - inefficient in both metrics</p>
-                    </div>
-                </div>
-                <p class="text-base text-gray-800 mt-4"><strong>Key insight:</strong> No countries flip from overperformer to underperformer between metrics. This suggests <strong>genuine efficiency differences</strong> rather than measurement artifacts.</p>
-                <p class="text-xs text-gray-500 mt-4 italic">Our World in Data (2016): "Context and input mix are fundamental to improving outcomes."</p>
-            </div>
-
-            <div class="bg-white p-8 rounded-lg border-2 border-green-300 shadow-lg mb-8">
-                <h3 class="text-2xl serif font-bold text-center mb-6">Case study: Poland vs. Norway</h3>
-                <div class="grid grid-cols-2 gap-8">
-                    <div class="bg-green-50 p-6 rounded border border-green-300">
-                        <h4 class="text-xl font-semibold text-green-800 mb-3">🇵🇱 Poland</h4>
-                        <div class="space-y-2 text-base">
-                            <div><strong>Spending:</strong> $11,488/student</div>
-                            <div><strong>PISA:</strong> 492 points</div>
-                            <div><strong>Return:</strong> 42.8 pts/$1k</div>
-                        </div>
-                    </div>
-                    <div class="bg-red-50 p-6 rounded border border-red-300">
-                        <h4 class="text-xl font-semibold text-red-800 mb-3">🇳🇴 Norway</h4>
-                        <div class="space-y-2 text-base">
-                            <div><strong>Spending:</strong> $22,558/student</div>
-                            <div><strong>PISA:</strong> 474 points</div>
-                            <div><strong>Return:</strong> 21.0 pts/$1k</div>
-                        </div>
-                    </div>
-                </div>
-                <div class="mt-6 text-center bg-white p-4 rounded border border-green-400">
-                    <p class="text-xl font-bold">Norway spends 96% more but scores 18 points LOWER</p>
-                </div>
-            </div>
-
-            <div class="bg-white border-l-4 border-green-700 pl-6 py-6 rounded shadow-sm">
-                <p class="text-lg leading-relaxed text-gray-800"><strong>Transition to next section:</strong> We've established that efficiency varies dramatically across countries and that spending above $12,000/student yields diminishing returns. But does this relationship hold consistently over time within countries? Next, we examine temporal patterns to see if the spending-performance relationship is universal or context-dependent.</p>
+            <div class="mb-12">
+                <h3 class="text-2xl serif font-semibold mb-4">Comparing metrics</h3>
+                <img src="https://i.ibb.co/d7gQd9N/image.png" alt="Efficiency Maps" class="w-full rounded shadow-lg">
             </div>
         </div>
     </section>
 
-    <!-- Patterns Section -->
     <section id="patterns" class="py-16 bg-orange-50 border-t border-orange-200">
         <div class="max-w-6xl mx-auto px-8">
             <div class="border-l-4 border-orange-600 pl-6 mb-8">
                 <h2 class="text-4xl serif font-bold mb-3 text-gray-900">No universal temporal relationship</h2>
-                <p class="text-xl text-gray-700 italic">How spending and performance co-move within countries over time</p>
             </div>
 
-            <p class="text-lg mb-8 leading-relaxed text-gray-800">To complement the cross-sectional analysis, we examine how education spending and student performance co-move <strong>within countries over time</strong>. Using four PISA waves (2012-2022), we compute within-country correlations for 29 education systems.</p>
-
-            <div class="bg-white p-8 rounded-lg shadow-sm border border-orange-200 mb-8">
-                <h3 class="text-2xl serif font-semibold mb-4 text-gray-900">Spending-performance correlations vary widely (2012-2022)</h3>
-                <p class="text-base text-gray-700 mb-6">Each bar shows how spending and performance moved together within a single country over the decade.</p>
-                <canvas id="correlationChart" height="500"></canvas>
-                
-                <div class="grid grid-cols-4 gap-4 mt-6 text-center">
-                    <div class="bg-red-100 p-3 rounded">
-                        <div class="font-semibold text-red-900 text-sm">Strong Negative</div>
-                        <div class="text-xl font-bold text-red-700">4</div>
-                        <div class="text-xs text-gray-600">r < -0.5</div>
-                    </div>
-                    <div class="bg-yellow-100 p-3 rounded">
-                        <div class="font-semibold text-yellow-900 text-sm">Weak Negative</div>
-                        <div class="text-xl font-bold text-yellow-700">4</div>
-                        <div class="text-xs text-gray-600">-0.5 ≤ r < 0</div>
-                    </div>
-                    <div class="bg-green-100 p-3 rounded">
-                        <div class="font-semibold text-green-900 text-sm">Weak Positive</div>
-                        <div class="text-xl font-bold text-green-700">6</div>
-                        <div class="text-xs text-gray-600">0 ≤ r < 0.7</div>
-                    </div>
-                    <div class="bg-green-200 p-3 rounded">
-                        <div class="font-semibold text-green-900 text-sm">Strong Positive</div>
-                        <div class="text-xl font-bold text-green-800">15</div>
-                        <div class="text-xs text-gray-600">r ≥ 0.7</div>
-                    </div>
-                </div>
-
-                <div class="mt-8 bg-orange-50 p-6 rounded border-l-4 border-orange-600">
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>What this shows:</strong> The range—spanning from -0.93 (Romania) to +0.99 (South Korea)—demonstrates that <strong>no universal spending-performance relationship exists</strong> even when examining the same time period with comparable data structures.</p>
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>Key finding:</strong> Negative correlations are common among high-spending OECD countries (Germany, Italy, Canada, Spain), where higher spending coincided with declining performance. Meanwhile, countries like Finland and Poland show positive correlations driven by spending and performance moving in the same direction—often joint decline, not improvement.</p>
-                    <p class="text-base text-gray-800 leading-relaxed mb-4"><strong>Critical insight:</strong> Among the 15 countries with strong positive correlations (r ≥ 0.7), <strong>93% experienced joint decline</strong>—both spending and performance fell together. This is NOT evidence that spending improves outcomes; it reflects simultaneous trends within specific contexts.</p>
-                    <p class="text-base text-gray-800 leading-relaxed"><strong>Implication for research question:</strong> The spending-performance relationship is <strong>highly context-dependent</strong>. Countries at every spending level exhibit different temporal dynamics. What works in Finland doesn't work in Germany doesn't work in Brazil. This heterogeneity suggests that <strong>effective policies matter more than budget size</strong>.</p>
-                </div>
-            </div>
-
-            <div class="bg-white border-l-4 border-orange-700 pl-6 py-6 rounded shadow-sm">
-                <p class="text-lg leading-relaxed text-gray-800"><strong>Transition to next section:</strong> We've seen that spending doesn't universally predict performance across countries or over time. So what do efficient countries do differently? Next, we examine lessons from overperformers.</p>
+            <div class="bg-white p-8 rounded-lg shadow-sm border border-orange-200 mb-12">
+                <h3 class="text-2xl serif font-semibold mb-4">Within-country correlations vary widely</h3>
+                <canvas id="correlationChart" height="450"></canvas>
             </div>
         </div>
     </section>
 
-    <!-- Lessons Section -->
-    <section id="lessons" class="py-16 bg-purple-50 border-t border-purple-200">
-        <div class="max-w-6xl mx-auto px-8">
-            <div class="border-l-4 border-purple-600 pl-6 mb-8">
-                <h2 class="text-4xl serif font-bold mb-3 text-gray-900">What efficient countries do differently</h2>
-                <p class="text-xl text-gray-700 italic">Lessons from the overperformers</p>
-            </div>
-
-            <p class="text-lg mb-8 text-gray-800">"Poland, Latvia, South Korea, and Japan consistently outperform expectations. While our data can't explain <em>why</em> they're efficient, we can identify common patterns from the research literature."</p>
-
-            <div class="bg-white p-6 rounded-lg border-l-4 border-purple-500 shadow-sm mb-8">
-                <p class="text-base text-gray-800 leading-relaxed"><strong>Research insights:</strong> OECD (2012, 2023) explained the mechanism. Efficient systems invest in teacher quality (Korea/Hong Kong teachers earn 2× GDP per capita). Efficient systems provide teacher support (15-point advantage). Inefficient systems may waste resources on infrastructure and technology that becomes distraction (15-point digital distraction penalty from devices in class).</p>
-            </div>
-
-            <div class="grid grid-cols-2 gap-8 mb-8">
-                <div class="bg-white p-6 rounded border-l-4 border-purple-600 shadow-sm">
-                    <h3 class="text-xl serif font-semibold mb-4">1. Recent education reforms</h3>
-                    <ul class="text-base space-y-2">
-                        <li>• Poland: 1999 reform restructured system</li>
-                        <li>• Latvia: Post-Soviet modernization</li>
-                        <li>• Korea: Continuous improvement culture</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded border-l-4 border-purple-600 shadow-sm">
-                    <h3 class="text-xl serif font-semibold mb-4">2. Strong teacher quality</h3>
-                    <ul class="text-base space-y-2">
-                        <li>• High teacher education standards</li>
-                        <li>• Competitive selection processes</li>
-                        <li>• Professional respect and autonomy</li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded border-l-4 border-purple-600 shadow-sm">
-                    <h3 class="text-xl serif font-semibold mb-4">3. Not spending-driven</h3>
-                    <ul class="text-base space-y-2">
-                        <li>• Average: $13,400/student</li>
-                        <li>• Below OECD mean ($15,000)</li>
-                        <li>• <strong>Efficiency from necessity, not excess</strong></li>
-                    </ul>
-                </div>
-                <div class="bg-white p-6 rounded border-l-4 border-purple-600 shadow-sm">
-                    <h3 class="text-xl serif font-semibold mb-4">4. Diverse contexts</h3>
-                    <ul class="text-base space-y-2">
-                        <li>• Geography: Asia, Europe, Oceania</li>
-                        <li>• Income: Latvia GDP/capita ~40% of Norway's</li>
-                        <li>• Culture: Not limited to East Asia</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-red-600 shadow-sm mb-8">
-                <h4 class="font-semibold mb-3 text-lg">Contrasting case: What inefficient countries have in common</h4>
-                <ul class="text-base space-y-2">
-                    <li>• Recent performance erosion despite high spending (Iceland, Finland)</li>
-                    <li>• Very high spending without systems optimization</li>
-                    <li>• Possible "efficiency complacency" when resources are abundant</li>
-                </ul>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-purple-700 shadow-sm mb-8">
-                <p class="text-lg"><strong>Takeaway:</strong> Efficiency isn't about spending more—it's about teacher quality, curriculum coherence, and effective implementation. These lessons are achievable without additional funding.</p>
-            </div>
-
-            <div class="bg-white p-6 rounded-lg border-l-4 border-purple-500 shadow-sm">
-                <p class="text-base text-gray-800 leading-relaxed"><strong>The economic stakes (The Economist, 2024):</strong> Research by Hanushek & Woessmann found that improving skills by 25 PISA points "would increase annual GDP growth in rich countries by half a percentage point... finishing the century with an economy about 30% larger." With stakes this high, understanding what actually improves performance becomes critical. For most OECD countries already above the $12k threshold, the path to these gains isn't bigger budgets—it's learning from efficient systems.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Conclusion Section -->
-    <section id="conclusion" class="py-16 bg-blue-50 border-t border-blue-200">
-        <div class="max-w-5xl mx-auto px-8">
-            <div class="border-l-4 border-blue-600 pl-6 mb-12">
-                <h2 class="text-4xl serif font-bold mb-3">Conclusions and implications</h2>
-                <p class="text-xl text-gray-700 italic">Answering the research question</p>
-            </div>
-
-            <div class="bg-white p-8 rounded-lg shadow-sm border border-blue-200 mb-12">
-                <h3 class="text-2xl serif font-semibold mb-6">Does higher education spending translate to better performance?</h3>
-                <p class="text-xl mb-6 font-semibold text-blue-700">Answer: It depends—on three critical factors</p>
-                
-                <div class="space-y-6">
-                    <div class="border-l-4 border-blue-600 pl-6">
-                        <h4 class="font-semibold mb-2 text-lg">1. Whether you're already at resource adequacy</h4>
-                        <p class="text-base leading-relaxed">Below ~$12,000/student: Spending strongly matters (r = 0.94, p = 0.005). Above $12,000/student: No relationship (r = -0.09)—resource adequacy reached. Most OECD countries are already above this threshold. 32 of 33 countries (97%) declined despite being resource-adequate.</p>
-                    </div>
-                    <div class="border-l-4 border-blue-600 pl-6">
-                        <h4 class="font-semibold mb-2 text-lg">2. How efficiently you use resources</h4>
-                        <p class="text-base leading-relaxed">Poland achieves more with $11k than Norway with $23k. Spending explains only 32-39% of performance variance. 61-68% comes from efficiency—system quality matters more than spending levels. Spending changes had zero correlation with performance changes (r = 0.09, p = 0.678).</p>
-                    </div>
-                    <div class="border-l-4 border-blue-600 pl-6">
-                        <h4 class="font-semibold mb-2 text-lg">3. Your institutional context</h4>
-                        <p class="text-base leading-relaxed">The spending-performance relationship varies dramatically across countries. Within-country correlations range from -0.93 to +0.99. No universal pattern exists—temporal dynamics are country-specific. Effective policies matter more than budget size.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-blue-600 shadow-sm mb-8">
-                <h4 class="font-semibold mb-3 text-lg">Policy implications:</h4>
-                <ul class="text-base space-y-2">
-                    <li>• <strong>For resource-adequate countries:</strong> Additional spending won't solve declines. Focus on system quality, teacher effectiveness, implementation.</li>
-                    <li>• <strong>Learn from efficient systems:</strong> Poland, Latvia, South Korea achieve excellence through reforms, teacher quality, effective policies—not higher budgets.</li>
-                    <li>• <strong>Context matters:</strong> No one-size-fits-all solution. Countries must understand their own institutional dynamics.</li>
-                    <li>• <strong>The bottom line:</strong> How money is spent matters more than how much is spent.</li>
-                </ul>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-blue-500 shadow-sm">
-                <h3 class="font-semibold mb-3 text-lg">Limitations</h3>
-                <p class="text-base leading-relaxed">All findings are associational, not causal. Performance differences may reflect unobserved factors such as institutional design, teacher quality, student composition, or socio-economic conditions. Sample sizes are modest, time series are short, and the analysis relies on aggregate country-level data. Results should be interpreted as indicative patterns rather than structural estimates.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Methodology Section -->
-    <section id="methodology" class="py-16 bg-gray-100 border-t border-gray-300">
-        <div class="max-w-6xl mx-auto px-8">
-            <div class="border-l-4 border-gray-600 pl-6 mb-12">
-                <h2 class="text-4xl serif font-bold mb-3">Methodology</h2>
-                <p class="text-xl text-gray-700 italic">Data sources and analytical approach</p>
-            </div>
-
-            <div class="bg-white p-8 rounded-lg shadow-sm border mb-8">
-                <h3 class="text-2xl serif font-semibold mb-6">Data sources</h3>
-                <div class="space-y-4 text-base">
-                    <div>
-                        <strong>Student performance:</strong> Average PISA scores in mathematics, reading, and science (2012, 2015, 2018, 2022)
-                    </div>
-                    <div>
-                        <strong>Spending measures:</strong>
-                        <ul class="ml-6 mt-2 space-y-1 list-disc">
-                            <li>Education expenditure as % GDP (World Bank)</li>
-                            <li>Expenditure per student USD, PPP (OECD)</li>
-                        </ul>
-                    </div>
-                    <div>
-                        <strong>Sample:</strong> 33 countries with 87.1% data completeness (2012-2022)
-                    </div>
-                </div>
-            </div>
-
-            <div class="bg-white p-8 rounded-lg shadow-sm border mb-8">
-                <h3 class="text-2xl serif font-semibold mb-6">Analytical strategy</h3>
-                <p class="mb-4"><strong>Descriptive and exploratory</strong> (not causal)</p>
-                <ol class="space-y-2 text-base list-decimal list-inside">
-                    <li>Document performance trends globally and by country</li>
-                    <li>Examine spending-performance associations cross-sectionally and over time</li>
-                    <li>Compute within-country correlations (temporal co-movement)</li>
-                    <li>Analyze efficiency via residuals from regression</li>
-                    <li>Identify $12,000 threshold using Chow test (F(2,22)=8.15, p=0.002)</li>
-                </ol>
-            </div>
-
-            <div class="bg-white p-6 rounded border-l-4 border-gray-600 shadow-sm">
-                <h3 class="text-xl serif font-semibold mb-4">References</h3>
-                <ul class="text-sm space-y-3">
-                    <li>• OECD (2012), "Does Money Buy Strong Performance in PISA?", PISA in Focus, No. 13</li>
-                    <li>• OECD (2023). "Decline only partly attributable to COVID-19." PISA 2022 Press Release</li>
-                    <li>• The Economist (2024). "Falling Behind." Education Special Report</li>
-                    <li>• Roser & Ortiz-Ospina (2016). "Education Spending." Our World in Data</li>
-                </ul>
-            </div>
-
-            <div class="mt-12 pt-8 border-t border-gray-400 text-center text-sm text-gray-600">
-                <p class="mb-2">DS105A: Education Efficiency Analysis | 2012-2022 Data</p>
-                <p>© 2024 | Data: OECD PISA, World Bank, OECD Education at a Glance</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Back to Top -->
-    <button id="back-to-top" class="fixed bottom-8 right-8 bg-red-600 text-white p-4 rounded-full shadow-lg hover:bg-red-700 transition-all z-40 opacity-0">
-        ↑
-    </button>
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-red-600 text-white p-4 rounded-full shadow-lg hover:bg-red-700 transition-all z-40 opacity-0">↑</button>
 
     <script>
-        // Progress bar
         window.addEventListener('scroll', () => {
-            const winScroll = document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - window.innerHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById('progress-bar').style.width = scrolled + '%';
-            document.getElementById('back-to-top').style.opacity = winScroll > 300 ? '1' : '0';
+            const s = document.documentElement.scrollTop;
+            const h = document.documentElement.scrollHeight - window.innerHeight;
+            document.getElementById('progress-bar').style.width = (s/h)*100 + '%';
+            document.getElementById('back-to-top').style.opacity = s > 300 ? '1' : '0';
         });
 
-        document.getElementById('back-to-top').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });
+        document.getElementById('back-to-top').onclick = () => window.scrollTo({top: 0, behavior: 'smooth'});
 
-        // Active nav
-        window.addEventListener('scroll', () => {
-            const sections = ['hero', 'decline', 'efficiency', 'patterns', 'lessons', 'conclusion', 'methodology'];
-            let current = 'hero';
-            sections.forEach(id => {
-                const el = document.getElementById(id);
-                if (el && window.scrollY >= el.offsetTop - 100) current = id;
-            });
-            document.querySelectorAll('.nav-link').forEach(link => {
-                link.classList.remove('text-red-600', 'font-semibold');
-                if (link.getAttribute('href') === '#' + current) {
-                    link.classList.add('text-red-600', 'font-semibold');
-                }
-            });
+        // Education efficiency data
+        const educationData = {
+            "410": 40.2, "124": 38.0, "616": 33.0, "203": 31.9, "36": 26,
+            "554": 22, "392": 27, "428": 25, "233": 18, "372": 5,
+            "246": 8, "752": 8, "208": 5, "56": 10, "528": -12,
+            "40": -15, "276": -2, "826": -5, "250": -32, "724": -38,
+            "380": 15, "620": 10, "348": 15, "642": -5, "705": 8,
+            "703": 10, "756": -8, "578": -22, "352": -59.7, "300": 12,
+            "840": -28, "484": -48.6, "152": -20, "76": -82.9,
+            "764": -38.2, "360": -15
+        };
+
+        function getColor(val) {
+            if (val === undefined) return "#d3d3d3";
+            if (val <= -60) return "#a50026";
+            if (val <= -40) return "#d73027";
+            if (val <= -20) return "#f46d43";
+            if (val <= -10) return "#fdae61";
+            if (val <= 0) return "#fee08b";
+            if (val <= 10) return "#ffffbf";
+            if (val <= 20) return "#d9ef8b";
+            if (val <= 30) return "#a6d96a";
+            if (val <= 40) return "#66bd63";
+            return "#1a9850";
+        }
+
+        // Load world map
+        Promise.all([
+            fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(r => r.json()),
+            fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.tsv").then(r => r.text())
+        ]).then(([world, tsvText]) => {
+            const countries = topojson.feature(world, world.objects.countries);
+            
+            const lines = tsvText.trim().split("\n");
+            const headers = lines[0].split("\t");
+            const idIdx = headers.indexOf("id");
+            const nameIdx = headers.indexOf("name");
+            const nameMap = {};
+            for (let i = 1; i < lines.length; i++) {
+                const cols = lines[i].split("\t");
+                nameMap[cols[idIdx]] = cols[nameIdx];
+            }
+
+            const container = document.getElementById('world-map-container');
+            const svg = d3.select(container)
+                .append('svg')
+                .attr('viewBox', '0 0 800 420')
+                .attr('width', '100%');
+
+            const projection = d3.geoEquirectangular()
+                .scale(140)
+                .translate([400, 220]);
+            const path = d3.geoPath().projection(projection);
+
+            const tooltip = d3.select('body').append('div')
+                .attr('class', 'fixed bg-white border border-gray-300 px-2 py-1 text-xs rounded shadow pointer-events-none')
+                .style('opacity', 0);
+
+            svg.selectAll('path')
+                .data(countries.features)
+                .enter()
+                .append('path')
+                .attr('d', path)
+                .attr('fill', d => getColor(educationData[d.id]))
+                .attr('stroke', '#fff')
+                .attr('stroke-width', 0.5)
+                .on('mouseenter', function(event, d) {
+                    const name = nameMap[d.id] || 'Unknown';
+                    const val = educationData[d.id];
+                    tooltip.transition().duration(200).style('opacity', 1);
+                    tooltip.html(`<strong>${name}</strong><br/>Residual: ${val !== undefined ? (val > 0 ? '+' : '') + val : 'No data'}`)
+                        .style('left', (event.pageX + 10) + 'px')
+                        .style('top', (event.pageY - 30) + 'px');
+                })
+                .on('mousemove', function(event) {
+                    tooltip.style('left', (event.pageX + 10) + 'px')
+                        .style('top', (event.pageY - 30) + 'px');
+                })
+                .on('mouseleave', function() {
+                    tooltip.transition().duration(200).style('opacity', 0);
+                });
         });
 
-        // CHARTS
+        // All other charts below
         new Chart(document.getElementById('declineChart'), {
             type: 'bar',
             data: {
-                labels: ['Thailand', 'Netherlands', 'Iceland', 'Finland', 'Germany', 'Australia', 'New Zealand', 'South Korea', 'Czech Rep', 'Denmark', 'France', 'Austria', 'Belgium', 'Slovenia', 'Slovakia', 'Poland', 'Luxembourg', 'Norway', 'UK', 'Switzerland', 'Ireland', 'Canada', 'Estonia', 'Latvia', 'Portugal', 'Spain', 'Italy', 'Hungary', 'Japan', 'USA', 'Chile', 'Sweden'],
-                datasets: [{
-                    data: [-43.3, -38.7, -37.3, -34.3, -32.8, -31.2, -29.5, -28.3, -27.7, -26.3, -25.0, -24.3, -23.7, -22.0, -20.7, -19.3, -18.0, -16.7, -15.3, -14.0, -12.7, -11.3, -10.0, -8.7, -7.3, -6.0, -4.7, -3.3, -2.0, -0.7, -0.3, 5.3],
-                    backgroundColor: function(ctx) { return ctx.parsed.y > 0 ? '#16a34a' : '#dc2626'; }
-                }]
+                labels: ['Thailand', 'Netherlands', 'Iceland', 'Finland', 'Germany', 'Australia', 'New Zealand', 'S. Korea', 'Czech R.', 'Denmark', 'France', 'Austria', 'Belgium', 'Slovenia', 'Slovakia', 'Poland', 'Luxembourg', 'Norway', 'UK', 'Switzerland', 'Ireland', 'Canada', 'Estonia', 'Latvia', 'Portugal', 'Spain', 'Italy', 'Hungary', 'Japan', 'USA', 'Chile', 'Sweden'],
+                datasets: [{ data: [-43.3,-38.7,-37.3,-34.3,-32.8,-31.2,-29.5,-28.3,-27.7,-26.3,-25.0,-24.3,-23.7,-22.0,-20.7,-19.3,-18.0,-16.7,-15.3,-14.0,-12.7,-11.3,-10.0,-8.7,-7.3,-6.0,-4.7,-3.3,-2.0,-0.7,-0.3,5.3], backgroundColor: ctx => ctx.parsed.y > 0 ? '#16a34a' : '#dc2626' }]
             },
-            options: {
-                indexAxis: 'y',
-                plugins: { legend: { display: false } },
-                scales: { x: { title: { display: true, text: 'PISA Score Change (2012-2022)' } } }
-            }
+            options: { indexAxis: 'y', plugins: { legend: { display: false } } }
         });
 
         new Chart(document.getElementById('spendingChart'), {
             type: 'scatter',
-            data: {
-                datasets: [{
-                    data: [{x: -0.79, y: -34.3}, {x: 0.41, y: -32.8}, {x: -0.33, y: -26.3}, {x: 0.18, y: -38.7}, {x: -0.12, y: -23.7}, {x: 0.05, y: -25.0}, {x: -0.25, y: -15.3}, {x: 0.08, y: -24.3}, {x: -0.15, y: -14.0}, {x: -0.18, y: -19.3}, {x: 0.12, y: -27.7}, {x: -0.22, y: -3.3}, {x: 0.28, y: -7.3}, {x: -0.09, y: -6.0}, {x: 0.03, y: -4.7}, {x: -0.14, y: -22.0}, {x: 0.19, y: -20.7}, {x: -0.11, y: -10.0}, {x: -0.31, y: -8.7}, {x: 0.15, y: -16.7}, {x: 0.22, y: 5.3}, {x: 0.35, y: -12.5}],
-                    backgroundColor: '#3b82f6',
-                    pointRadius: 6
-                }]
-            },
-            options: {
-                plugins: { legend: { display: false } },
-                scales: {
-                    x: { title: { display: true, text: 'Spending Change (% GDP)' } },
-                    y: { title: { display: true, text: 'Performance Change (points)' } }
-                }
-            }
+            data: { datasets: [{ data: [{x:-0.79,y:-34.3},{x:0.41,y:-32.8},{x:-0.33,y:-26.3},{x:0.18,y:-38.7},{x:-0.12,y:-23.7},{x:0.05,y:-25.0},{x:-0.25,y:-15.3},{x:0.08,y:-24.3},{x:-0.15,y:-14.0},{x:-0.18,y:-19.3},{x:0.12,y:-27.7},{x:-0.22,y:-3.3},{x:0.28,y:-7.3},{x:-0.09,y:-6.0},{x:0.03,y:-4.7},{x:-0.14,y:-22.0},{x:0.19,y:-20.7},{x:-0.11,y:-10.0},{x:-0.31,y:-8.7},{x:0.15,y:-16.7},{x:0.22,y:5.3}], backgroundColor: '#3b82f6', pointRadius: 5 }] },
+            options: { plugins: { legend: { display: false } }, scales: { x: { title: { display: true, text: 'Spending Change (% GDP)' } }, y: { title: { display: true, text: 'Performance Change' } } } }
         });
 
         new Chart(document.getElementById('pandemicChart'), {
             type: 'bar',
-            data: {
-                labels: ['Iceland', 'Norway', 'Netherlands', 'Finland', 'Poland', 'Thailand', 'Germany', 'France', 'Sweden', 'Belgium', 'Spain', 'Denmark', 'Canada', 'Mexico', 'UK', 'New Zealand', 'USA', 'Austria', 'Czech Rep', 'Latvia', 'Chile', 'Hungary', 'Australia', 'Ireland', 'Switzerland', 'Italy', 'Romania', 'South Korea', 'Japan'],
-                datasets: [{
-                    label: 'Pre-Pandemic (2012-2018)',
-                    data: [-3.1, 1.0, -17.4, -13.0, -8.9, -17.6, -14.8, -13.5, 20.4, -10.3, -5.8, -3.8, -4.5, -3.5, -5.3, -6.0, -11.7, -14.0, -14.7, -15.6, -15.3, -21.4, -24.2, -24.5, -27.0, -27.3, -34.0, -34.7, -20.4],
-                    backgroundColor: '#3b82f6'
-                }, {
-                    label: 'Pandemic (2018-2022)',
-                    data: [-34.2, -22.5, -21.3, -21.3, -10.4, -25.7, -18.0, -11.5, -15.1, -13.4, -6.5, -22.5, -10.3, -7.0, -10.0, -8.5, -2.5, 0.0, 0.0, 6.8, 13.8, 18.1, 9.1, 12.7, 13.0, 14.6, 21.6, 15.8, 12.7],
-                    backgroundColor: '#dc2626'
-                }]
-            },
-            options: {
-                indexAxis: 'y',
-                scales: { x: { title: { display: true, text: 'Performance Change (points)' } } }
-            }
+            data: { labels: ['Iceland','Norway','Netherlands','Finland','Poland','Thailand','Germany','France','Sweden','Belgium','Canada','Japan'], datasets: [{ label: 'Pre-Pandemic', data: [-3.1,1.0,-17.4,-13.0,-8.9,-17.6,-14.8,-13.5,20.4,-10.3,-4.5,-20.4], backgroundColor: '#3b82f6' }, { label: 'Pandemic', data: [-34.2,-22.5,-21.3,-21.3,-10.4,-25.7,-18.0,-11.5,-15.1,-13.4,-10.3,12.7], backgroundColor: '#dc2626' }] },
+            options: { indexAxis: 'y' }
         });
 
         new Chart(document.getElementById('distributionChart'), {
             type: 'bar',
-            data: {
-                labels: ['375-400', '400-425', '425-450', '450-475', '475-500', '500-525', '525-550'],
-                datasets: [{
-                    label: 'Low Spending',
-                    data: [3, 5, 7, 8, 14, 6, 3],
-                    backgroundColor: '#ef4444'
-                }, {
-                    label: 'Medium Spending',
-                    data: [2, 2, 3, 9, 19, 11, 0],
-                    backgroundColor: '#f59e0b'
-                }, {
-                    label: 'High Spending',
-                    data: [0, 5, 2, 10, 21, 17, 6],
-                    backgroundColor: '#3b82f6'
-                }]
-            },
-            options: {
-                scales: {
-                    x: { title: { display: true, text: 'Average PISA Score' } },
-                    y: { title: { display: true, text: 'Frequency' } }
-                }
-            }
+            data: { labels: ['375-400','400-425','425-450','450-475','475-500','500-525','525-550'], datasets: [{ label: 'Low', data: [3,5,7,8,14,6,3], backgroundColor: '#ef4444' }, { label: 'Medium', data: [2,2,3,9,19,11,0], backgroundColor: '#f59e0b' }, { label: 'High', data: [0,5,2,10,21,17,6], backgroundColor: '#3b82f6' }] },
+            options: { scales: { x: { title: { display: true, text: 'PISA Score' } }, y: { title: { display: true, text: 'Frequency' } } } }
+        });
+
+        new Chart(document.getElementById('efficiencyChart'), {
+            type: 'scatter',
+            data: { datasets: [{ label: 'Overperformers', data: [{x:4.7,y:539},{x:5.2,y:492},{x:3.6,y:539},{x:5.8,y:483},{x:6.1,y:496}], backgroundColor: '#16a34a', pointRadius: 6 }, { label: 'Underperformers', data: [{x:6.2,y:398},{x:7.5,y:446},{x:4.5,y:407}], backgroundColor: '#dc2626', pointRadius: 6 }, { label: 'Expected', data: [{x:5.2,y:482},{x:5.5,y:483},{x:6.8,y:474}], backgroundColor: '#9ca3af', pointRadius: 5 }] },
+            options: { scales: { x: { title: { display: true, text: '% GDP' } }, y: { title: { display: true, text: 'PISA Score' } } } }
         });
 
         new Chart(document.getElementById('thresholdChart'), {
             type: 'scatter',
-            data: {
-                datasets: [{
-                    label: 'Below $12k',
-                    data: [{x: 4066, y: 407}, {x: 5800, y: 398}, {x: 8900, y: 435}, {x: 9200, y: 441}, {x: 10200, y: 453}, {x: 10800, y: 483}, {x: 11488, y: 492}],
-                    backgroundColor: '#dc2626',
-                    pointRadius: 7
-                }, {
-                    label: 'Above $12k',
-                    data: [{x: 12200, y: 487}, {x: 12600, y: 488}, {x: 13200, y: 483}, {x: 13500, y: 496}, {x: 13900, y: 495}, {x: 14100, y: 464}, {x: 14200, y: 539}, {x: 14300, y: 482}, {x: 15200, y: 524}, {x: 15800, y: 446}, {x: 16500, y: 478}, {x: 16800, y: 507}, {x: 16900, y: 470}, {x: 17200, y: 481}, {x: 21000, y: 496}, {x: 22558, y: 474}],
-                    backgroundColor: '#3b82f6',
-                    pointRadius: 7
-                }]
-            },
-            options: {
-                scales: {
-                    x: { title: { display: true, text: 'Expenditure per Student (USD PPP)' } },
-                    y: { title: { display: true, text: 'Average PISA Score' } }
-                }
-            }
+            data: { datasets: [{ label: 'Below $12k', data: [{x:4066,y:407},{x:5800,y:398},{x:8900,y:435},{x:9200,y:441},{x:10200,y:453},{x:10800,y:483},{x:11488,y:492}], backgroundColor: '#dc2626', pointRadius: 7 }, { label: 'Above $12k', data: [{x:12200,y:487},{x:12600,y:488},{x:13200,y:483},{x:13500,y:496},{x:13900,y:495},{x:14100,y:464},{x:14200,y:539},{x:14300,y:482},{x:15200,y:524},{x:15800,y:446},{x:16500,y:478},{x:16800,y:507},{x:16900,y:470},{x:17200,y:481},{x:21000,y:496},{x:22558,y:474}], backgroundColor: '#3b82f6', pointRadius: 7 }] },
+            options: { scales: { x: { title: { display: true, text: 'USD per Student' } }, y: { title: { display: true, text: 'PISA Score' } } } }
         });
-
-        const corrData = [{country: 'Romania', r: -0.93}, {country: 'Germany', r: -0.92}, {country: 'Spain', r: -0.85}, {country: 'Canada', r: -0.76}, {country: 'Italy', r: -0.66}, {country: 'Czech Rep', r: -0.60}, {country: 'Brazil', r: -0.25}, {country: 'Switzerland', r: -0.25}, {country: 'Hungary', r: -0.19}, {country: 'Chile', r: -0.09}, {country: 'Sweden', r: 0.50}, {country: 'Mexico', r: 0.62}, {country: 'New Zealand', r: 0.67}, {country: 'Portugal', r: 0.67}, {country: 'Poland', r: 0.75}, {country: 'Austria', r: 0.77}, {country: 'Finland', r: 0.77}, {country: 'Indonesia', r: 0.81}, {country: 'Latvia', r: 0.90}, {country: 'Iceland', r: 0.94}, {country: 'Ireland', r: 0.96}, {country: 'Japan', r: 0.96}, {country: 'Norway', r: 0.96}, {country: 'Thailand', r: 0.96}, {country: 'Belgium', r: 0.97}, {country: 'Netherlands', r: 0.98}, {country: 'Denmark', r: 0.98}, {country: 'Greece', r: 0.99}, {country: 'South Korea', r: 0.99}];
 
         new Chart(document.getElementById('correlationChart'), {
             type: 'bar',
-            data: {
-                labels: corrData.map(d => d.country),
-                datasets: [{
-                    data: corrData.map(d => d.r),
-                    backgroundColor: function(ctx) {
-                        const val = ctx.parsed.y;
-                        if (val < -0.5) return '#dc2626';
-                        if (val < 0) return '#f59e0b';
-                        if (val < 0.7) return '#84cc16';
-                        return '#16a34a';
-                    }
-                }]
-            },
-            options: {
-                indexAxis: 'y',
-                plugins: { legend: { display: false } },
-                scales: { x: { title: { display: true, text: 'Correlation Coefficient (r)' }, min: -1, max: 1 } }
-            }
+            data: { labels: ['Romania','Germany','Spain','Canada','Italy','Czech R.','Brazil','Switzerland','Hungary','Chile','Sweden','Mexico','New Zealand','Portugal','Poland','Austria','Finland','Indonesia','Latvia','Iceland','Ireland','Japan','Norway','Thailand','Belgium','Netherlands','Denmark','Greece','S. Korea'], datasets: [{ data: [-0.93,-0.92,-0.85,-0.76,-0.66,-0.60,-0.25,-0.25,-0.19,-0.09,0.50,0.62,0.67,0.67,0.75,0.77,0.77,0.81,0.90,0.94,0.96,0.96,0.96,0.96,0.97,0.98,0.98,0.99,0.99], backgroundColor: ctx => { const v = ctx.parsed.y; return v < -0.5 ? '#dc2626' : v < 0 ? '#f59e0b' : v < 0.7 ? '#84cc16' : '#16a34a'; } }] },
+            options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { min: -1, max: 1 } } }
         });
     </script>
 </body>
