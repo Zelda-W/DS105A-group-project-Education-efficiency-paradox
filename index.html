@@ -293,29 +293,33 @@
 
         <div class="stat-grid">
             <div class="stat-card">
+                <span class="stat-number">-7.1</span>
+                <span class="stat-label">Pre-Pandemic Average Change (2012-2018)</span>
+            </div>
+            <div class="stat-card">
                 <span class="stat-number">-9.6</span>
                 <span class="stat-label">Pandemic Period Average Change (2018-2022)</span>
             </div>
             <div class="stat-card">
-                <span class="stat-number">91%</span>
-                <span class="stat-label">Of Countries Declined (30 of 33)</span>
-            </div>
-            <div class="stat-card">
                 <span class="stat-number">3</span>
-                <span class="stat-label">Countries Improved (Japan, South Korea, Romania)</span>
+                <span class="stat-label">Countries Improved During Pandemic (Japan, S. Korea, Romania)</span>
             </div>
         </div>
 
         <div class="chart-container">
-            <div class="chart-title">Pandemic Period Performance Changes (2018-2022)<br>Only 3 Countries Improved</div>
+            <div class="chart-title">Performance Was Already Declining Before COVID-19<br>The Pandemic Accelerated an Existing Trend Across Most Countries</div>
             <div id="pandemic-chart"></div>
         </div>
 
-        <p>The data reveals that educational performance declined dramatically during the pandemic period, with only Japan (+12.7), South Korea (+3.8), and Romania (+0.1) showing gains. Iceland experienced the steepest decline (-34.2 points), followed by Netherlands (-22.4), Norway (-22.5), Finland (-21.3), and Poland (-20.5).</p>
+        <p>The data reveals a striking contrast between the two periods. During the pre-pandemic years (2012-2018), performance changes were mixed: while many countries declined, seven showed improvement—most notably Sweden (+20.4 points), Portugal (+4.0), and Denmark (+2.9). Thailand experienced the steepest pre-pandemic decline (-24.9 points).</p>
+        
+        <p>However, the pandemic period (2018-2022) brought <strong>near-universal deterioration</strong>. Only three countries managed gains: Japan (+12.7 points), South Korea (+3.8), and Romania (+0.1). The remaining 30 countries all declined, with Iceland suffering the most severe drop (-34.2 points), followed by Norway (-22.5) and Netherlands (-22.4). Even Sweden, which had soared pre-pandemic, declined -15.1 points during the pandemic period.</p>
+        
+        <p>This pattern demonstrates that COVID-19 didn't create the education crisis—declines were already evident pre-2018—but the pandemic <strong>dramatically accelerated and universalized</strong> the trend, eliminating the variation that had previously allowed some systems to buck the downward trajectory.</p>
 
         <div class="insight-box">
             <h4>Research Context</h4>
-            <p>The OECD (2023) confirmed this pattern, noting that "the decline in performance can only partially be attributed to the COVID-19 pandemic, with falling scores already apparent prior to 2018." Interestingly, countries with limited school closures (Iceland, Sweden) declined similarly to those with extended closures (Brazil, Ireland), suggesting the crisis reflects deeper structural issues beyond pandemic disruptions.</p>
+            <p>The OECD (2023) confirmed this pattern, noting that "the decline in performance can only partially be attributed to the COVID-19 pandemic, with falling scores already apparent prior to 2018." Interestingly, countries with limited school closures like Iceland and Sweden experienced some of the largest declines (-34.2 and -15.1 respectively during the pandemic period), while countries with extended closures showed varied outcomes. This suggests the crisis reflects deeper structural issues beyond simple pandemic disruptions like school closures.</p>
             <p class="reference">OECD (2023). "Decline in educational performance only partly attributable to the COVID-19 pandemic." PISA 2022 Results.</p>
         </div>
 
@@ -389,6 +393,22 @@
             <div id="efficiency-scatter"></div>
         </div>
 
+        <div class="insight-box">
+            <h4>What Does "68% of Performance Variance Unexplained by Spending" Mean?</h4>
+            <p>If spending levels and spending changes do not explain outcomes, what does? We address this by examining <strong>education efficiency</strong>: how countries perform relative to what their spending levels would predict.</p>
+            <p>The findings are striking: some countries systematically outperform their spending levels, while others underperform despite heavy investment.</p>
+        </div>
+
+        <div class="insight-box">
+            <h4>Key Finding 1: Limited Explanatory Power of Spending</h4>
+            <p>Education spending explains only a limited share of cross-country performance differences (R² = 0.32), indicating that <strong>more than two-thirds of the variation in student outcomes reflects differences in system efficiency</strong> rather than spending levels.</p>
+        </div>
+
+        <div class="insight-box">
+            <h4>Key Finding 2: The Efficiency Paradox</h4>
+            <p>Countries such as South Korea, Poland, and Italy achieve substantially higher performance than their spending levels would predict, while several high-spending systems underperform, revealing a pronounced <strong>education efficiency paradox: how resources are used matters at least as much as how much is spent</strong>.</p>
+        </div>
+
         <p>Using residual analysis, we identified countries that systematically over- or underperform their spending levels. The results are striking and consistent across both spending metrics (% GDP and USD per student).</p>
 
         <h3>Consistent Overperformers: Getting More With Less</h3>
@@ -412,9 +432,11 @@
         </div>
 
         <div class="chart-container">
-            <div class="chart-title">Geographic Patterns of Efficiency<br>Overperformers (Green) vs Underperformers (Red)</div>
+            <div class="chart-title">Where Efficiency Matters Most: Countries Achieving More With Less<br>Geographic Patterns Show Stark Differences in Education System Effectiveness</div>
             <div id="efficiency-map"></div>
         </div>
+
+        <p>The map reveals striking geographic patterns in education efficiency. <strong>Green countries</strong> (overperformers) achieve substantially higher PISA scores than their spending levels would predict—South Korea leads with +40 points above expectations, followed by Canada (+38) and Poland (+33). <strong>Red countries</strong> (underperformers) achieve lower scores despite their investment levels, with Brazil (-83 points), Iceland (-60), and Mexico (-49) showing the largest efficiency gaps. <strong>Gray countries</strong> perform roughly as expected given their spending.</p>
 
         <p>Efficiency rankings remain remarkably consistent whether we measure spending as % of GDP or as USD per student. Countries efficient in one metric are efficient in both, suggesting these are genuine efficiency differences rather than measurement artifacts.</p>
 
@@ -692,31 +714,41 @@
         }, {responsive: true});
 
         // 2. Pandemic Period Comparison
-        const pandemicCountries = ['Australia', 'Austria', 'Belgium', 'Brazil', 'Canada', 'Chile', 'Czech Republic', 'Denmark', 'Finland', 'France', 'Germany', 'Greece', 'Hungary', 'Iceland', 'Indonesia', 'Ireland', 'Italy', 'Japan', 'Latvia', 'Mexico', 'Netherlands', 'New Zealand', 'Norway', 'Poland', 'Portugal', 'Romania', 'South Korea', 'Spain', 'Sweden', 'Switzerland', 'Thailand', 'United Kingdom', 'United States'];
-        const pandemicChange = [-1.6, -4.7, -13.6, -2.7, -10.3, -3.4, -4.4, -10.5, -21.3, -15.4, -18.1, -17.0, -2.1, -34.2, -12.9, -0.8, -0.2, 12.7, -3.5, -9.4, -22.4, -8.2, -22.5, -20.5, -14.4, 0.1, 3.8, -12.3, -15.1, -0.3, -18.4, -9.2, -5.9];
+        const pandemicCountries = ['Japan', 'South Korea', 'Romania', 'Italy', 'Switzerland', 'Ireland', 'Australia', 'Hungary', 'Brazil', 'Chile', 'Latvia', 'Czech Republic', 'Austria', 'United States', 'New Zealand', 'United Kingdom', 'Mexico', 'Canada', 'Denmark', 'Spain', 'Indonesia', 'Belgium', 'Portugal', 'Sweden', 'France', 'Greece', 'Germany', 'Thailand', 'Poland', 'Finland', 'Netherlands', 'Norway', 'Iceland'];
+        const prePandemic = [-20.4, -22.7, -12.5, -12.5, -20.2, -11.0, -13.5, -7.3, 1.1, 1.5, -6.4, -4.5, -9.3, 3.2, -6.3, 1.0, -1.1, -5.5, 2.9, 0.0, -2.5, -9.4, 4.0, 20.4, -6.1, -12.1, -14.7, -24.9, -7.7, -13.0, -16.3, 1.0, -3.1];
+        const pandemicPeriod = [12.7, 3.8, 0.1, -0.2, -0.3, -0.8, -1.6, -2.1, -2.7, -3.4, -3.5, -4.4, -4.7, -5.9, -8.2, -9.2, -9.4, -10.3, -10.5, -12.3, -12.9, -13.6, -14.4, -15.1, -15.4, -17.0, -18.1, -18.4, -20.5, -21.3, -22.4, -22.5, -34.2];
 
-        Plotly.newPlot('pandemic-chart', [{
-            type: 'bar',
-            x: pandemicChange,
-            y: pandemicCountries,
-            orientation: 'h',
-            marker: {
-                color: pandemicChange.map(v => v > 0 ? '#2ca02c' : '#e24a4a'),
-                line: { color: '#333', width: 1 }
+        Plotly.newPlot('pandemic-chart', [
+            {
+                x: prePandemic,
+                y: pandemicCountries,
+                name: 'Pre-Pandemic (2012-2018)',
+                type: 'bar',
+                orientation: 'h',
+                marker: { color: '#4a90e2' },
+                hovertemplate: '%{y}: %{x:.1f} points<extra></extra>'
             },
-            text: pandemicChange.map(v => v.toFixed(1)),
-            textposition: 'outside',
-            hovertemplate: '%{y}: %{x:.1f} points<extra></extra>'
-        }], {
+            {
+                x: pandemicPeriod,
+                y: pandemicCountries,
+                name: 'Pandemic Period (2018-2022)',
+                type: 'bar',
+                orientation: 'h',
+                marker: { color: '#e24a4a' },
+                hovertemplate: '%{y}: %{x:.1f} points<extra></extra>'
+            }
+        ], {
+            barmode: 'group',
             margin: { l: 150, r: 50, t: 20, b: 50 },
             xaxis: { 
-                title: 'Pandemic Period Performance Change 2018→2022 (PISA points)', 
+                title: 'Performance Change (PISA points)', 
                 zeroline: true, 
                 zerolinewidth: 2,
-                range: [-40, 15]
+                range: [-40, 25]
             },
             yaxis: { automargin: true },
-            height: 800,
+            height: 850,
+            legend: { x: 0.02, y: 0.98 },
             font: { family: 'Georgia, serif' }
         }, {responsive: true});
 
@@ -842,9 +874,8 @@
             y: [390.4, 518.4],
             mode: 'lines',
             line: { color: '#2c5282', width: 3, dash: 'dash' },
-            showlegend: false,
-            hoverinfo: 'skip',
-            name: 'Expected'
+            name: 'Expected Score (Regression Line)',
+            hoverinfo: 'skip'
         }], {
             xaxis: { title: 'Education Spending (% of GDP)', range: [0, 8] },
             yaxis: { title: 'Average PISA Score', range: [350, 540] },
@@ -860,16 +891,53 @@
                 borderwidth: 2,
                 font: { size: 11 }
             }],
+            legend: { 
+                x: 0.7, 
+                y: 0.02,
+                bgcolor: 'rgba(255,255,255,0.9)',
+                bordercolor: '#333',
+                borderwidth: 1
+            },
             font: { family: 'Georgia, serif' }
         }, {responsive: true});
 
         // 6. Efficiency Map (geographic heat map)
         const mapEfficiencyData = {
             // ISO-3 country codes
-            locations: ['CAN', 'AUS', 'POL', 'KOR', 'LVA', 'HUN', 'JPN', 'NZL', 'CHE', 'CZE', 'DEU', 'ESP', 'BEL', 'NOR', 'NLD', 'ISL', 'CHL', 'MEX', 'BRA', 'THA', 'IDN', 'ITA', 'AUT', 'SWE', 'PRT', 'GRC', 'ROM', 'USA', 'GBR'],
+            locations: ['KOR', 'CAN', 'POL', 'CZE', 'CHE', 'AUS', 'HUN', 'LVA', 'ITA', 'NZL', 'PRT', 'ESP', 'AUT', 'DEU', 'NLD', 'FRA', 'FIN', 'DNK', 'NOR', 'BEL', 'GRC', 'ROU', 'SWE', 'CHL', 'IDN', 'THA', 'MEX', 'ISL', 'BRA'],
             // Residual values (efficiency scores)
-            z: [38, 26, 33, 40, 24, 26, 27, 21, 29, 32, -11, -12, -4, -22, -19, -60, -34, -49, -83, -38, -35, 21, -14, -20, -7, -8, -15, -10, -5],
-            text: ['Canada<br>+38 points', 'Australia<br>+26 points', 'Poland<br>+33 points', 'South Korea<br>+40 points', 'Latvia<br>+24 points', 'Hungary<br>+26 points', 'Japan<br>+27 points', 'New Zealand<br>+21 points', 'Switzerland<br>+29 points', 'Czech Republic<br>+32 points', 'Germany<br>-11 points', 'Spain<br>-12 points', 'Belgium<br>-4 points', 'Norway<br>-22 points', 'Netherlands<br>-19 points', 'Iceland<br>-60 points', 'Chile<br>-34 points', 'Mexico<br>-49 points', 'Brazil<br>-83 points', 'Thailand<br>-38 points', 'Indonesia<br>-35 points', 'Italy<br>+21 points', 'Austria<br>-14 points', 'Sweden<br>-20 points', 'Portugal<br>-7 points', 'Greece<br>-8 points', 'Romania<br>-15 points', 'United States<br>-10 points', 'United Kingdom<br>-5 points']
+            z: [40.17, 38.00, 32.95, 31.92, 28.79, 26.14, 25.85, 24.46, 21.34, 20.78, 14.45, 13.60, 11.55, 8.16, 6.92, 2.80, 2.79, -1.39, -3.20, -4.44, -7.86, -14.92, -19.98, -34.28, -35.23, -38.16, -48.59, -59.70, -82.91],
+            text: [
+                'South Korea<br>+40.2 points<br>Spending: 5.8% GDP',
+                'Canada<br>+38.0 points<br>Spending: 4.9% GDP',
+                'Poland<br>+32.9 points<br>Spending: 4.3% GDP',
+                'Czech Republic<br>+31.9 points<br>Spending: 4.3% GDP',
+                'Switzerland<br>+28.8 points<br>Spending: 4.9% GDP',
+                'Australia<br>+26.1 points<br>Spending: 5.1% GDP',
+                'Hungary<br>+25.9 points<br>Spending: 3.8% GDP',
+                'Latvia<br>+24.5 points<br>Spending: 4.3% GDP',
+                'Italy<br>+21.3 points<br>Spending: 4.1% GDP',
+                'New Zealand<br>+20.8 points<br>Spending: 5.2% GDP',
+                'Portugal<br>+14.4 points<br>Spending: 4.6% GDP',
+                'Spain<br>+13.6 points<br>Spending: 4.6% GDP',
+                'Austria<br>+11.5 points<br>Spending: 5.3% GDP',
+                'Germany<br>+8.2 points<br>Spending: 5.2% GDP',
+                'Netherlands<br>+6.9 points<br>Spending: 5.2% GDP',
+                'France<br>+2.8 points<br>Spending: 5.3% GDP',
+                'Finland<br>+2.8 points<br>Spending: 6.4% GDP',
+                'Denmark<br>-1.4 points<br>Spending: 6.4% GDP',
+                'Norway<br>-3.2 points<br>Spending: 5.5% GDP',
+                'Belgium<br>-4.4 points<br>Spending: 6.3% GDP',
+                'Greece<br>-7.9 points<br>Spending: 3.4% GDP',
+                'Romania<br>-14.9 points<br>Spending: 3.3% GDP',
+                'Sweden<br>-20.0 points<br>Spending: 7.3% GDP',
+                'Chile<br>-34.3 points<br>Spending: 4.9% GDP',
+                'Indonesia<br>-35.2 points<br>Spending: 0.9% GDP',
+                'Thailand<br>-38.2 points<br>Spending: 2.6% GDP',
+                'Mexico<br>-48.6 points<br>Spending: 4.1% GDP',
+                'Iceland<br>-59.7 points<br>Spending: 7.3% GDP',
+                'Brazil<br>-82.9 points<br>Spending: 5.6% GDP'
+            ]
         };
 
         Plotly.newPlot('efficiency-map', [{
