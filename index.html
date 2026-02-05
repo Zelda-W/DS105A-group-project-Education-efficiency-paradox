@@ -267,7 +267,7 @@
                 <span class="stat-label">Average PISA Point Decline</span>
             </div>
             <div class="stat-card">
-                <span class="stat-number">0.08</span>
+                <span class="stat-number">0.09</span>
                 <span class="stat-label">Correlation Between Spending Changes & Performance (essentially zero)</span>
             </div>
         </div>
@@ -293,25 +293,25 @@
 
         <div class="stat-grid">
             <div class="stat-card">
-                <span class="stat-number">-7.1</span>
-                <span class="stat-label">Pre-Pandemic Average Change (2012-2018)</span>
-            </div>
-            <div class="stat-card">
                 <span class="stat-number">-9.6</span>
                 <span class="stat-label">Pandemic Period Average Change (2018-2022)</span>
             </div>
             <div class="stat-card">
-                <span class="stat-number">-2.5</span>
-                <span class="stat-label">Additional Points Lost Due to Pandemic</span>
+                <span class="stat-number">91%</span>
+                <span class="stat-label">Of Countries Declined (30 of 33)</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Countries Improved (Japan, South Korea, Romania)</span>
             </div>
         </div>
 
         <div class="chart-container">
-            <div class="chart-title">Pre-Pandemic vs Pandemic Period: Performance Already Declining</div>
+            <div class="chart-title">Pandemic Period Performance Changes (2018-2022)<br>Only 3 Countries Improved</div>
             <div id="pandemic-chart"></div>
         </div>
 
-        <p>The data reveals that educational performance was already declining globally before COVID-19, with 75% of countries (24 of 32) experiencing losses during 2012-2018. The pandemic accelerated this trend by approximately 35%, but <strong>did not create it</strong>.</p>
+        <p>The data reveals that educational performance declined dramatically during the pandemic period, with only Japan (+12.7), South Korea (+3.8), and Romania (+0.1) showing gains. Iceland experienced the steepest decline (-34.2 points), followed by Netherlands (-22.4), Norway (-22.5), Finland (-21.3), and Poland (-20.5).</p>
 
         <div class="insight-box">
             <h4>Research Context</h4>
@@ -331,13 +331,13 @@
         <p>Between 2012 and 2022, educational performance declined worldwide. Intuitively, one might expect that countries which increased education spending would have protected their outcomes better than those that cut budgets. We can test this directly.</p>
 
         <div class="chart-container">
-            <div class="chart-title">Spending Changes Did Not Prevent Declines<br>No Clear Relationship (r = 0.08, p = 0.74)</div>
+            <div class="chart-title">Spending Changes Did Not Prevent Declines<br>No Clear Relationship (r = 0.09, p = 0.68)</div>
             <div id="spending-change-chart"></div>
         </div>
 
         <div class="insight-box">
             <h4>The Surprising Result</h4>
-            <p>Among 21 countries with complete spending data, there is <strong>virtually no correlation (r = 0.08) between changes in education spending and changes in performance</strong>. Countries that increased spending declined just as much as those that decreased it.</p>
+            <p>Among 22 countries with complete spending data, there is <strong>virtually no correlation (r = 0.09) between changes in education spending and changes in performance</strong>. Countries that increased spending declined just as much as those that decreased it.</p>
             <p>This suggests the global performance crisis isn't fundamentally about funding levels—it reflects deeper structural and institutional factors shaping how resources are translated into learning.</p>
         </div>
 
@@ -586,12 +586,16 @@
         <div class="insight-box">
             <h4>The Efficiency Paradox Validated</h4>
             <p>Our convergent evidence across multiple analytical approaches confirms:</p>
-            <div class="bullet-list">
-                <li><strong>Temporal evidence:</strong> Spending changes don't predict performance changes (r=0.08)</li>
-                <li><strong>Cross-sectional evidence:</strong> Spending levels explain only 30% of variance</li>
-                <li><strong>Threshold evidence:</strong> Beyond $12k/student, spending shows zero relationship with outcomes</li>
-                <li><strong>Case evidence:</strong> Systematic efficiency differences of 25-60 points exist at all spending levels</li>
-            </div>
+        <p><strong>Answer: No, or at best, weakly.</strong></p>
+        
+        <p>Our multi-layered analysis across 33 countries and a decade (2012-2022) provides convergent evidence that spending alone is a weak predictor of educational outcomes:</p>
+        
+        <div class="bullet-list">
+            <li><strong>Temporal evidence:</strong> Spending changes had r=0.09 correlation with performance changes—essentially zero</li>
+            <li><strong>Cross-sectional evidence:</strong> Spending levels explain only 30% of performance variance; efficiency explains the rest</li>
+            <li><strong>Threshold evidence:</strong> Beyond $12k/student, spending shows zero relationship with outcomes</li>
+            <li><strong>Case evidence:</strong> Systematic efficiency differences of 25-60 points exist at all spending levels</li>
+        </div>
             <p>The efficiency paradox is real, quantifiable, and has profound policy implications for education systems worldwide.</p>
         </div>
     </div>
@@ -663,8 +667,8 @@
         
         // 1. Performance Decline Chart
         const declineData = {
-            countries: ['Sweden', 'Brazil', 'Chile', 'United States', 'Denmark', 'Japan', 'United Kingdom', 'Czech Republic', 'Hungary', 'Latvia', 'Portugal', 'Mexico', 'Ireland', 'Romania', 'Italy', 'Austria', 'New Zealand', 'Australia', 'Indonesia', 'Canada', 'South Korea', 'Switzerland', 'Norway', 'France', 'Belgium', 'Poland', 'Greece', 'Germany', 'Finland', 'Iceland', 'Netherlands', 'Thailand'],
-            changes: [5.3, -1.6, -1.9, -2.7, -7.6, -7.7, -8.2, -8.9, -9.4, -9.9, -10.4, -10.5, -11.8, -12.4, -12.7, -14.0, -14.5, -15.1, -15.4, -15.8, -18.9, -20.5, -21.5, -21.5, -23.0, -28.2, -29.1, -32.8, -34.3, -37.3, -38.7, -43.3]
+            countries: ['Sweden', 'Brazil', 'Chile', 'United States', 'Denmark', 'Japan', 'United Kingdom', 'Czech Republic', 'Hungary', 'Latvia', 'Portugal', 'Mexico', 'Ireland', 'Spain', 'Romania', 'Italy', 'Austria', 'New Zealand', 'Australia', 'Indonesia', 'Canada', 'South Korea', 'Switzerland', 'Norway', 'France', 'Belgium', 'Poland', 'Greece', 'Germany', 'Finland', 'Iceland', 'Netherlands', 'Thailand'],
+            changes: [5.3, -1.6, -1.9, -2.7, -7.6, -7.7, -8.2, -8.9, -9.4, -9.9, -10.4, -10.5, -11.8, -12.3, -12.4, -12.7, -14.0, -14.5, -15.1, -15.4, -15.8, -18.9, -20.5, -21.5, -21.5, -23.0, -28.2, -29.1, -32.8, -34.3, -37.3, -38.7, -43.3]
         };
 
         Plotly.newPlot('decline-chart', [{
@@ -688,42 +692,39 @@
         }, {responsive: true});
 
         // 2. Pandemic Period Comparison
-        const pandemicCountries = ['Sweden', 'Brazil', 'Chile', 'Denmark', 'Japan', 'Czech Republic', 'Hungary', 'Latvia', 'Portugal', 'Mexico', 'Ireland', 'Romania', 'Italy', 'Austria', 'New Zealand', 'Indonesia', 'South Korea', 'Switzerland', 'Norway', 'France', 'Belgium', 'Poland', 'Greece', 'Germany', 'Finland', 'Iceland', 'Netherlands', 'Thailand'];
-        const prePandemic = [3.2, -2.9, 0.0, 0.0, -13.1, -0.8, -0.8, -4.6, -1.6, -0.8, -23.8, -4.5, -2.3, -1.0, -7.0, -1.3, -12.4, 0.3, -1.3, -0.3, -2.5, -6.0, -22.2, -9.2, -12.2, -23.8, -11.6, -24.6];
-        const pandemicPeriod = [2.1, 1.3, -1.9, -7.6, 5.4, -8.1, -8.6, -5.3, -8.8, -9.7, 12.0, -7.9, -10.4, -13.0, -7.5, -14.1, -6.5, -20.8, -20.2, -21.2, -20.5, -22.2, -6.9, -23.6, -22.1, -13.5, -27.1, -18.7];
+        const pandemicCountries = ['Australia', 'Austria', 'Belgium', 'Brazil', 'Canada', 'Chile', 'Czech Republic', 'Denmark', 'Finland', 'France', 'Germany', 'Greece', 'Hungary', 'Iceland', 'Indonesia', 'Ireland', 'Italy', 'Japan', 'Latvia', 'Mexico', 'Netherlands', 'New Zealand', 'Norway', 'Poland', 'Portugal', 'Romania', 'South Korea', 'Spain', 'Sweden', 'Switzerland', 'Thailand', 'United Kingdom', 'United States'];
+        const pandemicChange = [-1.6, -4.7, -13.6, -2.7, -10.3, -3.4, -4.4, -10.5, -21.3, -15.4, -18.1, -17.0, -2.1, -34.2, -12.9, -0.8, -0.2, 12.7, -3.5, -9.4, -22.4, -8.2, -22.5, -20.5, -14.4, 0.1, 3.8, -12.3, -15.1, -0.3, -18.4, -9.2, -5.9];
 
-        Plotly.newPlot('pandemic-chart', [
-            {
-                x: prePandemic,
-                y: pandemicCountries,
-                name: 'Pre-Pandemic (2012-2018)',
-                type: 'bar',
-                orientation: 'h',
-                marker: { color: '#4a90e2' }
+        Plotly.newPlot('pandemic-chart', [{
+            type: 'bar',
+            x: pandemicChange,
+            y: pandemicCountries,
+            orientation: 'h',
+            marker: {
+                color: pandemicChange.map(v => v > 0 ? '#2ca02c' : '#e24a4a'),
+                line: { color: '#333', width: 1 }
             },
-            {
-                x: pandemicPeriod,
-                y: pandemicCountries,
-                name: 'Pandemic Period (2018-2022)',
-                type: 'bar',
-                orientation: 'h',
-                marker: { color: '#e24a4a' }
-            }
-        ], {
-            barmode: 'group',
+            text: pandemicChange.map(v => v.toFixed(1)),
+            textposition: 'outside',
+            hovertemplate: '%{y}: %{x:.1f} points<extra></extra>'
+        }], {
             margin: { l: 150, r: 50, t: 20, b: 50 },
-            xaxis: { title: 'Performance Change (PISA points)', zeroline: true, zerolinewidth: 2 },
+            xaxis: { 
+                title: 'Pandemic Period Performance Change 2018→2022 (PISA points)', 
+                zeroline: true, 
+                zerolinewidth: 2,
+                range: [-40, 15]
+            },
             yaxis: { automargin: true },
-            height: 700,
-            legend: { x: 0.02, y: 0.98 },
+            height: 800,
             font: { family: 'Georgia, serif' }
         }, {responsive: true});
 
         // 3. Spending Change vs Performance Change
         const spendingChangeData = {
-            x: [-0.26, -0.24, 0.11, -0.33, -0.39, -0.24, -0.89, 0.41, -0.80, -0.82, 0.46, -2.52, -0.52, -2.54, -1.87, 0.03, 0.41, -0.29, -0.28, -1.92],
-            y: [5.3, -1.6, -8.9, -9.4, -10.4, -14.0, -7.6, -32.8, -10.5, -15.4, -12.4, -9.9, -28.2, -15.4, -21.5, -12.7, -32.8, -37.3, -23.0, -43.3],
-            countries: ['Sweden', 'Brazil', 'Czech Republic', 'Hungary', 'Portugal', 'Austria', 'Denmark', 'Germany', 'Mexico', 'Indonesia', 'Romania', 'Latvia', 'Poland', 'Indonesia', 'Norway', 'Italy', 'Germany', 'Iceland', 'Belgium', 'Thailand']
+            x: [-0.3, -0.2, -0.9, 0.1, -0.3, -2.5, -0.4, -0.8, 0.1, 0.5, 0.0, -0.2, -2.5, 0.0, -1.9, -0.3, -0.5, 0.4, -0.8, -0.3, -0.2, -1.9],
+            y: [5.3, -1.6, -7.6, -8.9, -9.4, -9.9, -10.4, -10.5, -12.3, -12.4, -12.7, -14.0, -15.4, -20.5, -21.5, -23.0, -28.2, -32.8, -34.3, -37.3, -38.7, -43.3],
+            countries: ['Sweden', 'Brazil', 'Denmark', 'Czech Rep', 'Hungary', 'Latvia', 'Portugal', 'Mexico', 'Spain', 'Romania', 'Italy', 'Austria', 'Indonesia', 'Switzerland', 'Norway', 'Belgium', 'Poland', 'Germany', 'Finland', 'Iceland', 'Netherlands', 'Thailand']
         };
 
         Plotly.newPlot('spending-change-chart', [{
@@ -733,7 +734,7 @@
             type: 'scatter',
             text: spendingChangeData.countries,
             textposition: 'top center',
-            textfont: { size: 9 },
+            textfont: { size: 8 },
             marker: {
                 size: 12,
                 color: spendingChangeData.y,
@@ -743,14 +744,24 @@
             },
             hovertemplate: '%{text}<br>Spending: %{x:.2f}%<br>Performance: %{y:.1f} pts<extra></extra>'
         }], {
-            xaxis: { title: 'Spending Change 2012→2022 (% GDP)', zeroline: true },
-            yaxis: { title: 'Performance Change 2012→2022 (points)', zeroline: true },
+            xaxis: { title: 'Spending Change 2012→2022 (% GDP)', zeroline: true, range: [-3, 1] },
+            yaxis: { title: 'Performance Change 2012→2022 (points)', zeroline: true, range: [-50, 10] },
             margin: { l: 60, r: 40, t: 20, b: 60 },
-            height: 500,
+            height: 550,
             shapes: [
                 { type: 'line', x0: 0, x1: 0, y0: -50, y1: 10, line: { color: '#333', width: 2 } },
                 { type: 'line', x0: -3, x1: 1, y0: 0, y1: 0, line: { color: '#333', width: 2 } }
             ],
+            annotations: [{
+                x: 0.5,
+                y: -45,
+                text: 'r = 0.094, p = 0.678<br>No significant relationship',
+                showarrow: false,
+                bgcolor: '#fffacd',
+                bordercolor: '#2c5282',
+                borderwidth: 2,
+                font: { size: 11 }
+            }],
             font: { family: 'Georgia, serif' }
         }, {responsive: true});
 
@@ -794,22 +805,21 @@
 
         // 5. Efficiency Scatter Plot
         const efficiencyData = {
-            spending: [3.81, 4.88, 5.82, 4.31, 4.92, 5.06, 3.38, 4.07, 4.31, 5.23, 7.32, 6.28, 5.33, 4.83, 6.38, 3.28, 7.29, 5.36, 4.90, 2.61, 0.86],
-            performance: [477, 506, 524, 492, 498, 497, 437, 477, 484, 495, 474, 486, 478, 492, 434, 428, 447, 480, 434, 394, 369],
-            countries: ['Hungary', 'Canada', 'South Korea', 'Poland', 'Switzerland', 'Australia', 'Greece', 'Portugal', 'Latvia', 'New Zealand', 'Norway', 'Belgium', 'Spain', 'Germany', 'Chile', 'Romania', 'Iceland', 'Netherlands', 'Mexico', 'Thailand', 'Indonesia'],
-            residuals: [26, 38, 40, 33, 29, 26, -8, -7, 24, 21, -22, -4, -12, -11, -34, -15, -60, -19, -49, -38, -35]
+            spending: [5.8, 4.9, 4.3, 4.3, 4.9, 5.1, 3.8, 4.3, 4.1, 5.2, 4.6, 4.6, 5.3, 5.2, 5.2, 6.4, 5.3, 6.4, 5.5, 6.3, 3.4, 3.3, 7.3, 4.9, 0.9, 2.6, 4.1, 7.3, 5.6],
+            performance: [523.5, 506.4, 492.3, 491.1, 497.9, 497.4, 477.2, 483.9, 476.8, 494.7, 477.6, 477.3, 486.3, 482.3, 480.1, 495.1, 478.3, 490.6, 474.4, 486.3, 436.5, 427.9, 487.4, 434.4, 369.0, 394.0, 406.8, 447.2, 397.3],
+            countries: ['South Korea', 'Canada', 'Poland', 'Czech Republic', 'Switzerland', 'Australia', 'Hungary', 'Latvia', 'Italy', 'New Zealand', 'Portugal', 'Spain', 'Austria', 'Germany', 'Netherlands', 'Finland', 'France', 'Denmark', 'Norway', 'Belgium', 'Greece', 'Romania', 'Sweden', 'Chile', 'Indonesia', 'Thailand', 'Mexico', 'Iceland', 'Brazil'],
+            residuals: [40.2, 38.0, 32.9, 31.9, 28.8, 26.1, 25.9, 24.5, 21.3, 20.8, 14.4, 13.6, 11.5, 8.2, 6.9, 2.8, 2.8, -1.4, -3.2, -4.4, -7.9, -14.9, -20.0, -34.3, -35.2, -38.2, -48.6, -59.7, -82.9]
         };
 
         Plotly.newPlot('efficiency-scatter', [{
             x: efficiencyData.spending,
             y: efficiencyData.performance,
-            mode: 'markers+text',
+            mode: 'markers',
             type: 'scatter',
             text: efficiencyData.countries,
-            textposition: 'top center',
-            textfont: { size: 9 },
+            customdata: efficiencyData.residuals,
             marker: {
-                size: 14,
+                size: 12,
                 color: efficiencyData.residuals,
                 colorscale: [
                     [0, '#d62728'],
@@ -819,17 +829,22 @@
                     [1, '#2ca02c']
                 ],
                 showscale: true,
-                colorbar: { title: 'Residual<br>(Efficiency)' },
+                colorbar: { 
+                    title: 'Residual<br>(Efficiency)',
+                    thickness: 15,
+                    len: 0.7
+                },
                 line: { color: '#333', width: 1.5 }
             },
-            hovertemplate: '<b>%{text}</b><br>Spending: %{x:.1f}% GDP<br>PISA: %{y}<extra></extra>'
+            hovertemplate: '<b>%{text}</b><br>Spending: %{x:.1f}% GDP<br>PISA: %{y}<br>Residual: %{customdata:.1f}<extra></extra>'
         }, {
             x: [0, 8],
-            y: [390, 518],
+            y: [390.4, 518.4],
             mode: 'lines',
             line: { color: '#2c5282', width: 3, dash: 'dash' },
             showlegend: false,
-            hoverinfo: 'skip'
+            hoverinfo: 'skip',
+            name: 'Expected'
         }], {
             xaxis: { title: 'Education Spending (% of GDP)', range: [0, 8] },
             yaxis: { title: 'Average PISA Score', range: [350, 540] },
@@ -914,14 +929,14 @@
         // 7. Diminishing Returns Threshold Chart
         const thresholdData = {
             below: {
-                x: [4066, 8000, 9000, 10500, 11488, 12000],
-                y: [407, 437, 430, 478, 492, 490],
-                countries: ['Mexico', 'Greece', 'Chile', 'Hungary', 'Poland', 'Latvia']
+                x: [4066, 7137, 8068, 9204, 10097, 11488],
+                y: [406.8, 436.5, 434.4, 483.9, 477.2, 492.3],
+                countries: ['Mexico', 'Greece', 'Chile', 'Latvia', 'Hungary', 'Poland']
             },
             above: {
-                x: [13500, 14200, 14500, 15000, 15500, 16000, 17000, 17500, 18000, 18707, 19000, 19500, 20000, 20500, 21000, 22558],
-                y: [475, 539, 495, 497, 478, 505, 483, 498, 482, 447, 487, 490, 495, 497, 486, 474],
-                countries: ['Czech Rep', 'Japan', 'New Zealand', 'Finland', 'Italy', 'Ireland', 'Portugal', 'Australia', 'Netherlands', 'Iceland', 'Sweden', 'UK', 'Denmark', 'Canada', 'Belgium', 'Norway']
+                x: [12389, 12956, 13385, 13750, 14130, 15000, 15427, 15915, 17529, 17804, 17960, 18707, 18733, 19024, 19072, 19186, 19229, 19805, 20942, 22558],
+                y: [494.7, 477.6, 477.3, 476.8, 532.7, 495.1, 478.3, 503.8, 497.4, 487.4, 482.3, 447.2, 506.4, 486.3, 494.3, 480.1, 490.6, 523.5, 486.3, 474.4],
+                countries: ['New Zealand', 'Portugal', 'Spain', 'Italy', 'Japan', 'Finland', 'France', 'Ireland', 'Australia', 'Sweden', 'Germany', 'Iceland', 'Canada', 'Belgium', 'UK', 'Netherlands', 'Denmark', 'South Korea', 'Austria', 'Norway']
             }
         };
 
