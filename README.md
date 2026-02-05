@@ -60,7 +60,7 @@ group-project-ds105a-2025-the-outliers/
 ├── images/
 ├── reflections/
 ├── .gitignore
-└── education_research_site.html
+└── index.html
 
 ```
 ##  ▶️ How to Run the Project
