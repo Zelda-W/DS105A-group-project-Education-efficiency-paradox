@@ -1,5 +1,7 @@
 [![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/nbUfoLSy)
 
+## Group Project DS105A - The Outliers
+
 ## 📘 Project Overview
 
 **The Education Efficiency Paradox** is a group data science project developed for DS105A – Data for Data Science at the London School of Economics. The project investigates a central policy question in education economics: 
