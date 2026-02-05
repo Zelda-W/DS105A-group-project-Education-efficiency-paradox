@@ -150,7 +150,7 @@ Built direction-of-change decomposition to verify what "positive correlations" a
 
 ### 3. Website visualizations
 
-commit:f794034bb75608bb35709cf8b487901fab1ba25
+commit:bc86ba914ae2f5698a596b0e22061ba068f2c03c
 
 Creating the website with claude. Making sure the visualizations are accurate (it took multiple attempts at prompting and perfecting) Learned a lot about prompting particularly when to leave claude some room for interpretation and where to be super precise. A big learning curve but enjoyed figuring it out. Also learned a lot on how to select data for the flow of the website to remain intact.
 
