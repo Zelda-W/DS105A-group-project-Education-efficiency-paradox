@@ -92,7 +92,7 @@ import geopandas as gpd
 
 from adjustText import adjust_text
 
-### Notebook execution order
+### 2) Notebook execution order
 
 The repository is organised around three core notebooks that reflect a standard data-science workflow:
 
@@ -106,7 +106,7 @@ NB03 – Data Analysis
 Conducts exploratory analysis, coverage comparisons, regression analysis, and visualisation, including cross-sectional comparisons and pandemic-period analysis.
 The final results are summarised and visualised on the project website.
 
-### API keys
+### 3) API keys
 No API keys are required. All data is drawn from publicly available OECD and World Bank sources and is stored locally once collected.
 
 ### 📟 AI tools usage
