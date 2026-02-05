@@ -150,7 +150,14 @@ Built direction-of-change decomposition to verify what "positive correlations" a
 
 ### 3. Website visualizations
 
-Worked on the improving web visualizations- clarity of points and particularly the streamlined analysis
+commit:f794034bb75608bb35709cf8b487901fab1ba25
+
+Creating the website with claude. Making sure the visualizations are accurate (it took multiple attempts at prompting and perfecting) Learned a lot about prompting particularly when to leave claude some room for interpretation and where to be super precise. A big learning curve but enjoyed figuring it out. Also learned a lot on how to select data for the flow of the website to remain intact.
+
+
+**Challenges Addressed:**
+
+Claude was creating mismatched visualizations when i was asking it to make small changes it would disrupt the whole project.
 
 ## Learning Integration:
 
@@ -158,6 +165,8 @@ My contribution to this project would not have been possible without DS105. The 
 
 In this project specifically, missing data necessitated narrowing our country selection and time scope, while certain analyses relied on smaller samples with more complete information. My experience from miniproject 2 proved particularly valuable: working with SQLite deepened my database skills, and the feedback I received on my composite connectivity score prompted me to think more carefully about feature engineering. This led me to consider which features beyond simple correlations between spending and PISA scores might yield meaningful insights.
 
-DS105 also sharpened my data visualization skills, which proved essential when refining notebook 03. I learned to select appropriate graph types that are both narratively compelling and accessible to audiences.
+DS105 also sharpened my data visualization skills, which proved essential when refining notebook 03. I learned to select appropriate graph types that are both narratively compelling and accessible to audiences. I think suprisingly working with claude throughout the course has also sharpened my prompting skilld which helped in this assignment.
 
 Finally, the methodological components in recent weeks—and especially Jon's feedback during our online session—gave me confidence in making justified analytical decisions. His encouragement to trust my intuition when my reasoning is well-explained was particularly helpful during the threshold analysis. Working with small samples can make such decisions feel daunting, but understanding that rigorous explanation matters more than having a "perfect" answer empowered me to move forward thoughtfully.
+
+
